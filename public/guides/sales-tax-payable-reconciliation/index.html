@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales tax payable reconciliation: tying the balance sheet to the returns you filed — The Practical Controller</title>
+<meta name="description" content="How to reconcile sales tax payable in QuickBooks Desktop and Online: roll the liability from collected to filed to paid, tie it to each return, find the usual causes of a balance that won&#x27;t clear (payments coded to expense, cash vs. accrual reporting, manual journal entries, rate changes), and fix them.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/sales-tax-payable-reconciliation/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/sales-tax-payable-reconciliation/">
+<meta property="og:title" content="Sales tax payable reconciliation: tying the balance sheet to the returns you filed">
+<meta property="og:description" content="Sales tax you collected is never your money. The balance sheet should prove it. How to tie sales tax payable to the returns, what breaks it, and the entries that fix it.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sales tax payable reconciliation: tying the balance sheet to the returns you filed.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Sales tax payable reconciliation: tying the balance sheet to the returns you filed",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Fractional CFO and Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/sales-tax-payable-reconciliation/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Sales tax payable reconciliation",
+          "item": "https://thepracticalcontroller.com/guides/sales-tax-payable-reconciliation/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I reconcile sales tax payable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Roll the account forward: beginning balance, plus tax charged on sales, minus payments to the state, plus or minus documented adjustments, equals the ending balance. The ending balance should match the tax due on the next return. Do it per jurisdiction if you file in more than one state."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my sales tax payable balance too high in QuickBooks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually because payments to the state were recorded as an expense (often through the bank feed) instead of through the sales tax payment screen, so the liability never decreased. Reclass those payments to the liability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is sales tax an expense?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sales tax you collect from customers isn't revenue and paying it isn't an expense; it passes through the liability account. Use tax you owe on your own untaxed purchases is a real cost and belongs on the P&L or in the cost of the asset."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I report sales tax on a cash or accrual basis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your state's rules for when tax is due. Set QuickBooks to the same basis the return uses, then reconcile on that basis, or the books and the returns will never agree."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do I do with the vendor discount for filing on time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Some states let you keep a small percentage for filing and paying on time. Record it as other income when you file, so the liability clears to zero for that period."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; For bookkeepers and controllers</div>
+    <h1>Sales tax payable reconciliation: tying the balance sheet to the returns you filed</h1>
+    <p class="byline">By Jon Jorgenson, fractional CFO and controller &middot; Published December 16, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> Sales tax payable should equal tax collected (or charged) for periods you haven't paid yet, and nothing else. Reconcile it by rolling the account forward: beginning balance, plus tax charged on invoices and sales receipts, minus payments to the state, equals ending balance, and the ending balance should match the next return due. When it doesn't, the cause is usually a payment coded to expense, a return filed on a different basis than the books, a manual journal entry that bypassed the sales tax module, or a rate or jurisdiction set up wrong. Fix the cause, not just the balance, or it comes back next quarter.</p>
+        </div>
+
+
+        <p>Sales tax is the easiest account on the balance sheet to understand and one of the hardest to keep right. You collected money that belongs to the state. You hold it for a month or a quarter. You send it in. The account should rise and fall like a tide. When it only rises, or sits at a number nobody can explain, two things are true: the balance sheet is wrong, and the P&amp;L probably is too.</p>
+
+        <h2>The roll-forward</h2>
+        <p>Every sales tax reconciliation is the same equation, run per jurisdiction when you file in more than one:</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Sales tax payable roll-forward, one quarter</caption>
+          <thead><tr><th>Line</th><th>Source</th><th>Example</th></tr></thead>
+          <tbody>
+            <tr><th>Beginning balance (should equal last quarter's return, unpaid at quarter-end)</th><td>Balance sheet, prior quarter</td><td>$14,220</td></tr>
+            <tr><th>+ Tax charged on sales this quarter</th><td>Sales tax liability report, or GL credits to the account</td><td>$16,940</td></tr>
+            <tr><th>− Payments to the state this quarter</th><td>Bank, state portal confirmation</td><td>($14,220)</td></tr>
+            <tr><th>± Adjustments (vendor discount, credits, rounding)</th><td>Return, state notices</td><td>($85)</td></tr>
+            <tr><th>= Ending balance</th><td>Balance sheet</td><td>$16,855</td></tr>
+            <tr><th>Next return due (tax due line)</th><td>Return as filed</td><td>$16,855</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>When the last two lines agree, you're done. When they don't, the difference is a specific transaction or a specific setup problem, and the table below is where to look.</p>
+
+        <h2>Why it doesn't tie</h2>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Common causes and fixes</caption>
+          <thead><tr><th>Symptom</th><th>Cause</th><th>Fix</th></tr></thead>
+          <tbody>
+            <tr><th>Balance grows every period</th><td>Payment to the state entered with Write Checks or categorized from the bank feed to an expense account, so the liability never drops</td><td>Reclass the payments to the liability; in the future, record them through the sales tax payment screen</td></tr>
+            <tr><th>Return and books differ by a steady amount</th><td>Return filed on cash basis while books report sales tax on accrual (or the reverse)</td><td>Pick the basis your state requires, set the QuickBooks sales tax preference to match, and reconcile on that basis</td></tr>
+            <tr><th>Liability report and balance sheet disagree</th><td>Journal entries posted directly to Sales Tax Payable bypass the sales tax module</td><td>Reverse and re-enter through a sales tax adjustment, or document the entry as a reconciling item</td></tr>
+            <tr><th>Tax charged looks too low or too high</th><td>Wrong rate, missing district tax, an item marked non-taxable, or a customer flagged exempt without a certificate</td><td>Fix the setup; decide with your CPA whether past periods need amended returns</td></tr>
+            <tr><th>Small leftover every quarter</th><td>Vendor (timely filing) discount or rounding not booked</td><td>Book the discount as other income when you file</td></tr>
+            <tr><th>Big jump after a QuickBooks conversion</th><td>Sales tax transactions placed in a different period by the converter</td><td>Tie by period on the converted file and adjust to the filed returns</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h2>Desktop and Online handle it differently</h2>
+        <p><strong>QuickBooks Desktop</strong> tracks sales tax through sales tax items and the Pay Sales Tax window. The Sales Tax Liability report shows taxable sales, non-taxable sales, tax collected, and the balance by item or agency. The report and the balance sheet should agree as of the same date and on the same basis. Most Desktop problems are payments made outside Pay Sales Tax.</p>
+        <p><strong>QuickBooks Online</strong> uses automated sales tax, which calculates rates by address and tracks returns by filing period. The Sales Tax Liability report and the return history are the two sources to compare. The common problem is the bank feed: the state's withdrawal gets matched to an expense instead of to the recorded sales tax payment, so the liability never drops and the return shows as unpaid. Fix it by matching the bank line to the payment, not by adding a new expense.</p>
+        <p>After a Desktop-to-Online conversion, expect sales tax to need a tie-out by period. It's one of the areas the <a href="/guides/converted-quickbooks-file-doesnt-tie/">converted file doesn't tie</a> guide covers in detail.</p>
+
+        <h2>The P&amp;L side of a sales tax problem</h2>
+        <p>A sales tax payment coded to expense makes the business look less profitable than it is, and makes the liability look larger than it is. Both are wrong in a direction that's easy to miss. An owner looking at "Taxes and licenses" on the P&amp;L sees a big number and assumes it's a cost of doing business. It isn't. Sales tax collected from customers was never revenue, and paying it over isn't an expense.</p>
+        <p>The exception is use tax: tax you owe on purchases where the vendor didn't charge sales tax. That one is a real cost and belongs on the P&amp;L (or capitalized with the asset).</p>
+
+        <h2>Year-end checklist</h2>
+        <ul class="checklist">
+          <li>Pull every return filed for the year and the payment confirmations</li>
+          <li>Roll the liability forward by quarter (or month), per jurisdiction</li>
+          <li>Tie the December 31 balance to the return covering the last period</li>
+          <li>Search expense accounts for payments to the state revenue department</li>
+          <li>Review exempt customers for current resale or exemption certificates</li>
+          <li>Book any vendor discounts as other income</li>
+          <li>Accrue use tax on untaxed purchases if your state requires it</li>
+          <li>Save the roll-forward and returns with the year-end file</li>
+        </ul>
+
+        <blockquote>
+          <p><strong>The rule:</strong> sales tax payable should match the next return, to the dollar. Anything else is a reconciling item you can name, or an error you haven't found.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>Tie sales tax every month, not every January.</h3>
+          <p>The Month-End Close System puts sales tax payable on the list of accounts that must tie to source, with a Ties or variance result and a place to document the reconciling items.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="https://practicalcontroller.gumroad.com/l/month-end-close-system">Get the Month-End Close System ($49)</a>
+            <a class="btn ghost" href="/guides/payroll-liabilities-reconciliation/">Payroll liabilities guide</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>How do I reconcile sales tax payable?</summary>
+            <div class="a"><p>Roll the account forward: beginning balance, plus tax charged on sales, minus payments to the state, plus or minus documented adjustments, equals the ending balance. The ending balance should match the tax due on the next return. Do it per jurisdiction if you file in more than one state.</p></div>
+          </details>
+          <details>
+            <summary>Why is my sales tax payable balance too high in QuickBooks?</summary>
+            <div class="a"><p>Usually because payments to the state were recorded as an expense (often through the bank feed) instead of through the sales tax payment screen, so the liability never decreased. Reclass those payments to the liability.</p></div>
+          </details>
+          <details>
+            <summary>Is sales tax an expense?</summary>
+            <div class="a"><p>Sales tax you collect from customers isn't revenue and paying it isn't an expense; it passes through the liability account. Use tax you owe on your own untaxed purchases is a real cost and belongs on the P&L or in the cost of the asset.</p></div>
+          </details>
+          <details>
+            <summary>Should I report sales tax on a cash or accrual basis?</summary>
+            <div class="a"><p>It depends on your state's rules for when tax is due. Set QuickBooks to the same basis the return uses, then reconcile on that basis, or the books and the returns will never agree.</p></div>
+          </details>
+          <details>
+            <summary>What do I do with the vendor discount for filing on time?</summary>
+            <div class="a"><p>Some states let you keep a small percentage for filing and paying on time. Record it as other income when you file, so the liability clears to zero for that period.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance for bookkeepers and controllers, not tax, accounting, or legal advice. Sales tax rules, filing frequency, and discounts vary by state and locality; confirm treatment of prior-period errors with your CPA before amending returns. The worked example is illustrative. Not affiliated with Intuit. Engagements are contracted through Northstar Rose, LLC.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free updates</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Plain-English guides on running the finances of a small business. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/sales-tax-payable-reconciliation -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for business owners and is not accounting, tax, legal, or investment advice. Consult your own professionals for advice specific to your situation. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks. Consulting engagements are contracted through Northstar Rose, LLC.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

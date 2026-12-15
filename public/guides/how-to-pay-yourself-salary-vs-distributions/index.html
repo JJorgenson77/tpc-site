@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Pay Yourself: Salary, Distributions, and the S-Corp Question — The Practical Controller</title>
+<meta name="description" content="How owner pay works by entity type (sole proprietor, partnership, S-corp, C-corp): draws vs. guaranteed payments vs. W-2 salary vs. distributions, the S-corp reasonable-compensation rule, and how to book each one so your P&amp;L stays honest.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/how-to-pay-yourself-salary-vs-distributions/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/how-to-pay-yourself-salary-vs-distributions/">
+<meta property="og:title" content="How to pay yourself: salary, distributions, and the S-corp question">
+<meta property="og:description" content="Draw, guaranteed payment, W-2 salary, distribution: which one you take depends on how the business is taxed, and booking it wrong distorts every margin you read. The map, by entity type, plus the S-corp balancing act.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to pay yourself: salary, distributions, and the S-corp question.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to pay yourself: salary, distributions, and the S-corp question",
+      "datePublished": "2026-11-24",
+      "dateModified": "2026-11-24",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Fractional CFO and Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/how-to-pay-yourself-salary-vs-distributions/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to pay yourself",
+          "item": "https://thepracticalcontroller.com/guides/how-to-pay-yourself-salary-vs-distributions/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is an owner's draw a business expense?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A draw is a reduction of owner's equity and never appears on the P&L. Booking draws as expenses understates profit and distorts every margin. The owner is taxed on the business's net profit whether or not it's drawn."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does an S-corp owner have to take a salary?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if the owner performs services for the business. The IRS requires reasonable compensation paid through payroll (W-2) before distributions are taken. Paying an unreasonably low salary to maximize payroll-tax-free distributions is a common exam issue and can result in distributions being reclassified as wages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is reasonable compensation for an S-corp owner?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Roughly what the business would have to pay someone else to do the owner's job, considering role, hours, industry, region, the business's size, and what other employees earn. There is no fixed percentage. Document how the number was set and review it with your CPA."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a guaranteed payment in a partnership?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A payment to a partner for services (or use of capital) that's made regardless of the partnership's profit. It's deductible by the partnership and taxable to the partner, and it appears on the P&L as an expense, unlike distributions, which reduce equity."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How should I record owner pay in QuickBooks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Draws and distributions post to a dedicated equity account (Owner's draw or Shareholder distributions). S-corp owner salary runs through payroll and posts to a separate Officer compensation expense account. Personal expenses paid by the business post to the draw account at the time they occur."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; For business owners</div>
+    <h1>How to pay yourself: salary, distributions, and the S-corp question</h1>
+    <p class="byline">By Jon Jorgenson, fractional CFO and controller &middot; Published November 24, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> How you take money out of your business depends on how the business is taxed. Sole proprietors and single-member LLCs take draws (not taxed as such; you're taxed on profit either way). Partners take distributions and, for work performed, guaranteed payments. S-corp owner-employees must take a reasonable W-2 salary through payroll before taking distributions, and the salary-to-distribution split is the balancing act the IRS examines. C-corp owners are employees, full stop. Whatever the entity, draws and distributions reduce equity and never touch the P&amp;L; booking them as expenses is the most common mistake and the one that most distorts your numbers.</p>
+        </div>
+
+
+        <p>Almost every owner gets this wrong at least once, because nobody teaches it and the rules aren't intuitive. How you take money out of your own business depends on how the business is taxed, and getting it wrong ranges from a bookkeeping mess to a problem with the IRS. Here's the plain version, by entity type, plus the S-corp question that trips up the most people.</p>
+        <p>A note up front: this is how the mechanics work, not advice for your specific situation. Where you land has real tax consequences, so the actual numbers belong in a conversation with your CPA. What follows is the map so that conversation makes sense.</p>
+
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Owner pay by tax classification</caption>
+          <thead><tr><th>How the business is taxed</th><th>How you take money out</th><th>Payroll tax treatment</th><th>Where it lands in the books</th></tr></thead>
+          <tbody>
+            <tr><th>Sole proprietor / single-member LLC (disregarded)</th><td>Owner's draw</td><td>No payroll. Self-employment tax on all net profit, whether or not drawn.</td><td>Equity (Owner's draw). Not on the P&amp;L.</td></tr>
+            <tr><th>Partnership / multi-member LLC</th><td>Distributions, plus guaranteed payments for services</td><td>No payroll for partners. SE tax on the partner's share of profit plus guaranteed payments (for most active partners).</td><td>Distributions → equity. Guaranteed payments → P&amp;L expense.</td></tr>
+            <tr><th>S-corporation</th><td>W-2 salary (required, reasonable) plus distributions</td><td>Payroll tax on the salary only. Distributions are not subject to SE or payroll tax.</td><td>Salary → P&amp;L (payroll expense). Distributions → equity.</td></tr>
+            <tr><th>C-corporation</th><td>W-2 salary; dividends if declared</td><td>Payroll tax on salary. Dividends taxed to you after the corporation pays its own tax.</td><td>Salary → P&amp;L. Dividends → equity (retained earnings).</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h2>Sole proprietor or single-member LLC: it's a draw</h2>
+        <p>If you're a sole proprietor or a single-member LLC taxed as one, there's no "paycheck." You and the business are the same taxpayer. You take an owner's draw, money moves from the business to you, and that's it. No payroll, no W-2.</p>
+        <p>The draw itself isn't taxed, because you're taxed on the business's profit whether you take it out or leave it in. You pay income tax and self-employment tax (15.3% up to the Social Security wage base, 2.9% Medicare above it, plus the additional Medicare tax at higher incomes) on the full net profit on your personal return, and the draws are just you accessing money that's already being taxed. The common mistake is thinking a draw is an expense that lowers your taxes. It isn't. It's not on the P&amp;L at all; it's a reduction of your equity.</p>
+
+        <h2>Partnership or multi-member LLC: guaranteed payments and distributions</h2>
+        <p>With partners, it's similar but with a twist. Partners generally don't take salaries either. You take distributions of profit, and if a partner is paid for actual work regardless of profit, that's a "guaranteed payment," which is deductible to the partnership and taxable to the partner. Profit is split per the operating agreement and taxed to each partner on their return whether or not it's distributed. Same core idea: you're taxed on your share of profit, and distributions are you taking money that's already taxed.</p>
+        <p>The bookkeeping distinction matters: guaranteed payments are a real expense on the partnership's P&amp;L; distributions are not. A two-partner firm where one works full time and one is passive needs the working partner's guaranteed payment on the P&amp;L, or the profit split will quietly overpay the passive partner.</p>
+
+        <h2>S-corporation: this is where it gets specific</h2>
+        <p>Here's the one that matters most, because the S-corp is where owners both save the most and get in the most trouble.</p>
+        <p>An S-corp owner who works in the business wears two hats. As an employee, you must pay yourself a reasonable salary through actual payroll, with a W-2, payroll taxes, the works. As a shareholder, you can then take additional profit as distributions, which are not subject to self-employment or payroll tax.</p>
+        <p>That second part is the whole appeal. The distribution portion escapes the roughly 15% self-employment tax that a sole proprietor pays on everything.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Illustration: $150,000 of profit before owner pay (simplified; ignores state tax, QBI, and payroll-cost details)</caption>
+          <thead><tr><th></th><th>Sole proprietor</th><th>S-corp, $80k salary</th><th>S-corp, $30k salary (don't)</th></tr></thead>
+          <tbody>
+            <tr><th>Subject to SE / payroll tax</th><td>$150,000 (less the SE deduction)</td><td>$80,000</td><td>$30,000</td></tr>
+            <tr><th>Approx. SE / FICA tax (both halves)</th><td>~$21,200</td><td>~$12,240</td><td>~$4,590</td></tr>
+            <tr><th>Taken as distribution</th><td>n/a (draws)</td><td>$70,000</td><td>$120,000</td></tr>
+            <tr><th>Added S-corp costs</th><td>none</td><td>Payroll service, separate return, state fees: ~$2,000–4,000/yr</td><td>Same</td></tr>
+            <tr><th>Exam risk</th><td>Low</td><td>Low, if $80k is defensible for the role</td><td>High. Distributions reclassified as wages, back payroll tax, penalties.</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>The savings hinge entirely on the word "reasonable." You cannot pay yourself a $30,000 salary and take $120,000 in distributions to dodge payroll tax. The IRS requires the salary to be reasonable for the work you actually do, what you'd have to pay someone else to do your job, and underpaying yourself to inflate the tax-free distribution is one of the most common and most examined S-corp mistakes. Get caught and they reclassify the distributions as wages, with back payroll taxes and penalties.</p>
+        <p>What "reasonable" looks at: your role and hours, comparable salaries for that role in your area and industry, the business's revenue and profit, and what the business pays non-owner employees. Owners who document how they set the number (a comp survey, a job description, a note in the minutes) are in a far better position than owners who picked it because it felt low.</p>
+        <p>So the S-corp question is really a balancing act: a salary high enough to be defensible as reasonable, with distributions on top, done through real payroll, documented. That balance is a conversation for your CPA, because "reasonable" depends on your role, your industry, and your numbers. And note the illustration's last row: below a certain profit level, the S-corp's added costs eat the savings. There's a threshold where the election starts to make sense, and your CPA can find it for your numbers.</p>
+
+        <h2>The bookkeeping, whatever the entity</h2>
+        <p>However you pay yourself, book it correctly, because owners quietly create messes here:</p>
+        <ul>
+          <li><strong>Draws and distributions are not expenses.</strong> They reduce equity, they don't hit the P&amp;L, and treating them as expenses understates your profit and distorts every margin. Set up a dedicated equity account (Owner's draw, or Shareholder distributions) and post every transfer to it.</li>
+          <li><strong>An S-corp salary is a real payroll expense</strong> and does run through the P&amp;L, which is part of why the two hats have to be kept straight. Map the owner's payroll to a separate account (Officer compensation) so it's visible on its own line.</li>
+          <li><strong>Guaranteed payments are an expense; partner distributions are not.</strong> Separate accounts for each.</li>
+          <li><strong>Personal expenses paid by the business are draws</strong>, not business expenses. The gas for the family car, the phone that's half personal: code the personal portion to the draw account at the time, not at year-end when nobody remembers.</li>
+          <li><strong>Keep owner pay out of the operating accounts conceptually.</strong> Owner pay is a distribution of profit or a payroll run, not just money you grab when the account looks full. Especially in a <a href="/guides/multi-entity-accounting/">multi-entity</a> or real estate structure, owner draws taken loosely are how commingling starts.</li>
+        </ul>
+
+        <h2>Why this is worth getting right</h2>
+        <p>Beyond the tax, how you pay yourself affects whether you can even read your own business. If owner pay is scattered through expense accounts, your P&amp;L lies about what the operations actually earn. A clean structure, owner comp separated and booked correctly, lets you see the business on its own, which you need for pricing, for lending, and eventually for selling: every buyer and lender normalizes owner comp to market, and clean books make that a one-line adjustment instead of an archaeology project. The <a href="/guides/management-pl-vs-tax-pl/">management P&amp;L</a> shows owner comp at market for exactly this reason, and <a href="/guides/ebitda-sde-owner-earnings/">SDE</a> adds it back.</p>
+
+        <h2>Where to start</h2>
+        <p>The two-minute version: find how you're currently taking money out and confirm it's booked as a draw or distribution (equity), not as an expense. That one check catches the most common error and the one that most distorts your numbers.</p>
+        <p>The full version is getting the structure right for your entity type, and if you're an S-corp, setting a defensible salary-to-distribution split with your CPA and running it correctly through payroll and the books. It's a small piece of work with an outsized payoff, in tax and in finally being able to read your own financials.</p>
+
+        <blockquote>
+          <p><strong>The rule:</strong> the entity decides the mechanism; the CPA decides the numbers; the books have to show it the same way every month. Get any of the three wrong and the other two can't save you.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>Owner pay tangled up in the expense accounts?</h3>
+          <p>Separating owner comp, setting up the equity and payroll accounts correctly, and producing a P&amp;L that shows what the business earns on its own is part of every cleanup and finance-function build I do. The tax split itself is your CPA's call; I make sure the books can support it.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="/services/">Talk about an engagement</a>
+            <a class="btn ghost" href="/guides/management-pl-vs-tax-pl/">Management P&amp;L vs. tax P&amp;L</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Is an owner's draw a business expense?</summary>
+            <div class="a"><p>No. A draw is a reduction of owner's equity and never appears on the P&L. Booking draws as expenses understates profit and distorts every margin. The owner is taxed on the business's net profit whether or not it's drawn.</p></div>
+          </details>
+          <details>
+            <summary>Does an S-corp owner have to take a salary?</summary>
+            <div class="a"><p>Yes, if the owner performs services for the business. The IRS requires reasonable compensation paid through payroll (W-2) before distributions are taken. Paying an unreasonably low salary to maximize payroll-tax-free distributions is a common exam issue and can result in distributions being reclassified as wages.</p></div>
+          </details>
+          <details>
+            <summary>What is reasonable compensation for an S-corp owner?</summary>
+            <div class="a"><p>Roughly what the business would have to pay someone else to do the owner's job, considering role, hours, industry, region, the business's size, and what other employees earn. There is no fixed percentage. Document how the number was set and review it with your CPA.</p></div>
+          </details>
+          <details>
+            <summary>What is a guaranteed payment in a partnership?</summary>
+            <div class="a"><p>A payment to a partner for services (or use of capital) that's made regardless of the partnership's profit. It's deductible by the partnership and taxable to the partner, and it appears on the P&L as an expense, unlike distributions, which reduce equity.</p></div>
+          </details>
+          <details>
+            <summary>How should I record owner pay in QuickBooks?</summary>
+            <div class="a"><p>Draws and distributions post to a dedicated equity account (Owner's draw or Shareholder distributions). S-corp owner salary runs through payroll and posts to a separate Officer compensation expense account. Personal expenses paid by the business post to the draw account at the time they occur.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance on how owner compensation mechanics work, not tax, legal, or accounting advice. The illustration is simplified and ignores state tax, the qualified business income deduction, and other factors. Reasonable-compensation and entity decisions depend on your specific facts; decide them with your CPA. Engagements are contracted through Northstar Rose, LLC.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free updates</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Plain-English guides on running the finances of a small business. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/how-to-pay-yourself-salary-vs-distributions -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for business owners and is not accounting, tax, legal, or investment advice. Consult your own professionals for advice specific to your situation. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks. Consulting engagements are contracted through Northstar Rose, LLC.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Is an IIF File, and When Should You Still Use One? — The Practical Controller</title>
+<meta name="description" content="An IIF file is QuickBooks Desktop's tab-delimited format for importing lists and transactions in bulk. What it is, what it can and can't do, why it still exists, and when to reach for it, from a controller who uses it.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/what-is-an-iif-file/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/what-is-an-iif-file/">
+<meta property="og:title" content="What is an IIF file, and when should you still use one?">
+<meta property="og:description" content="QuickBooks Desktop's legacy bulk-import format: what it is, what it can and can't do, and when it's still the right tool.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What is an IIF file, and when should you still use one?">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "What is an IIF file, and when should you still use one?",
+        "datePublished": "2026-10-20",
+        "dateModified": "2026-10-20",
+        "author": {"@type": "Person", "name": "Jon Jorgenson", "jobTitle": "Controller", "url": "https://thepracticalcontroller.com/about/"},
+        "publisher": {"@type": "Organization", "name": "The Practical Controller", "url": "https://thepracticalcontroller.com/"},
+        "mainEntityOfPage": "https://thepracticalcontroller.com/guides/what-is-an-iif-file/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thepracticalcontroller.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://thepracticalcontroller.com/guides/"},
+          {"@type": "ListItem", "position": 3, "name": "What is an IIF file", "item": "https://thepracticalcontroller.com/guides/what-is-an-iif-file/"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "What is an IIF file in QuickBooks?",
+           "acceptedAnswer": {"@type": "Answer", "text": "IIF stands for Intuit Interchange Format. It's a tab-delimited text file QuickBooks Desktop uses to import and export lists and some transactions in bulk. Header rows beginning with an exclamation point define the fields, and data rows follow. It works with QuickBooks Desktop only, not QuickBooks Online."}},
+          {"@type": "Question", "name": "Does QuickBooks Online use IIF files?",
+           "acceptedAnswer": {"@type": "Answer", "text": "No. IIF is a QuickBooks Desktop format. QuickBooks Online does not import IIF files; it uses CSV and Excel templates and third-party tools instead. If someone hands you an IIF file for a QBO company, it won't load."}},
+          {"@type": "Question", "name": "Is it safe to import an IIF file?",
+           "acceptedAnswer": {"@type": "Answer", "text": "It can be, with care. IIF import has limited validation and no undo, so a bad file can create duplicate accounts, mispost amounts, or clutter your lists. Always back up the company file first, validate the IIF before importing, and spot-check the results. Newer Desktop versions added a pre-import check that helps, but it doesn't replace reviewing your own file."}},
+          {"@type": "Question", "name": "When should you use an IIF file?",
+           "acceptedAnswer": {"@type": "Answer", "text": "When you need to move a lot of data into a Desktop file fast: bulk journal entries and recurring allocations, setting up a new file's lists, or copying lists between Desktop files. For one-off entries, just key them in. For QuickBooks Online, use its own import tools."}}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; IIF imports</div>
+    <h1>What is an IIF file, and when should you still use one?</h1>
+    <p class="byline">By Jon Jorgenson, controller &middot; Published October 20, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> An IIF file (Intuit Interchange Format) is QuickBooks Desktop's old tab-delimited text format for importing and exporting lists and some transactions in bulk. It's clunky, has almost no safety net, and only works with Desktop, not QuickBooks Online. It's also still the fastest way to push a large batch of data into a Desktop file, which is exactly why it hasn't died. Use it for bulk work, back up first, and validate before you import.</p>
+        </div>
+
+        <p>IIF is one of those tools that's been declared dead more than once and keeps showing up anyway. If you run QuickBooks Desktop and you've ever needed to load a few hundred journal entries or stand up a new file's chart of accounts without typing it all, IIF is probably the answer, with some sharp edges you need to respect.</p>
+
+        <h2>What an IIF file actually is</h2>
+        <p>Strip away the mystique and an IIF file is a plain text file with tab-separated columns. Header rows start with an exclamation point and name the fields; the data rows underneath fill them in. Open one in a text editor and it's just rows and tabs. That simplicity is the whole point: it's a format QuickBooks Desktop can read and write directly, with no API and no add-on.</p>
+        <p>Two things to fix in your head up front. First, <strong>IIF is Desktop only.</strong> QuickBooks Online does not import IIF, full stop; it uses CSV and Excel templates. Second, <strong>IIF has very little validation.</strong> It mostly trusts what you hand it, which is powerful and dangerous in equal measure.</p>
+
+        <h2>What you can move with it</h2>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>IIF, at a glance</caption>
+          <thead>
+            <tr><th scope="col">Good for</th><th scope="col">Not for</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Lists: chart of accounts, customers, vendors, items, employees</td><td>QuickBooks Online (unsupported)</td></tr>
+            <tr><td>Bulk journal entries and recurring allocations</td><td>Transactions with links, like invoices tied to payments</td></tr>
+            <tr><td>Standing up a new Desktop file quickly</td><td>One-off entries you could just key in</td></tr>
+            <tr><td>Copying lists between Desktop files</td><td>Anything you can't back up and reverse first</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h2>Why "still"? The format that won't die</h2>
+        <p>Intuit has had an on-and-off relationship with IIF. List import always worked. Transaction import through IIF was discouraged for a stretch, then Intuit reintroduced an improved, validated IIF import in newer Desktop versions. Through all of it, nothing replaced IIF for one specific job: getting a large batch of data into a Desktop file fast, without buying a third-party tool. That's why it persists. It's not elegant; it's available and it works.</p>
+
+        <h2>The risks, stated plainly</h2>
+        <p>IIF import has no meaningful undo and limited checking. The failure modes are predictable: a typo in an account name creates a brand-new account instead of matching the one you meant; amounts that don't balance post a lopsided entry; opening the file in Excel quietly reformats your dates and strips leading zeros. None of these throw a helpful error. They just land in your file.</p>
+        <blockquote>
+          <p><strong>Non-negotiable:</strong> back up the company file before every IIF import, and spot-check the results against your source after. IIF rewards preparation and punishes the casual click.</p>
+        </blockquote>
+
+        <h2>When to still reach for it</h2>
+        <ul>
+          <li><strong>Bulk journal entries.</strong> Recurring allocations, monthly accruals, or a batch of reclasses are far faster as one validated IIF than as hand-keyed entries. (The how-to for this is its own guide, linked below.)</li>
+          <li><strong>New-file setup.</strong> Loading a chart of accounts, item list, or name list into a fresh Desktop file in one pass.</li>
+          <li><strong>Moving lists between Desktop files.</strong> Export from one, import into another.</li>
+          <li><strong>Repetitive, structured data.</strong> Anything you'd otherwise type the same way many times.</li>
+        </ul>
+        <p>And when not to: for QuickBooks Online (use its own tools), for a single entry (just key it), or for linked transactions where IIF's flat structure fights the relationships QuickBooks wants to maintain.</p>
+
+        <h2>The safer way to work with IIF</h2>
+        <p>The danger in IIF isn't the format; it's hand-building the file and hoping. The controller's version is a template that enforces the rules before you ever import: columns in the right order, amounts that must balance, account names validated against your chart, dates in the format QuickBooks expects. Build it right once and the import is boring, which is exactly what you want from an import. If you're building journal entries this way, see <a href="/guides/how-to-create-iif-file-journal-entries/">how to create an IIF file for journal entries</a> for the exact structure.</p>
+
+        <div class="cta-box">
+          <h3>Stop hand-building IIF files that break on import</h3>
+          <p>The IIF Import Field Guide &amp; Checker documents every field and validates your file before you load it. The IIF Toolkit pairs it with the Journal Entry Generator so your bulk entries balance and import clean the first time.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="https://practicalcontroller.gumroad.com/l/iif-field-guide-checker">IIF Field Guide &amp; Checker</a>
+            <a class="btn ghost" href="https://practicalcontroller.gumroad.com/l/iif-toolkit">The IIF Toolkit</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>What is an IIF file in QuickBooks?</summary>
+            <div class="a"><p>IIF stands for Intuit Interchange Format. It's a tab-delimited text file QuickBooks Desktop uses to import and export lists and some transactions in bulk. Header rows beginning with an exclamation point define the fields, and data rows follow. It works with Desktop only, not QuickBooks Online.</p></div>
+          </details>
+          <details>
+            <summary>Does QuickBooks Online use IIF files?</summary>
+            <div class="a"><p>No. IIF is a Desktop format. QuickBooks Online uses CSV and Excel templates and third-party tools instead. An IIF file handed to a QBO company won't load.</p></div>
+          </details>
+          <details>
+            <summary>Is it safe to import an IIF file?</summary>
+            <div class="a"><p>With care. IIF has limited validation and no undo, so a bad file can create duplicate accounts or mispost amounts. Back up the company file first, validate the IIF before importing, and spot-check the results. Newer Desktop versions added a pre-import check, but it doesn't replace reviewing your own file.</p></div>
+          </details>
+          <details>
+            <summary>When should you use an IIF file?</summary>
+            <div class="a"><p>When you need to move a lot of data into a Desktop file fast: bulk journal entries and recurring allocations, setting up a new file's lists, or copying lists between Desktop files. For one-off entries, key them in. For QuickBooks Online, use its own import tools.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance on working with QuickBooks Desktop, not accounting, tax, or legal advice. Back up your company file before any import. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free download</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Practitioner guides on QuickBooks Desktop, IIF imports, and controller-grade books. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/what-is-an-iif-file -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for planning accounting work and software migrations, and is not accounting, tax, or legal advice. Inventory costing method changes in particular carry tax consequences &mdash; consult your tax preparer. Verify all dates and platform limits against Intuit's current documentation for your specific version. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fix and Flip Deal Analysis: The Numbers That Kill a Deal Before You Buy — The Practical Controller</title>
+<meta name="description" content="How to analyze a fix and flip the way an accountant would: ARV, the 70% rule and when it lies, holding costs by the month, financing cost, selling costs, contingency, and the profit test that tells you to walk.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/fix-and-flip-deal-analysis-numbers-that-kill-a-deal/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/fix-and-flip-deal-analysis-numbers-that-kill-a-deal/">
+<meta property="og:title" content="Fix and flip deal analysis: the numbers that kill a deal before you buy">
+<meta property="og:description" content="ARV, the 70% rule and when it lies, the holding costs everyone forgets, and the profit test that tells you to walk. A controller&#x27;s take on flip math.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fix and flip deal analysis: the numbers that kill a deal before you buy.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Fix and flip deal analysis: the numbers that kill a deal before you buy",
+      "datePublished": "2026-10-26",
+      "dateModified": "2026-10-26",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/fix-and-flip-deal-analysis-numbers-that-kill-a-deal/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Fix and flip deal analysis",
+          "item": "https://thepracticalcontroller.com/guides/fix-and-flip-deal-analysis-numbers-that-kill-a-deal/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the 70% rule in house flipping?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A screening shortcut: maximum purchase price equals 70% of the after-repair value minus estimated rehab cost. The 30% is meant to cover holding, financing, selling costs, and profit. It's useful as a first filter and unreliable as a final analysis, especially on lower-priced properties and longer rehabs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I calculate ARV for a flip?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use three to five sold comparables from the last 90 days, within about a half mile, with similar size and bed and bath count, renovated to the level you plan. Adjust for differences and use the low end of the adjusted range, not the average."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What holding costs should I include in a flip analysis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Property taxes, insurance (vacant or builder's risk, which costs more than a homeowner policy), utilities, HOA dues, lawn and security, and loan interest, all multiplied by the full timeline: rehab plus listing plus days on market plus closing. Six months is a realistic default."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much profit should a fix and flip make?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Test two numbers: profit as a percentage of ARV, where most experienced flippers want 12–15% and below 10% is fragile, and annualized return on the cash actually invested. If either fails at a conservative ARV, the deal is too thin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is flip profit taxed as capital gains?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For most people flipping as a business, no. Flip profit is ordinary income and typically subject to self-employment tax. The property is inventory, so costs are capitalized to the project until sale. Confirm your situation with a tax preparer."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; Real estate analysis</div>
+    <h1>Fix and flip deal analysis: the numbers that kill a deal before you buy</h1>
+    <p class="byline">By Jon Jorgenson, controller &middot; Published October 26, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> A flip makes money on the buy, not the sale. Start from a conservative after-repair value, subtract everything it costs to get there (purchase, rehab, holding, financing, and selling costs, plus a contingency), and what's left is your profit. The 70% rule is a screening shortcut, not an analysis. The numbers that kill most deals are the ones left off the first spreadsheet: six months of holding costs instead of three, 8% to sell instead of 5%, and a rehab budget with no contingency.</p>
+        </div>
+
+
+        <p>I'm a controller by trade and I've run real estate books for a long time, which means I've seen the flip spreadsheet that said $40,000 and the closing statement that said $6,000. The gap is never one big mistake. It's five small omissions that each looked harmless. This is the analysis that catches them before you wire the earnest money.</p>
+
+        <h2>Start from the exit: after-repair value</h2>
+        <p>Every number in a flip flows backward from the after-repair value (ARV), the price the finished house sells for. Get it wrong by 10% and nothing else matters. The discipline:</p>
+        <ul>
+          <li>Use three to five <strong>sold</strong> comps, not listings, from the last 90 days, within a half mile, same bed and bath count, within 20% of your square footage, and renovated to the level you're planning. A listing is what someone hopes for; a sale is what someone paid.</li>
+          <li>Adjust for what's different. Then take the <strong>low end</strong> of the adjusted range, not the average. The deal has to work at the conservative number. If it only works at the optimistic one, it's not a deal, it's a bet.</li>
+          <li>Check days on market for your comps. If finished houses in that pocket sit 60 days, your holding period just got longer, which shows up two sections down.</li>
+        </ul>
+
+        <h2>The 70% rule, and when it lies</h2>
+        <p>The shorthand everyone learns: maximum purchase price = 70% of ARV minus rehab cost. On a $400,000 ARV with $60,000 of rehab, that's $220,000. The 30% haircut is meant to cover holding, financing, selling costs, and profit all at once.</p>
+        <p>It's a decent first screen and a bad final answer, because the 30% is a fixed percentage standing in for costs that aren't fixed. It lies when:</p>
+        <ul>
+          <li><strong>The price point is low.</strong> On a $150,000 ARV, 30% is $45,000. Selling costs, holding, and financing can eat $25,000 of that before you've made a dollar, leaving a profit too thin for the risk.</li>
+          <li><strong>The rehab is long.</strong> A six-month rehab at hard-money rates costs far more in interest and holding than the rule assumes.</li>
+          <li><strong>The rehab estimate is soft.</strong> The rule treats rehab as a known number. It never is.</li>
+        </ul>
+        <p>Use it to decide whether to spend an hour on the deal. Then do the real math.</p>
+
+        <h2>The full cost stack</h2>
+        <p>Build it line by line. Here's the structure, with typical ranges. Your market will differ; the categories won't.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Flip cost stack, $400,000 ARV example</caption>
+          <thead><tr><th>Line</th><th>What goes in it</th><th>Example</th></tr></thead>
+          <tbody>
+            <tr><th>Purchase price</th><td>Contract price.</td><td>$230,000</td></tr>
+            <tr><th>Buy-side closing costs</th><td>Title, escrow, lender fees, points on hard money (commonly 1–3 points), inspection, appraisal. Typically 2–4% plus points.</td><td>$9,500</td></tr>
+            <tr><th>Rehab</th><td>Scoped from a written bid, by trade, with materials priced. Not a per-square-foot guess.</td><td>$60,000</td></tr>
+            <tr><th>Contingency</th><td>10% of rehab minimum; 15–20% on older houses or anything with unopened walls.</td><td>$9,000</td></tr>
+            <tr><th>Holding costs</th><td>Per month: property taxes, insurance (vacant/builder's risk, which costs more than a homeowner policy), utilities, HOA, lawn and security. Multiply by the <em>full</em> timeline: rehab plus listing plus days on market plus closing. Six months is normal; three is optimistic.</td><td>$900/mo × 6 = $5,400</td></tr>
+            <tr><th>Financing cost</th><td>Interest on the loan for the full holding period. Hard money at 10–12% interest-only on $200,000 is $1,700–$2,000 a month. Add any draw fees and the exit or extension fees in the loan docs.</td><td>$11,000</td></tr>
+            <tr><th>Selling costs</th><td>Commissions (commonly 5–6% total, though negotiable), seller-paid closing costs, transfer taxes, concessions, staging, a home warranty. Plan on 7–8% all-in, not 5%.</td><td>$30,000</td></tr>
+            <tr><th>Total cost</th><td></td><td>$354,900</td></tr>
+            <tr><th>Projected profit</th><td>ARV minus total cost.</td><td>$45,100</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>Run the same deal with three months of holding instead of six, 5% to sell instead of 7.5%, and no contingency, and "profit" jumps to about $72,000. That's the spreadsheet that got someone excited. The $45,000 version is the one that happens.</p>
+
+        <h2>The two tests that make the walk-away decision</h2>
+        <p>Profit in dollars isn't enough on its own. Run both:</p>
+        <ul>
+          <li><strong>Margin on ARV.</strong> Profit divided by ARV. Below roughly 10%, a single surprise (one bad comp, one month of delay, one unexpected sewer line) turns the deal into a loss. In the example: $45,100 / $400,000 = 11.3%. Thin but workable. Most experienced flippers want 12–15% on a standard flip and more on anything unusual.</li>
+          <li><strong>Return on cash.</strong> Profit divided by the cash you actually put in (down payment, closing costs, rehab draws you fund, carrying costs), annualized for the holding period. $45,100 on $80,000 of cash over six months is 56% a year on paper; on $80,000 over ten months it's 34%. This is the number that compares one deal to another and to just not doing it.</li>
+        </ul>
+        <p>If either test fails at the conservative ARV, walk. The deals that lose money are almost never the ones that looked bad on paper. They're the ones that looked fine with an optimistic ARV and a three-month timeline.</p>
+
+        <h2>The items that get left off</h2>
+        <p>From flip books I've closed, in rough order of how often they were missing from the original analysis:</p>
+        <ul class="checklist">
+          <li>Builder's risk or vacant-property insurance, which can run two to three times a standard policy</li>
+          <li>Extension fees on the hard-money loan when the timeline slips past the original term</li>
+          <li>Permit fees and the inspection-driven rework they trigger</li>
+          <li>Utility deposits and reconnection</li>
+          <li>Dumpsters and haul-off, usually underestimated by half</li>
+          <li>Seller concessions at sale, because buyers at the finished price ask for them</li>
+          <li>Property taxes reassessed after purchase, in states that reassess on sale</li>
+          <li>Your own time, if you're managing the job instead of paying a GC</li>
+        </ul>
+
+        <h2>Tax and entity notes, briefly</h2>
+        <p>Flip profit is ordinary income, not capital gain, for most people doing it as a business, and it's usually subject to self-employment tax. That's a 30–45% haircut on the profit line depending on your bracket, which is one more reason a thin deal isn't worth it. Run flips through an entity set up for the activity, keep each project's costs in its own job in the books, and capitalize the costs to the property until it sells. A flip isn't a rental: it's inventory. Your preparer will want the project cost ledger at year-end, and if you've been coding rehab to "repairs" on a P&amp;L, that's a cleanup.</p>
+
+        <blockquote>
+          <p><strong>The controller's version of the 70% rule:</strong> if the deal needs the optimistic ARV, the short timeline, and no contingency to work, it doesn't work. Price every line conservatively, and let the good deals be obvious.</p>
+        </blockquote>
+
+        <p>Flip analysis is the same discipline as any project costing: a budget, a job, and a comparison of estimate to actual when it closes. The <a href="/guides/quickbooks-job-costing-contractors/">job costing guide</a> covers the QuickBooks side of tracking each property as its own job.</p>
+
+
+        <div class="cta-box">
+          <h3>Run the full cost stack in two minutes.</h3>
+          <p>The Fix &amp; Flip Deal Analyzer builds the complete analysis above: ARV from comps, rehab with contingency, holding and financing by the month, selling costs, both profit tests, and a conservative-versus-optimistic comparison so you can see which spreadsheet you're looking at.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="https://practicalcontroller.gumroad.com/l/fix-flip-deal-analyzer">Get the Deal Analyzer ($39)</a>
+            <a class="btn ghost" href="/templates/">Browse the templates</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>What is the 70% rule in house flipping?</summary>
+            <div class="a"><p>A screening shortcut: maximum purchase price equals 70% of the after-repair value minus estimated rehab cost. The 30% is meant to cover holding, financing, selling costs, and profit. It's useful as a first filter and unreliable as a final analysis, especially on lower-priced properties and longer rehabs.</p></div>
+          </details>
+          <details>
+            <summary>How do I calculate ARV for a flip?</summary>
+            <div class="a"><p>Use three to five sold comparables from the last 90 days, within about a half mile, with similar size and bed and bath count, renovated to the level you plan. Adjust for differences and use the low end of the adjusted range, not the average.</p></div>
+          </details>
+          <details>
+            <summary>What holding costs should I include in a flip analysis?</summary>
+            <div class="a"><p>Property taxes, insurance (vacant or builder's risk, which costs more than a homeowner policy), utilities, HOA dues, lawn and security, and loan interest, all multiplied by the full timeline: rehab plus listing plus days on market plus closing. Six months is a realistic default.</p></div>
+          </details>
+          <details>
+            <summary>How much profit should a fix and flip make?</summary>
+            <div class="a"><p>Test two numbers: profit as a percentage of ARV, where most experienced flippers want 12–15% and below 10% is fragile, and annualized return on the cash actually invested. If either fails at a conservative ARV, the deal is too thin.</p></div>
+          </details>
+          <details>
+            <summary>Is flip profit taxed as capital gains?</summary>
+            <div class="a"><p>For most people flipping as a business, no. Flip profit is ordinary income and typically subject to self-employment tax. The property is inventory, so costs are capitalized to the project until sale. Confirm your situation with a tax preparer.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance on analyzing a real estate project, not investment, tax, or legal advice. Cost ranges are illustrative; markets, lenders, and local taxes vary. Confirm financing terms with your lender and tax treatment with your preparer.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free download</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Practitioner guides on controller-grade books, the close, and cleaner reporting. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/fix-and-flip-deal-analysis-numbers-that-kill-a-deal -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for planning accounting work and software migrations, and is not accounting, tax, or legal advice. Inventory costing method changes in particular carry tax consequences &mdash; consult your tax preparer. Verify all dates and platform limits against Intuit's current documentation for your specific version. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

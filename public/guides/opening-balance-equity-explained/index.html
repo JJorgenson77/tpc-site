@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opening Balance Equity in QuickBooks: What It Is, Why It&#x27;s Not Zero, and How to Clear It — The Practical Controller</title>
+<meta name="description" content="Opening Balance Equity is a QuickBooks holding account that should be zero. Where the balance comes from (new accounts, inventory setup, bank feeds, conversions), how to trace each piece, and the journal entries that clear it properly.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/opening-balance-equity-explained/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/opening-balance-equity-explained/">
+<meta property="og:title" content="Opening Balance Equity: what it is, why it&#x27;s not zero, and how to clear it">
+<meta property="og:description" content="QuickBooks parks every unexplained opening balance here. Where it comes from, how to trace each piece, and the entries that clear it to zero without hiding anything.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Opening Balance Equity: what it is, why it&#x27;s not zero, and how to clear it.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Opening Balance Equity: what it is, why it's not zero, and how to clear it",
+      "datePublished": "2026-10-26",
+      "dateModified": "2026-10-26",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/opening-balance-equity-explained/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Opening Balance Equity",
+          "item": "https://thepracticalcontroller.com/guides/opening-balance-equity-explained/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Opening Balance Equity in QuickBooks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An equity account QuickBooks creates automatically to hold the offsetting side of opening balances entered during setup: new accounts with starting balances, inventory quantities on hand, opening receivables and payables, and differences from a file conversion. It's meant to be temporary and should be cleared to zero."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should Opening Balance Equity be zero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A correctly set-up file has OBE at zero. Any balance means an opening balance was entered without being assigned to its real source (retained earnings, owner's equity, or a specific balance sheet account) and needs to be traced and cleared."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I clear Opening Balance Equity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Run a QuickReport on the account for all dates, group the transactions by source, delete any duplicate opening balances, then post a journal entry moving each remaining piece to where it belongs: retained earnings for prior-period activity, owner's contributions or capital stock for owner money, or the specific liability or asset account it offsets. Document each piece."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I just move Opening Balance Equity to Retained Earnings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A single-line reclass clears the account but hides whatever was in it. If part of the balance was a dropped liability or a conversion error, the books stay wrong. Trace each component first; most of it may well end up in retained earnings, but not all of it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does Opening Balance Equity have a balance after converting to QuickBooks Online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The conversion tool posts any difference it can't match between the Desktop and Online files to OBE, most commonly the inventory revaluation from average cost to FIFO and payroll detail it couldn't reconstruct. Each piece has to be identified in the tie-out and posted to its proper account."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; Migration remediation</div>
+    <h1>Opening Balance Equity: what it is, why it's not zero, and how to clear it</h1>
+    <p class="byline">By Jon Jorgenson, controller &middot; Published October 26, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> Opening Balance Equity (OBE) is an account QuickBooks creates on its own to hold the offset for opening balances you enter without saying where they came from: a new bank account with a starting balance, inventory quantities added on setup, a converted file's unmatched differences. It is supposed to be a temporary holding account, and a correct set of books has it at zero. A balance in OBE means something was set up without being explained. Trace each piece to its source, post it to the right equity or balance sheet account, and leave OBE empty.</p>
+        </div>
+
+
+        <p>Opening Balance Equity is the account every accountant checks first on a new client file, because it's the fastest tell of how the books were built. Zero means someone set the file up deliberately. Anything else means balances were typed in and the offset was left wherever QuickBooks put it. Here's where the balance comes from, how to find each piece, and the entries that clear it without just shoving it into retained earnings and hoping.</p>
+
+        <h2>Why QuickBooks has this account at all</h2>
+        <p>Double-entry needs two sides. When you create a bank account in QuickBooks and type an opening balance of $25,000, QuickBooks has to credit something to make the debit to the bank balance. It doesn't know what, so it created a special equity account to hold the other side and named it Opening Balance Equity. Same when you set up an inventory item with a quantity on hand and a cost, or a fixed asset with an existing value, or a customer with an opening receivable. The amount lands in OBE until you tell QuickBooks where it really belongs.</p>
+        <p>That's the whole design: a parking lot. The intent is that once the file is set up, you move everything out of the lot and into the correct equity or balance sheet accounts, and OBE goes to zero and stays there. Intuit's own guidance says as much. The problem is that nobody does the second step.</p>
+
+        <h2>Where the balance comes from</h2>
+        <p>In a file that's been around a few years, OBE is usually several unrelated things stacked on top of each other. The common sources, roughly in order of how often I find them:</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Sources of an OBE balance and where each belongs</caption>
+          <thead><tr><th>Source</th><th>How it got there</th><th>Where it should go</th></tr></thead>
+          <tbody>
+            <tr><th>Opening balances on new accounts</th><td>Bank, credit card, loan, or fixed asset created with a starting balance typed into the account setup.</td><td>Retained earnings (if the balance represents prior-period activity), owner's equity or contributed capital (if it's the owner's money), or the actual offsetting account (a loan balance offsets a fixed asset, not equity).</td></tr>
+            <tr><th>Inventory setup</th><td>Items created with a quantity on hand and cost. QuickBooks debits Inventory Asset and credits OBE.</td><td>Retained earnings, or the purchase account if the inventory was bought in the current period and the bill was never entered.</td></tr>
+            <tr><th>Bank feed first-time setup</th><td>Connecting a bank feed in QBO and accepting an opening balance transaction QuickBooks suggests.</td><td>Usually a duplicate of an opening balance already entered elsewhere, or a reconciled balance that should be retained earnings.</td></tr>
+            <tr><th>Opening A/R and A/P</th><td>Customers or vendors set up with opening balances rather than actual invoices and bills.</td><td>Retained earnings, since those balances represent prior-period revenue and expense. Better: delete them and enter the actual open invoices and bills.</td></tr>
+            <tr><th>Desktop-to-Online conversion</th><td>Any difference the conversion tool couldn't match between the two files, including inventory revaluation from average cost to FIFO and payroll it couldn't reconstruct.</td><td>Depends entirely on the tie-out. Inventory revaluation to a labeled equity line or retained earnings; payroll differences to the liability accounts they belong in; genuine errors corrected at the source.</td></tr>
+            <tr><th>Reconciliation adjustments</th><td>Someone clicked "adjust" to force a bank reconciliation to balance. Desktop posts these to a Reconciliation Discrepancies expense account, but some practitioners re-class them to OBE to hide them.</td><td>Found and fixed. A reconciliation adjustment is an error with a name; it goes nowhere until you know what it was.</td></tr>
+            <tr><th>Prior-year entity changes</th><td>Converting a sole prop to an S corp, or a partner buyout, set up by entering new equity balances.</td><td>The specific equity accounts: capital stock, additional paid-in capital, partner capital, distributions.</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h2>How to trace it</h2>
+        <p>Don't start with the balance. Start with the transactions.</p>
+        <ol class="steps">
+          <li><strong>Run a QuickReport on OBE for all dates.</strong> Every transaction that ever touched the account, in date order. In a clean file this is a short list.</li>
+          <li><strong>Group by type.</strong> Opening balance entries on accounts look like deposits or journal entries dated the account's start date. Inventory setup shows as inventory adjustments. Conversion differences are dated the conversion date and often memo'd as such. Reconciliation adjustments carry that memo.</li>
+          <li><strong>For each group, find the counterpart.</strong> An opening bank balance of $25,000 on January 1, 2023 either represents a balance that should be in retained earnings (the business existed before the file) or the owner's initial deposit (contributed capital). The bank statement and the prior tax return tell you which.</li>
+          <li><strong>Check for duplicates first.</strong> The most common OBE fix isn't a reclass; it's a deletion. An opening balance typed on the account, plus the same balance entered again as a journal entry, plus a bank feed opening balance accepted on top: three entries, one real balance. Deleting the extras usually clears half the account.</li>
+          <li><strong>Document each piece</strong> on a working paper: date, amount, source, destination, support. If you can't name the destination, you haven't finished tracing.</li>
+        </ol>
+
+        <h2>The entries that clear it</h2>
+        <p>Once each piece has a home, the entries are simple. A few examples, with OBE carrying a credit balance of $40,000 made up of the following:</p>
+        <pre><code>Opening bank balance (prior-period earnings)        25,000
+Inventory setup, bought in prior years               12,000
+Owner's initial deposit, same account setup           3,000
+                                                     ------
+OBE credit balance                                   40,000</code></pre>
+        <p>The clearing entry, dated the last day of the earliest open period (or the conversion date, if that's the source):</p>
+        <pre><code>Dr  Opening Balance Equity                 40,000
+    Cr  Retained Earnings                              37,000
+    Cr  Owner's Contributions (or Capital Stock)        3,000
+Memo: Clear OBE to source accounts per working paper dated ...</code></pre>
+        <p>If the file is QuickBooks Desktop and you're loading several of these, this is exactly what a journal-entry <a href="/guides/how-to-create-iif-file-journal-entries/">IIF import</a> is for. Build the entries in a spreadsheet with the working paper references in the memo, validate, import once.</p>
+        <p>For a converted file, the destination is whatever the tie-out says. Inventory revaluation from the average-cost-to-FIFO recalculation goes to a labeled equity line or retained earnings, after you've documented it item by item (see <a href="/guides/inventory-costing-after-quickbooks-conversion-fifo-form-3115/">inventory costing after a conversion</a>). A payroll liability the converter dropped goes back to the payroll liability account, not to equity. A sales tax difference goes to sales tax payable. The entries correct the balance sheet, and OBE ends up at zero as a consequence.</p>
+
+        <h2>What not to do</h2>
+        <ul>
+          <li><strong>Don't dump it to retained earnings in one line.</strong> It clears the account and hides the problem. If part of the balance was a payroll liability that got dropped, it's now permanently wrong and the file looks clean. The single-line reclass is the most common thing I undo on a new client.</li>
+          <li><strong>Don't make the account inactive.</strong> The balance is still there, it's just not on the drop-down. And QuickBooks will recreate the account the next time it needs it.</li>
+          <li><strong>Don't rename it.</strong> Some practitioners rename OBE to something innocuous. Same problem, worse optics.</li>
+          <li><strong>Don't let it be the plug for a tie-out.</strong> On a conversion, "OBE is zero" is the finish line, but only after every variance has been identified. Zeroing OBE first and backing into the rest is the thing the tie-out exists to prevent.</li>
+        </ul>
+
+        <h2>Keeping it at zero</h2>
+        <p>Three habits. Enter opening balances through real transactions (a deposit from Owner's Contributions, an actual bill, an actual invoice) instead of the account setup screen. Add OBE to the <a href="/guides/month-end-close-checklist/">month-end close</a> as a line that must read zero. And on any conversion, don't sign off until the working paper shows every dollar that passed through it.</p>
+
+        <blockquote>
+          <p><strong>The tell:</strong> OBE is the one account on the balance sheet that has no business existing. If it has a balance, the file is telling you where to look first.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>Clear OBE with the entries documented.</h3>
+          <p>On a converted file, the Conversion Tie-Out &amp; Sign-Off workbook walks all 26 areas, Opening Balance Equity included, and logs each exception so the clearing entries have support. For bulk clearing entries in Desktop, the IIF Journal Entry Generator builds the import file from your working paper.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="https://practicalcontroller.gumroad.com/l/conversion-tie-out-sign-off">Get the Tie-Out workbook ($29)</a>
+            <a class="btn ghost" href="https://practicalcontroller.gumroad.com/l/iif-je-generator">IIF JE Generator ($49)</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>What is Opening Balance Equity in QuickBooks?</summary>
+            <div class="a"><p>An equity account QuickBooks creates automatically to hold the offsetting side of opening balances entered during setup: new accounts with starting balances, inventory quantities on hand, opening receivables and payables, and differences from a file conversion. It's meant to be temporary and should be cleared to zero.</p></div>
+          </details>
+          <details>
+            <summary>Should Opening Balance Equity be zero?</summary>
+            <div class="a"><p>Yes. A correctly set-up file has OBE at zero. Any balance means an opening balance was entered without being assigned to its real source (retained earnings, owner's equity, or a specific balance sheet account) and needs to be traced and cleared.</p></div>
+          </details>
+          <details>
+            <summary>How do I clear Opening Balance Equity?</summary>
+            <div class="a"><p>Run a QuickReport on the account for all dates, group the transactions by source, delete any duplicate opening balances, then post a journal entry moving each remaining piece to where it belongs: retained earnings for prior-period activity, owner's contributions or capital stock for owner money, or the specific liability or asset account it offsets. Document each piece.</p></div>
+          </details>
+          <details>
+            <summary>Can I just move Opening Balance Equity to Retained Earnings?</summary>
+            <div class="a"><p>A single-line reclass clears the account but hides whatever was in it. If part of the balance was a dropped liability or a conversion error, the books stay wrong. Trace each component first; most of it may well end up in retained earnings, but not all of it.</p></div>
+          </details>
+          <details>
+            <summary>Why does Opening Balance Equity have a balance after converting to QuickBooks Online?</summary>
+            <div class="a"><p>The conversion tool posts any difference it can't match between the Desktop and Online files to OBE, most commonly the inventory revaluation from average cost to FIFO and payroll detail it couldn't reconstruct. Each piece has to be identified in the tie-out and posted to its proper account.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance on QuickBooks setup and cleanup, not accounting, tax, or legal advice. Equity classifications depend on your entity type; confirm the destination accounts with your tax preparer.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free download</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Practitioner guides on controller-grade books, the close, and cleaner reporting. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/opening-balance-equity-explained -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for planning accounting work and software migrations, and is not accounting, tax, or legal advice. Inventory costing method changes in particular carry tax consequences &mdash; consult your tax preparer. Verify all dates and platform limits against Intuit's current documentation for your specific version. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IIF Import Errors Decoded: The Ten You&#x27;ll Hit in QuickBooks Desktop and What Each One Means — The Practical Controller</title>
+<meta name="description" content="The ten most common QuickBooks Desktop IIF import errors, what causes each (unbalanced entries, account name mismatches, tab misalignment, date formats, closed periods, duplicate names, encoding), and how to fix the file before you re-import.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/iif-import-errors-decoded/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/iif-import-errors-decoded/">
+<meta property="og:title" content="IIF import errors decoded: the ten you&#x27;ll hit and what each one means">
+<meta property="og:description" content="Unbalanced transaction, invalid account, wrong number of columns, closed period. What each IIF error means, what caused it, and the fix. With the pre-import checks that prevent most of them.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="IIF import errors decoded: the ten you&#x27;ll hit and what each one means.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "IIF import errors decoded: the ten you'll hit and what each one means",
+      "datePublished": "2026-10-26",
+      "dateModified": "2026-10-26",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/iif-import-errors-decoded/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "IIF import errors decoded",
+          "item": "https://thepracticalcontroller.com/guides/iif-import-errors-decoded/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does my IIF import say the transaction is not in balance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Inside each TRNS/SPL/ENDTRNS block, the amounts must sum to exactly zero, with debits positive and credits negative. A sign error, a rounding difference from a spreadsheet formula, or a deleted split line breaks it. Round amounts to two decimals before export and add a check column that sums each entry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does QuickBooks say the account is invalid when importing an IIF file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The ACCNT field must match the account's full name exactly, including parent levels separated by colons (for example, Expenses:Utilities:Electric). Trailing spaces, capitalization, and punctuation differences all fail. Export the chart of accounts to IIF and build the account column from those exact names."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I undo an IIF import in QuickBooks Desktop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. There is no undo for an IIF import. Back up the company file before importing, test with a single transaction first, and verify the count and totals that posted against the file."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did only some of my IIF transactions import?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Desktop can partially import a file, posting the rows it could read and skipping the rest without a complete error list. Common causes are a missing ENDTRNS, a shifted column in some rows, or names that conflict with existing list entries. Compare the number of transactions in the file to the number that posted in a Journal report for the import dates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What date format does an IIF file need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MM/DD/YYYY as text is the safe choice. ISO dates, two-digit years, and spreadsheet date serial numbers can fail or post to the wrong year. Check the dates in the exported text file, not in the spreadsheet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does an IIF file work with QuickBooks Online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. IIF is a QuickBooks Desktop format only. QuickBooks Online imports CSV or Excel files through its own import tools, or through third-party import apps."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; IIF imports</div>
+    <h1>IIF import errors decoded: the ten you'll hit and what each one means</h1>
+    <p class="byline">By Jon Jorgenson, controller &middot; Published October 26, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> Most IIF import failures come from one of ten causes, and nearly all of them are visible in the file before you import if you know what to look for: an entry that doesn't net to zero, an account name that doesn't exactly match the chart, a tab shifted by one column, a date in the wrong format, a transaction dated in a closed period, a name that already exists as a different list type, a header row that doesn't match the data rows, a missing ENDTRNS, stray characters from the spreadsheet export, or a field over its length limit. Here's each one, what QuickBooks says when it happens, and the fix.</p>
+        </div>
+
+
+        <p>QuickBooks Desktop's IIF import has two failure modes, and the second is worse. The first is an error message, which at least tells you something went wrong. The second is a silent partial import: the file loads, some transactions post, and the rest just don't, with no list of which. That's why the pre-import checks at the end of this guide matter more than the error decoder. But you'll still hit errors, so here's what they mean.</p>
+        <p>If you're new to the format, start with <a href="/guides/what-is-an-iif-file/">what an IIF file is</a> and <a href="/guides/how-to-create-iif-file-journal-entries/">how to build one for journal entries</a>. This guide assumes you've got a file and it won't load.</p>
+
+        <h2>The ten errors</h2>
+
+        <h3>1. "Transaction not in balance"</h3>
+        <p><strong>Cause:</strong> the debits and credits inside one TRNS/SPL/ENDTRNS block don't sum to zero. In IIF, debits are positive and credits are negative, and the TRNS line's amount plus every SPL line's amount must equal exactly 0.00. The usual culprits are a sign error on one line, a rounding difference from a spreadsheet formula (a line showing 33.33 that's really 33.333), or a split line that got deleted.<br>
+        <strong>Fix:</strong> add a check column in the spreadsheet that sums each entry and flags anything that isn't 0.00. Round every amount to two decimals <em>before</em> you export, not in the display format.</p>
+
+        <h3>2. "Error on line N: invalid account" or "account does not exist"</h3>
+        <p><strong>Cause:</strong> the ACCNT field doesn't exactly match an account name in the chart. IIF matches on the full name, including the parent, with a colon between levels: <code>Expenses:Utilities:Electric</code>, not <code>Electric</code>. Trailing spaces, an ampersand written as "and," or a capital letter difference all fail. If you use account numbers, the name QuickBooks matches on may include the number prefix depending on your preference setting.<br>
+        <strong>Fix:</strong> export the chart of accounts to IIF (File &gt; Utilities &gt; Export &gt; Lists to IIF Files) and paste the exact names into a lookup sheet. Build the ACCNT column from that lookup, never by typing.</p>
+
+        <h3>3. "Wrong number of columns" or fields landing in the wrong place</h3>
+        <p><strong>Cause:</strong> a tab is missing or extra somewhere in a row, so every field after it shifts one column. Common when a memo contains a tab character, when a spreadsheet cell was blank and the export dropped the delimiter, or when the header row has a different column count from the data rows. QuickBooks may not error at all; it may just put the memo in the amount field and fail the balance check instead.<br>
+        <strong>Fix:</strong> open the exported file in a plain text editor with "show whitespace" on and confirm every row has the same number of tabs as the header. Strip tabs and line breaks from memo and name fields before export.</p>
+
+        <h3>4. "Invalid date" or transactions posting to the wrong year</h3>
+        <p><strong>Cause:</strong> the DATE field isn't in a format QuickBooks recognizes, or it's in a format that's ambiguous. <code>MM/DD/YYYY</code> is the safe form. A spreadsheet that exports <code>2026-03-15</code>, or <code>3/15/26</code> interpreted as 1926, or a date serial number like <code>46096</code>, will either fail or post to the wrong period.<br>
+        <strong>Fix:</strong> format the date column as text in MM/DD/YYYY before export. Then check the first and last transaction dates in the text file, not the spreadsheet.</p>
+
+        <h3>5. "You cannot record a transaction in a closed period"</h3>
+        <p><strong>Cause:</strong> the transaction date is on or before the closing date set in Company &gt; Set Closing Date. The import respects the closing date and the password.<br>
+        <strong>Fix:</strong> if the entries genuinely belong in the closed period (prior-year adjustments from the preparer, say), temporarily move the closing date, import, and set it back, with a note in the file. If they don't, the date column is wrong; see error 4.</p>
+
+        <h3>6. "The name is already in use" or "name is already used as a different list type"</h3>
+        <p><strong>Cause:</strong> the NAME field on a transaction line references a name that exists in QuickBooks, but as a different type. "Smith Construction" is a vendor in the file and the IIF line treats it as a customer, or the name exists as an Other Name. Desktop keeps one name space across all lists, so the same string can't be both.<br>
+        <strong>Fix:</strong> decide which list the name belongs in. For imports that need both (a customer who is also a vendor), convention is to suffix one, like "Smith Construction (V)." Journal-entry imports often don't need a name at all; leave NAME blank unless the line hits A/R or A/P, which require one.</p>
+
+        <h3>7. "Error on line 1" or nothing imports and no error appears</h3>
+        <p><strong>Cause:</strong> the header rows are wrong. Every transaction import needs the three header lines, <code>!TRNS</code>, <code>!SPL</code>, and <code>!ENDTRNS</code>, with the column names in the same order the data rows use. A header that says <code>!TRNS TRNSID TRNSTYPE DATE ACCNT</code> while the data rows are ordered <code>TRNSTYPE DATE ACCNT</code> maps every field wrong. A file saved with a UTF-8 byte-order mark puts invisible characters before the first <code>!</code>, and QuickBooks doesn't see a header at all.<br>
+        <strong>Fix:</strong> copy the header block from a known-good file or from a QuickBooks IIF export. Save as plain tab-delimited text, ANSI or UTF-8 <em>without</em> BOM, with the .iif extension.</p>
+
+        <h3>8. "Missing ENDTRNS" or entries merging into each other</h3>
+        <p><strong>Cause:</strong> a transaction block isn't terminated. Without the ENDTRNS line, QuickBooks reads the next TRNS line as another split of the current entry, which then fails the balance check or posts as one giant entry.<br>
+        <strong>Fix:</strong> count TRNS lines and ENDTRNS lines; they must be equal. Build the file so ENDTRNS is generated as part of each entry, not added by hand.</p>
+
+        <h3>9. "Field too long" or truncated memos and names</h3>
+        <p><strong>Cause:</strong> a value exceeds the field's length limit. Names top out at 41 characters, account names at 31 per level, memos at a few hundred depending on the transaction type. QuickBooks may reject the row or silently truncate.<br>
+        <strong>Fix:</strong> add a length check column in the spreadsheet. Shorten at the source rather than letting QuickBooks decide what to cut.</p>
+
+        <h3>10. Special characters and encoding</h3>
+        <p><strong>Cause:</strong> curly quotes, em dashes, accented characters, or non-breaking spaces pasted from Word or a web page. Some show up as garbage in the memo; some break the row entirely. The ampersand and colon are fine in memos but a colon in an account or name field is read as a sub-level separator.<br>
+        <strong>Fix:</strong> keep names and accounts to plain letters, numbers, spaces, and a small set of punctuation. Run a find-and-replace for curly quotes and dashes before export. If a vendor's legal name has a colon in it, it can't be a QuickBooks name as-is.</p>
+
+        <h2>Reading the IIF import log</h2>
+        <p>Desktop writes an error log when an import fails (the dialog offers to show it, and it saves alongside the IIF file). Line numbers in the log count from the top of the file, including header rows, so "line 14" is the eleventh data row if you have three headers. Open the IIF in a text editor with line numbers, not in Excel, which renumbers and reformats.</p>
+        <p>And the log only covers the rows that threw errors. Always compare the count of transactions in the file to the count that posted (run a Journal report filtered to the import date range) and confirm the totals tie. Silent partial imports are the expensive kind.</p>
+
+        <h2>The pre-import checks that prevent most of this</h2>
+        <ul class="checklist">
+          <li>Back up the company file. IIF imports have no undo.</li>
+          <li>Every entry sums to exactly 0.00, with amounts rounded to two decimals before export</li>
+          <li>Every ACCNT value matches the chart export exactly, full path with colons</li>
+          <li>Every row has the same number of tabs as the header</li>
+          <li>Dates are text in MM/DD/YYYY, within the open period</li>
+          <li>TRNS count equals ENDTRNS count</li>
+          <li>Names are blank or match an existing name of the correct list type</li>
+          <li>No curly quotes, tabs, or line breaks inside any field</li>
+          <li>File saved as tab-delimited .iif, no byte-order mark</li>
+          <li>Test with one entry first. Then the rest.</li>
+        </ul>
+
+        <blockquote>
+          <p><strong>The habit that fixes it permanently:</strong> never hand-type an IIF. Build it in a spreadsheet with lookups for account names, a balance check per entry, and a length check per field, and generate the header and ENDTRNS lines from the template. The errors above are almost all typing errors wearing a technical name.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>Catch every one of these before you import.</h3>
+          <p>The IIF Import Field Guide &amp; Checker validates a file against all ten checks above before it touches QuickBooks: balance per entry, account name matching, column alignment, dates, names, lengths, and headers. The IIF Toolkit bundles it with the Journal Entry Generator that builds clean files in the first place.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="https://practicalcontroller.gumroad.com/l/iif-field-guide-checker">Get the Field Guide &amp; Checker ($34)</a>
+            <a class="btn ghost" href="https://practicalcontroller.gumroad.com/l/iif-toolkit">IIF Toolkit bundle ($69)</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Why does my IIF import say the transaction is not in balance?</summary>
+            <div class="a"><p>Inside each TRNS/SPL/ENDTRNS block, the amounts must sum to exactly zero, with debits positive and credits negative. A sign error, a rounding difference from a spreadsheet formula, or a deleted split line breaks it. Round amounts to two decimals before export and add a check column that sums each entry.</p></div>
+          </details>
+          <details>
+            <summary>Why does QuickBooks say the account is invalid when importing an IIF file?</summary>
+            <div class="a"><p>The ACCNT field must match the account's full name exactly, including parent levels separated by colons (for example, Expenses:Utilities:Electric). Trailing spaces, capitalization, and punctuation differences all fail. Export the chart of accounts to IIF and build the account column from those exact names.</p></div>
+          </details>
+          <details>
+            <summary>Can I undo an IIF import in QuickBooks Desktop?</summary>
+            <div class="a"><p>No. There is no undo for an IIF import. Back up the company file before importing, test with a single transaction first, and verify the count and totals that posted against the file.</p></div>
+          </details>
+          <details>
+            <summary>Why did only some of my IIF transactions import?</summary>
+            <div class="a"><p>Desktop can partially import a file, posting the rows it could read and skipping the rest without a complete error list. Common causes are a missing ENDTRNS, a shifted column in some rows, or names that conflict with existing list entries. Compare the number of transactions in the file to the number that posted in a Journal report for the import dates.</p></div>
+          </details>
+          <details>
+            <summary>What date format does an IIF file need?</summary>
+            <div class="a"><p>MM/DD/YYYY as text is the safe choice. ISO dates, two-digit years, and spreadsheet date serial numbers can fail or post to the wrong year. Check the dates in the exported text file, not in the spreadsheet.</p></div>
+          </details>
+          <details>
+            <summary>Does an IIF file work with QuickBooks Online?</summary>
+            <div class="a"><p>No. IIF is a QuickBooks Desktop format only. QuickBooks Online imports CSV or Excel files through its own import tools, or through third-party import apps.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance on QuickBooks Desktop IIF imports, not accounting, tax, or legal advice. Field limits and import behavior vary by Desktop version and release; test on a backup before importing into a live file.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free download</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Practitioner guides on controller-grade books, the close, and cleaner reporting. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/iif-import-errors-decoded -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for planning accounting work and software migrations, and is not accounting, tax, or legal advice. Inventory costing method changes in particular carry tax consequences &mdash; consult your tax preparer. Verify all dates and platform limits against Intuit's current documentation for your specific version. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

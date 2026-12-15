@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Costing in QuickBooks for Contractors and Trades — The Practical Controller</title>
+<meta name="description" content="How to set up job costing in QuickBooks so you know which jobs actually make money: items vs. accounts, costing labor and burden, estimates vs. actuals, and the mistakes that quietly break it.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/quickbooks-job-costing-contractors/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/quickbooks-job-costing-contractors/">
+<meta property="og:title" content="Job costing in QuickBooks for contractors and trades">
+<meta property="og:description" content="Set it up so you know which jobs make money while you can still do something about it: items, labor burden, estimates vs. actuals.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Job costing in QuickBooks for contractors and trades.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Job costing in QuickBooks for contractors and trades",
+        "datePublished": "2026-10-20",
+        "dateModified": "2026-10-20",
+        "author": {"@type": "Person", "name": "Jon Jorgenson", "jobTitle": "Controller", "url": "https://thepracticalcontroller.com/about/"},
+        "publisher": {"@type": "Organization", "name": "The Practical Controller", "url": "https://thepracticalcontroller.com/"},
+        "mainEntityOfPage": "https://thepracticalcontroller.com/guides/quickbooks-job-costing-contractors/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thepracticalcontroller.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://thepracticalcontroller.com/guides/"},
+          {"@type": "ListItem", "position": 3, "name": "Job costing in QuickBooks", "item": "https://thepracticalcontroller.com/guides/quickbooks-job-costing-contractors/"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "What is job costing in QuickBooks?",
+           "acceptedAnswer": {"@type": "Answer", "text": "Job costing ties every cost and every dollar of revenue to the specific job that generated it, so you can see the profit on each job rather than only the company total. In QuickBooks you do it by setting up each job as a customer job or sub-customer and coding costs and revenue to it with items."}},
+          {"@type": "Question", "name": "Why should I use items instead of accounts for job costing?",
+           "acceptedAnswer": {"@type": "Answer", "text": "Because QuickBooks job-costing reports are driven by items, not accounts. If you code a bill straight to an expense account, it hits the P&L but it won't show up properly in Job Profitability or Estimates vs. Actuals. Using two-sided items lets the same item carry both the cost and the revenue to the job."}},
+          {"@type": "Question", "name": "How do I job-cost labor in QuickBooks?",
+           "acceptedAnswer": {"@type": "Answer", "text": "Track time to each job and run payroll so wages flow to the job, and add labor burden, the employer taxes, insurance, and benefits on top of the wage, so the job carries the true cost of labor, not just the base pay. Leaving burden out understates job cost and overstates margin."}},
+          {"@type": "Question", "name": "What are the most common job costing mistakes?",
+           "acceptedAnswer": {"@type": "Answer", "text": "Coding costs to accounts instead of items, forgetting to cost payroll and labor burden to jobs, pushing overhead into jobs that should stay in overhead, not entering estimates so you can't compare to actuals, and never costing owner or field time. Any one of these makes the job reports lie."}}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; Job costing</div>
+    <h1>Job costing in QuickBooks for contractors and trades</h1>
+    <p class="byline">By Jon Jorgenson, controller &middot; Published October 20, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> Job costing ties every dollar of cost and revenue to the job that earned or spent it, so you learn which jobs make money while you can still do something about it. In QuickBooks it comes down to a few setup choices, jobs as customer jobs, costs and revenue coded with items, labor costed with burden, and the discipline to code everything to a job. Get the setup right and the reports tell the truth. Get it wrong and they lie convincingly.</p>
+        </div>
+
+        <p>Every contractor knows the company made money this year. Far fewer can tell you which jobs made it and which quietly lost it. That's the gap job costing closes, and in the trades it's the difference between bidding from data and bidding from hope. Here's how to set it up so the numbers are real.</p>
+
+        <h2>What job costing actually gives you</h2>
+        <p>Done right, job costing answers three questions the company-level P&amp;L can't: which jobs are profitable and which are bleeding, whether your bids match reality, and where the margin is leaking, labor, materials, or scope creep. You catch a losing job while it's running, not at year-end when it's history. For a sign shop, a GC, or any trade, that's the whole game.</p>
+
+        <h2>The setup that makes it work</h2>
+        <h3>1. Every job is a customer job</h3>
+        <p>Set up each project as a job under its customer (Desktop's Customers:Jobs, or sub-customers in QuickBooks Online). Every cost and every invoice then points at a job, and the reports roll up by job automatically.</p>
+        <h3>2. Code with items, not just accounts</h3>
+        <p>This is the one that trips people up. QuickBooks job-costing reports are driven by <strong>items</strong>, not accounts. Build a service and cost item for each type of work (labor, materials, subcontractor, equipment), and use two-sided items so the same item carries both the cost and the revenue to the job. Code a bill straight to an expense account and it hits your P&amp;L but vanishes from Job Profitability.</p>
+        <h3>3. Cost labor with burden</h3>
+        <p>Track time to jobs and run payroll so wages flow to the job. Then add <strong>labor burden</strong>, the employer taxes, workers' comp, insurance, and benefits layered on top of the base wage. A $30/hour field hand can cost $40 or more fully burdened. Leave burden out and every job looks more profitable than it is.</p>
+        <h3>4. Enter estimates</h3>
+        <p>Enter the estimate for each job so you can run Estimates vs. Actuals. Without the estimate in the file, you have actuals with nothing to measure them against, and the single most useful job report goes dark.</p>
+
+        <h2>The reports that pay for the discipline</h2>
+        <ul>
+          <li><strong>Job Profitability</strong> (summary and detail): revenue minus cost per job. The scoreboard.</li>
+          <li><strong>Estimates vs. Actuals:</strong> where each job is running over or under what you bid, by cost type.</li>
+          <li><strong>Job costs by vendor or item:</strong> where the money's going on a given job.</li>
+        </ul>
+        <p>These only work if the coding upstream is clean, which is why the setup matters more than the reporting. Garbage in, convincing garbage out.</p>
+
+        <h2>The mistakes that break it</h2>
+        <blockquote>
+          <p><strong>The five that make the reports lie:</strong> coding costs to accounts instead of items; not costing payroll and burden to jobs; pushing overhead into jobs that should stay in overhead; skipping estimates so there's nothing to compare against; and never costing owner or field time, which hides the most expensive labor on the job.</p>
+        </blockquote>
+        <p>Every one of these produces job reports that look authoritative and aren't. A job that shows 40% margin because you never costed labor burden isn't a 40% job, and bidding the next one off that number is how a busy shop stays broke.</p>
+
+        <h2>A note on construction WIP</h2>
+        <p>Longer construction jobs add a layer: work in process and over- or under-billing, where you recognize revenue on percentage of completion rather than when you invoice. QuickBooks has no native WIP schedule, so this is the report people end up building by hand every month, or in our <a href="https://practicalcontroller.gumroad.com/l/contractor-job-costing-wip">Contractor Job Costing &amp; WIP Schedule workbook</a>. That's its own discipline on top of clean job costing, but it rests on the same foundation, so get the job-cost setup solid first. It's also one of the areas that converts poorly between QuickBooks versions, if a move is on your radar, see <a href="/guides/quickbooks-desktop-to-online-what-converts/">what transfers from Desktop to Online</a>.</p>
+
+        <div class="cta-box">
+          <h3>Want job numbers you can bid from?</h3>
+          <p>Setting up job costing so the reports tell the truth, items, burden, estimates, and the review that keeps it clean, is core controller work. If you'd rather run it yourself, the Contractor Job Costing &amp; WIP Schedule workbook is the burden calculation and the percentage-of-completion schedule in a spreadsheet. Or The Practical Controller can set it up with you.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="/services/">Set up job costing</a>
+            <a class="btn ghost" href="https://practicalcontroller.gumroad.com/l/contractor-job-costing-wip">Job Costing &amp; WIP workbook, $129</a>
+            <a class="btn ghost" href="/templates/">Browse the templates</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>What is job costing in QuickBooks?</summary>
+            <div class="a"><p>Job costing ties every cost and dollar of revenue to the specific job that generated it, so you see profit per job rather than only the company total. You set up each job as a customer job or sub-customer and code costs and revenue to it with items.</p></div>
+          </details>
+          <details>
+            <summary>Why should I use items instead of accounts for job costing?</summary>
+            <div class="a"><p>QuickBooks job-costing reports are driven by items, not accounts. Coding a bill straight to an expense account hits the P&amp;L but won't show up properly in Job Profitability or Estimates vs. Actuals. Two-sided items let the same item carry both cost and revenue to the job.</p></div>
+          </details>
+          <details>
+            <summary>How do I job-cost labor in QuickBooks?</summary>
+            <div class="a"><p>Track time to each job and run payroll so wages flow to the job, then add labor burden, the employer taxes, insurance, and benefits on top of the wage, so the job carries the true cost of labor. Leaving burden out understates cost and overstates margin.</p></div>
+          </details>
+          <details>
+            <summary>What are the most common job costing mistakes?</summary>
+            <div class="a"><p>Coding costs to accounts instead of items, not costing payroll and burden to jobs, pushing overhead into jobs, skipping estimates, and never costing owner or field time. Any one of them makes the job reports lie.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance on job costing in QuickBooks, not accounting, tax, or legal advice. Adapt the setup to your trade, entity, and software.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free download</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Practitioner guides on job costing, the close, and controller-grade books. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/quickbooks-job-costing-contractors -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for planning accounting work and software migrations, and is not accounting, tax, or legal advice. Inventory costing method changes in particular carry tax consequences &mdash; consult your tax preparer. Verify all dates and platform limits against Intuit's current documentation for your specific version. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

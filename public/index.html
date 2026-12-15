@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Controller-Grade Workbooks for Accountants — The Practical Controller</title>
+<meta name="description" content="Tie-out protocols, IIF tools, and QuickBooks migration remediation workbooks for bookkeepers, accountants and ProAdvisors. Built by a working controller.">
+<link rel="canonical" href="https://thepracticalcontroller.com/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Practical Controller">
+<meta property="og:url" content="https://thepracticalcontroller.com/">
+<meta property="og:title" content="Controller-grade fixes for messy books and converted files">
+<meta property="og:description" content="Tie-out protocols, IIF tools, and migration remediation workbooks for the accountants who clean up after a conversion.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Controller-grade fixes for accountants cleaning up messy books and converted files.">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-home.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://thepracticalcontroller.com/#org",
+      "name": "The Practical Controller",
+      "url": "https://thepracticalcontroller.com/",
+      "description": "Controller-grade accounting workbooks, tie-out protocols, and QuickBooks migration remediation tools for bookkeepers, accountants, ProAdvisors and controllers.",
+      "founder": { "@id": "https://thepracticalcontroller.com/#jon" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://thepracticalcontroller.com/#jon",
+      "name": "Jon Jorgenson",
+      "jobTitle": "Controller",
+      "description": "Working controller specializing in QuickBooks Desktop and Online, chart of accounts design, job costing, and month-end close.",
+      "url": "https://thepracticalcontroller.com/about/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://thepracticalcontroller.com/#site",
+      "url": "https://thepracticalcontroller.com/",
+      "name": "The Practical Controller",
+      "publisher": { "@id": "https://thepracticalcontroller.com/#org" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is QuickBooks Desktop being discontinued?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. As of August 5, 2026, Intuit states that QuickBooks Desktop 2024 will not be discontinued in May 2027 and that there is no sunset deadline for this release. Version 24.0 receives continuous support and product maintenance, and Intuit is moving away from its historical three-year software lifecycle. Pro Plus, Premier Plus, Mac Plus and Enterprise are all covered, and existing subscribers can continue to renew. What remains true: Intuit stopped selling new US subscriptions for Pro Plus, Premier Plus and Mac Plus on September 30, 2024, and support for Desktop 2023 ended May 31, 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "If there is no deadline, why would I migrate off QuickBooks Desktop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For voluntary reasons, on your own timeline: integrations that only exist for the cloud product, remote and multi-user access, hiring staff who have never used Desktop, and subscription price increases. Intuit also no longer sells Pro, Premier or Mac Plus to new US customers, so the Desktop installed base only shrinks. Note that when any older version does reach end of support, bank feeds disconnect, payroll tax tables freeze, payment processing stops and security patches end — the software still opens, but it can no longer support a compliant close or payroll run."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What data does not transfer from QuickBooks Desktop to QuickBooks Online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Five categories generally do not carry over: payroll item detail including deductions, contributions, local taxes and garnishments; the Audit Trail and memorized or custom report templates; Desktop-only list features such as Price Levels, Billing Rate Levels and Sales Reps; past reconciliation reports; and third-party integrations, bank feed rules and user permissions. Inventory costing also changes, because Desktop Pro and Premier use average cost while QuickBooks Online has historically enforced FIFO."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does changing inventory costing method during a QuickBooks migration have tax consequences?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can. Moving from average cost to FIFO changes your cost of goods sold, and a change in inventory costing method is an accounting method change that may require filing IRS Form 3115. Consult your tax preparer before converting, not after."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I do before migrating from QuickBooks Desktop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Confirm you hold Primary Admin credentials, update to the latest release, take a full backup stored off the working machine, reconcile every bank and credit card account through the last closed month, and export Balance Sheet, Profit and Loss, A/R Aging Detail, A/P Aging Detail, Trial Balance and Payroll Summary as PDFs on the same cutoff date. Those exports are the only evidence you will have that the migration was correct."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --ink:#0f1b2b; --body:#37485c; --muted:#6b7a8d; --faint:#8a97a8;
+    --accent:#c2410c; --accent-soft:#fdf6f2; --accent-line:#e8d5c8;
+    --line:#e2e8f0; --bg:#ffffff; --panel:#f6f8fa;
+    --max:1080px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0; background:var(--bg); color:var(--body);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:17px; line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 24px;}
+  a{color:var(--accent); text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  h1,h2,h3{color:var(--ink); line-height:1.15; margin:0;}
+  .eyebrow{
+    font-size:12px; letter-spacing:.16em; text-transform:uppercase;
+    color:var(--faint); font-weight:700;
+  }
+
+  /* header */
+  header{border-bottom:1px solid var(--line); padding:18px 0;}
+  header .wrap{display:flex; align-items:center; justify-content:space-between; gap:16px;}
+  .logo{font-weight:800; color:var(--ink); font-size:17px; letter-spacing:-.01em;}
+  .logo span{color:var(--accent);}
+  nav a{color:var(--body); font-size:15px; margin-left:22px; font-weight:500;}
+  nav a:hover{color:var(--accent); text-decoration:none;}
+  @media(max-width:640px){ nav{display:none;} }
+
+  /* hero */
+  .hero{padding:64px 0 8px;}
+  .hero h1{font-size:46px; letter-spacing:-.02em; max-width:24ch;}
+  .hero .deck{font-size:19px; color:var(--muted); margin:18px 0 28px; max-width:60ch;}
+  .rule{height:3px; width:56px; background:var(--accent); margin:22px 0 0;}
+  .btns{display:flex; gap:12px; flex-wrap:wrap;}
+  .btn{
+    display:inline-block; padding:13px 22px; border-radius:4px;
+    font-weight:600; font-size:16px; border:1.5px solid transparent;
+  }
+  .btn-primary{background:var(--accent); color:#fff;}
+  .btn-primary:hover{background:#9a3412; text-decoration:none;}
+  .btn-ghost{border-color:#c7d1dd; color:var(--ink);}
+  .btn-ghost:hover{border-color:var(--ink); text-decoration:none;}
+
+  /* urgency band styles — band removed Aug 2026; rules retained for reuse */
+  .band{background:var(--accent-soft); border-top:1px solid var(--accent-line); border-bottom:1px solid var(--accent-line); margin-top:56px; padding:32px 0;}
+  .band h2{font-size:22px; color:#9a3412; margin-bottom:10px;}
+  .band p{margin:0 0 14px; max-width:70ch;}
+  .dates{display:flex; gap:32px; flex-wrap:wrap; margin:18px 0 0; padding:0; list-style:none;}
+  .dates li{border-left:3px solid var(--accent); padding-left:14px;}
+  .dates .d{font-weight:800; color:#7c2d12; font-size:15px;}
+  .dates .t{font-size:14px; color:var(--body); max-width:34ch;}
+
+  section{padding:60px 0;}
+  section.alt{background:var(--panel); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  h2.sec{font-size:31px; letter-spacing:-.015em; margin-bottom:16px; max-width:22ch;}
+  .lede{font-size:18px; max-width:64ch; margin:0 0 16px;}
+  p{margin:0 0 16px;}
+
+  /* products */
+  .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; margin-top:28px;}
+  .card{border:1px solid var(--line); border-radius:6px; padding:20px; background:#fff; display:flex; flex-direction:column;}
+  .card.feat{border-color:var(--accent); border-width:1.5px;}
+  .card h3{font-size:18px; margin-bottom:6px;}
+  .card .who{font-size:14px; color:var(--muted); flex-grow:1; margin-bottom:14px;}
+  .card .foot{display:flex; align-items:center; justify-content:space-between; gap:10px;}
+  .price{font-weight:800; color:var(--ink); font-size:19px;}
+  .tag{font-size:11px; letter-spacing:.1em; text-transform:uppercase; font-weight:700; padding:4px 8px; border-radius:3px;}
+  .tag-soon{background:#eef2f7; color:#64748b;}
+  .tag-live{background:var(--accent); color:#fff;}
+  .tag-free{background:#0f1b2b; color:#fff;}
+
+  /* email capture */
+  .capture{background:var(--ink); color:#dce5ef; padding:56px 0;}
+  .capture h2{color:#fff; font-size:29px; max-width:20ch; margin-bottom:14px;}
+  .capture p{color:#a9bacd; max-width:56ch;}
+  form.signup{display:flex; gap:10px; flex-wrap:wrap; margin-top:24px; max-width:520px;}
+  form.signup input[type=email]{
+    flex:1 1 260px; padding:13px 15px; font-size:16px; border-radius:4px;
+    border:1.5px solid #33465c; background:#16263a; color:#fff;
+    font-family:inherit;
+  }
+  form.signup input[type=email]::placeholder{color:#7c8fa5;}
+  form.signup input[type=email]:focus{outline:none; border-color:var(--accent);}
+  form.signup button{
+    padding:13px 24px; font-size:16px; font-weight:700; border:none;
+    border-radius:4px; background:var(--accent); color:#fff; cursor:pointer;
+    font-family:inherit;
+  }
+  form.signup button:hover{background:#e2560f;}
+  .fineprint{font-size:13px; color:#7c8fa5; margin-top:14px;}
+
+  /* faq */
+  .faq{margin-top:28px;}
+  .faq details{border-top:1px solid var(--line); padding:16px 0;}
+  .faq details:last-child{border-bottom:1px solid var(--line);}
+  .faq summary{
+    font-weight:700; color:var(--ink); cursor:pointer; font-size:17px;
+    list-style:none; display:flex; justify-content:space-between; gap:16px;
+  }
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+"; color:var(--accent); font-weight:700; font-size:20px; line-height:1;}
+  .faq details[open] summary::after{content:"\2212";}
+  .faq .a{margin-top:12px; max-width:72ch;}
+  .faq .a p:last-child{margin-bottom:0;}
+
+  /* bio */
+  .bio{display:flex; gap:24px; align-items:flex-start; flex-wrap:wrap;}
+  .bio .txt{flex:1 1 420px;}
+
+  footer{border-top:1px solid var(--line); padding:36px 0 48px; font-size:14px; color:var(--muted);}
+  footer .cols{display:flex; gap:40px; flex-wrap:wrap; justify-content:space-between;}
+  footer a{color:var(--body);}
+  .disclaim{margin-top:24px; font-size:12.5px; color:var(--faint); max-width:80ch;}
+
+  @media(max-width:640px){
+    .hero{padding-top:40px;}
+    .hero h1{font-size:33px;}
+    h2.sec{font-size:25px;}
+    section{padding:44px 0;}
+  }
+
+  /* --- design pass 2026-11-23: serif headings, darker small text, logo mark, hero card --- */
+  @font-face{font-family:"Source Serif 4"; font-style:normal; font-weight:600; font-display:swap;
+    src:url("/assets/fonts/source-serif-4-latin-600-normal.woff2") format("woff2");}
+  :root{--muted:#566679;}
+  h1,h2,.hero h1,h2.sec,.capture h2,.band h2{font-family:"Source Serif 4",Georgia,"Times New Roman",serif; font-weight:600;}
+  h1,.hero h1{letter-spacing:-.01em;}
+  h2.sec{letter-spacing:-.005em;}
+  .card .who{color:#475569;}
+  header .logo{display:flex; align-items:center; gap:10px;}
+  header .logo::before{content:""; flex:0 0 28px; width:28px; height:28px; border-radius:5px;
+    background:url("/assets/logo-mark.png") center/cover no-repeat;}
+  header .logo a{display:inline;}
+  .hero-grid{display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:48px; align-items:center;}
+  .hero-grid .hero-card{margin:0;}
+  .hero-grid h1{font-size:42px; max-width:none;}
+  @media(max-width:860px){ .hero-grid{grid-template-columns:1fr; gap:28px;} }
+  @media(max-width:640px){ .hero-grid h1{font-size:31px;} }
+
+  /* design pass fixes */
+  .hero.wrap{padding-left:24px; padding-right:24px;}
+  .hero-grid{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:40px;}
+  .hero-grid .btn{padding:13px 18px;}
+  h2.sec{max-width:28ch;}
+  header .logo{gap:0;}
+  header .logo::before{margin-right:10px;}
+  header .logo > span{margin-left:.28em;}
+  @media(max-width:860px){ .hero-grid{grid-template-columns:1fr; gap:28px;} }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">The Practical <span>Controller</span></div>
+    <nav>
+      <a href="/templates/">Templates</a>
+      <a href="#faq">QuickBooks Desktop FAQ</a>
+      <a href="/services/">Services</a>
+      <a href="/tools/">Free tools</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero wrap">
+  <div class="hero-grid">
+    <div class="hero-copy">
+<h1>Controller-grade fixes for accountants cleaning up messy books and converted files.</h1>
+  <div class="deck">Tie-out protocols, IIF tools, and migration remediation workbooks. Built by a working controller, priced so you can expense one without asking anybody.</div>
+  <div class="btns">
+    <a class="btn btn-primary" href="#get">Get the free Migration Go/No-Go Diagnostic</a>
+    <a class="btn btn-ghost" href="#tools">See the workbooks</a>
+  </div>
+  <div class="rule"></div>
+    </div>
+    <aside class="hero-card" aria-label="Sample sign-off output">
+      <div style="border:1px solid var(--line); border-radius:6px; padding:18px 20px; font-size:14px; background:#fff; box-shadow:0 1px 2px rgba(15,27,43,.05);">
+        <div style="font-size:11px; letter-spacing:.1em; text-transform:uppercase; font-weight:700; color:var(--muted); margin-bottom:8px;">Sample sign-off output</div>
+        <table style="width:100%; border-collapse:collapse;">
+          <tr><td style="padding:5px 0;">Conversion items assessed</td><td style="padding:5px 0; text-align:right; font-weight:700;">35 of 35</td></tr>
+          <tr><td style="padding:5px 0;">Items routed to reconstruct</td><td style="padding:5px 0; text-align:right; font-weight:700;">11</td></tr>
+          <tr><td style="padding:5px 0;">Reconstruction verified</td><td style="padding:5px 0; text-align:right; font-weight:700; color:#b91c1c;">12 of 14</td></tr>
+          <tr><td style="padding:5px 0;">Tie-out areas tested</td><td style="padding:5px 0; text-align:right; font-weight:700;">31 tie, 3 variance, of 34</td></tr>
+        </table>
+        <div style="border-left:3px solid #b91c1c; background:#fbf1f1; padding:8px 12px; margin-top:10px; font-weight:600;">Conclusion: Reconstruction is not finished.</div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec">The conversion finished. The balance sheet doesn't tie.</h2>
+    <p class="lede">You inherited a file somebody else converted, or you ran it yourself and the retained earnings number is now fiction. AR doesn't foot to the aging. Inventory valued itself differently on the other side. The audit trail didn't come across, so you can't see what happened.</p>
+    <p class="lede">So you rebuild it by hand, on your time, while the client asks why the P&amp;L doesn't look like last year's.</p>
+    <p class="lede">The firms that do this well have a protocol for it. That protocol lives on a partner's laptop and gets billed as an engagement, one file at a time.</p>
+    <p class="lede"><strong style="color:var(--ink)">These are those protocols, as workbooks you own and reuse.</strong></p>
+  </div>
+</section>
+
+<section class="alt" id="tools">
+  <div class="wrap">
+    <div class="eyebrow">The catalog</div>
+    <h2 class="sec" style="margin-top:8px;">What's available, and what's coming.</h2>
+    <p class="lede">Thirteen listings are live now, including a free diagnostic and the IIF bundle. Instant download through Gumroad, with a 30-day refund guarantee. Buy once, use them across every client file you touch.</p>
+
+    <div class="card feat" style="margin-top:28px;">
+      <div class="tag tag-live" style="align-self:flex-start; margin-bottom:10px;">Start here</div>
+      <h3>Accounting Migration Control &amp; First-Close Kit</h3>
+      <div class="who" style="max-width:760px;"><strong>Repairing a converted QuickBooks file? This is the one.</strong> Diagnose what the converter dropped across 35 documented items, tie out 34 control totals source against target, generate the IIF or flat-grid imports to put back what was destroyed, then run a first close keyed to what the conversion broke. Ends in a practitioner sign-off that refuses to come up clean while anything is outstanding.</div>
+      <div class="foot"><span class="price">$199</span><a href="https://practicalcontroller.gumroad.com/l/migration-control-first-close-kit" style="font-size:14px; font-weight:600;">Buy on Gumroad &rarr;</a></div>
+    </div>
+
+    <div class="grid" style="margin-top:16px;">
+      <div class="card feat">
+        <div class="tag tag-free" style="align-self:flex-start; margin-bottom:10px;">Free, available now</div>
+        <h3>Migration Go/No-Go Diagnostic</h3>
+        <div class="who">22 questions about your company file: target count, inventory, payroll history, integrations, reconciliations. You get a routed answer (migrate as-is, clean up first, rebuild clean, or hire it out) with every reason shown.</div>
+        <div class="foot"><span class="price">Free</span><a href="https://practicalcontroller.gumroad.com/l/migration-go-no-go" style="font-size:14px; font-weight:600;">Download free &rarr;</a></div>
+      </div>
+
+      <div class="card">
+                <h3>Pre-Migration Prep Kit: Desktop to Online</h3>
+        <div class="who">A weighted readiness score, 30 items that don't convert cleanly and what to do about each, a 19-step punch list, and a baseline tie-out that compares Desktop to Online after the move.</div>
+        <div class="foot"><span class="price">$39</span><a href="https://practicalcontroller.gumroad.com/l/pre-migration-prep-kit" style="font-size:14px; font-weight:600;">Buy on Gumroad &rarr;</a></div>
+      </div>
+
+      <div class="card">
+                <h3>IIF Import Field Guide &amp; Checker</h3>
+        <div class="who">Paste your IIF rows and it flags unbalanced transactions, missing ENDTRNS lines, unknown accounts and names, and bad dates before QuickBooks rejects the file. Includes a searchable error finder.</div>
+        <div class="foot"><span class="price">$34</span><a href="https://practicalcontroller.gumroad.com/l/iif-field-guide-checker" style="font-size:14px; font-weight:600;">Buy on Gumroad &rarr;</a></div>
+      </div>
+
+      <div class="card">
+                <h3>IIF Journal Entry Generator</h3>
+        <div class="who">Type general JEs, allocations, reclasses, accruals with reversals, and batch entries in plain rows. It checks every account, name, class, date, and balance, then builds a ready-to-import IIF file only when everything passes. Allocations round to the penny.</div>
+        <div class="foot"><span class="price">$49</span><a href="https://practicalcontroller.gumroad.com/l/iif-je-generator" style="font-size:14px; font-weight:600;">Buy on Gumroad &rarr;</a></div>
+      </div>
+
+      <div class="card">
+                <h3>IIF Toolkit (bundle)</h3>
+        <div class="who">The Journal Entry Generator plus the IIF Import Field Guide &amp; Checker. Build the file, check any file, import once. $83 bought separately.</div>
+        <div class="foot"><span class="price">$69</span><a href="https://practicalcontroller.gumroad.com/l/iif-toolkit" style="font-size:14px; font-weight:600;">Buy on Gumroad &rarr;</a></div>
+      </div>
+
+      <div class="card">
+                <h3>Conversion Tie-Out &amp; Sign-Off</h3>
+        <div class="who">26 tie-out areas, source file against converted file, with an automatic Ties / VARIANCE status against your tolerance. Plus an exceptions log, an open items list, and a one-page sign-off that writes its own conclusion.</div>
+        <div class="foot"><span class="price">$29</span><a href="https://practicalcontroller.gumroad.com/l/conversion-tie-out-sign-off" style="font-size:14px; font-weight:600;">Buy on Gumroad &rarr;</a></div>
+      </div>
+
+      <div class="card">
+                <h3>Desktop Controller's Cheat Sheet</h3>
+        <div class="who">30 keyboard shortcuts, a searchable report finder, a 24-step month-end close with a progress bar, and file health checks for QuickBooks Desktop.</div>
+        <div class="foot"><span class="price">$19</span><a href="https://practicalcontroller.gumroad.com/l/desktop-controllers-cheat-sheet" style="font-size:14px; font-weight:600;">Buy on Gumroad &rarr;</a></div>
+      </div>
+
+      <div class="card">
+                <h3>1099-NEC &amp; W-9 Tracker 2026</h3>
+        <div class="who">Track W-9s and payments by vendor. Applies the $2,000 NEC threshold for 2026 payments, excludes card and app payments, and handles the corporation exemption, including attorneys.</div>
+        <div class="foot"><span class="price">$29</span><a href="https://practicalcontroller.gumroad.com/l/1099-w9-tracker" style="font-size:14px; font-weight:600;">Buy on Gumroad &rarr;</a></div>
+      </div>
+
+      <div class="card">
+                <h3>Tip Pool Calculator</h3>
+        <div class="who">Split a tip pool by hours or role points, net of card fees. Rounds to the penny so the payouts always add up to the pool.</div>
+        <div class="foot"><span class="price">$29</span><a href="https://practicalcontroller.gumroad.com/l/tip-pool-calculator" style="font-size:14px; font-weight:600;">Buy on Gumroad &rarr;</a></div>
+      </div>
+
+      <div class="card">
+                <h3>Fix &amp; Flip Deal Analyzer</h3>
+        <div class="who">Cash and financed returns side by side, a maximum-offer solver, the 70% rule check, a 22-line rehab budget, and sensitivity grids. Ends in a GO, REVIEW, or PASS verdict.</div>
+        <div class="foot"><span class="price">$39</span><a href="https://practicalcontroller.gumroad.com/l/fix-flip-deal-analyzer" style="font-size:14px; font-weight:600;">Buy on Gumroad &rarr;</a></div>
+      </div>
+
+      <div class="card">
+                <h3>Month-End Close System</h3>
+        <div class="who">Reconciliations measured against your tolerance, recurring entries that flag themselves when they are missed, a flux review that will not pass an unexplained swing, a close scorecard, and a sign-off that writes its own conclusion. The five phases of a normal close, with the controls on top.</div>
+        <div class="foot"><span class="price">$49</span><a href="https://practicalcontroller.gumroad.com/l/month-end-close-system" style="font-size:14px; font-weight:600;">Buy on Gumroad &rarr;</a></div>
+      </div>
+
+
+      <div class="card">
+                <h3>Contractor Job Costing &amp; WIP Schedule</h3>
+        <div class="who">A labor burden calculator that turns your actual tax, comp and benefit rates into a fully burdened hourly rate, and a percentage-of-completion WIP schedule with over- and under-billings. Plus estimate vs actual, job margin against what you bid, and the balanced month-end WIP entry.</div>
+        <div class="foot"><span class="price">$129</span><a href="https://practicalcontroller.gumroad.com/l/contractor-job-costing-wip" style="font-size:14px; font-weight:600;">Buy on Gumroad &rarr;</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="get" class="capture">
+  <div class="wrap">
+    <div class="eyebrow" style="color:#7c8fa5;">Free download</div>
+    <h2 style="margin-top:10px;">The Migration Go/No-Go Diagnostic</h2>
+    <p>Answer 22 questions about your company file and get a routed recommendation: migrate as-is, condense first, rebuild clean, or hire it out. It assembles the transaction-count limits, timing windows and file constraints Intuit documents across a dozen separate articles and assembles nowhere.</p><p>Every factor that drives the answer is shown, and anything that has to be fixed before you convert is flagged FIX FIRST.</p>
+    <p style="margin-top:10px;">It's a free Excel download, available now.</p>
+    <div class="btns" style="margin-top:16px;"><a class="btn btn-primary" href="https://practicalcontroller.gumroad.com/l/migration-go-no-go">Download the free diagnostic</a></div>
+    <p style="margin-top:22px;">Want to hear when the next tool ships? Join the list.</p>
+
+    <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field). Edit styling/fields in beehiiv, not here. -->
+    <div class="signup" style="margin-top:24px; max-width:520px;">
+      <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+    </div>
+    <div class="fineprint">One email when a new tool ships. Unsubscribe any time. No list sharing, ever.</div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="eyebrow">Straight answers</div>
+    <h2 class="sec" style="margin-top:8px;">QuickBooks Desktop, answered.</h2>
+
+    <div class="faq">
+      <details open>
+        <summary>Is QuickBooks Desktop being discontinued?</summary>
+        <div class="a"><p><strong>No.</strong> On August 5, 2026 Intuit updated its own documentation to say that QuickBooks Desktop 2024 <em>will not</em> be discontinued in May 2027, and that &ldquo;there&rsquo;s no sunset deadline for this release.&rdquo; Version 24.0 gets continuous support and product maintenance, and Intuit is moving away from its historical three-year lifecycle. Pro Plus, Premier Plus, Mac Plus and Enterprise are all covered, and existing subscribers can keep renewing.</p><p>You may have read otherwise. A September 30, 2027 end-of-support date circulated widely — it never appeared on an Intuit-owned page, and much of the web still repeats it.</p><p>What is still true: Intuit stopped selling new US subscriptions for Pro Plus, Premier Plus and Mac Plus on September 30, 2024, and support for Desktop 2023 ended May 31, 2026.</p></div>
+      </details>
+
+      <details>
+        <summary>Then why would I migrate at all?</summary>
+        <div class="a"><p>Because you decide to, not because you're made to. The common reasons: integrations that only exist for the cloud product, remote and multi-user access, hiring people who have never touched Desktop, and subscription price increases. Intuit also no longer sells Pro, Premier or Mac Plus to new US customers, so the Desktop world only gets smaller.</p><p>Migrating on your own timeline is a better position than migrating on someone else's. It also means the hard part isn't the deadline — it's making sure the converted file actually ties.</p><p>For the record, when an older version <em>does</em> reach end of support: bank feeds disconnect, payroll tax tables freeze where they are, payment processing stops, and security patches end. The software still opens. It just can't support a compliant close or payroll run.</p></div>
+      </details>
+
+      <details>
+        <summary>What data doesn't transfer to QuickBooks Online?</summary>
+        <div class="a"><p>Five categories, broadly:</p>
+        <p><strong>Payroll detail</strong> — item breakdowns, individual deductions, employer contributions, local tax withholdings and garnishments. Year-to-date figures generally need manual re-entry per employee, and direct deposit information must be re-entered.</p>
+        <p><strong>History and audit evidence</strong> — the Audit Trail, memorized and custom report templates, and past reconciliation reports. Reconciled transactions may still show as reconciled, so you keep the checkmarks but lose the documentation behind them.</p>
+        <p><strong>Desktop-only list features</strong> — Price Levels, Billing Rate Levels and Sales Reps have no QuickBooks Online equivalent. These aren't fields you remap; they're workflows you rebuild.</p>
+        <p><strong>Inventory costing</strong> — see the next question.</p>
+        <p><strong>Everything wired around the file</strong> — third-party integrations, bank feed rules, and user permissions all need rebuilding.</p></div>
+      </details>
+
+      <details>
+        <summary>Does migrating change my inventory costing — and does that have tax consequences?</summary>
+        <div class="a"><p>Possibly, and this is the one people miss. Desktop Pro and Premier use average cost. QuickBooks Online has historically enforced FIFO, though some tiers now offer a moving average option — confirm which applies to the plan you're buying.</p><p>It matters beyond bookkeeping: changing inventory costing method changes your cost of goods sold, and that's an accounting method change that may require filing IRS Form 3115. <strong>Talk to your tax preparer before you convert, not after.</strong></p></div>
+      </details>
+
+      <details>
+        <summary>What should I do first?</summary>
+        <div class="a"><p>Confirm you hold Primary Admin credentials for the company file — you can't run any migration without them, and if a departed bookkeeper holds it, that alone can take weeks to resolve. Then update to the latest release, take a full backup stored off the working machine, reconcile every bank and credit card account through your last closed month, and export your Balance Sheet, P&amp;L, A/R and A/P Aging Detail, Trial Balance and Payroll Summary as PDFs on the same cutoff date.</p><p>Those exports are the only evidence you'll have that the migration was correct. <a href="#get">The free diagnostic</a> covers the full sequence.</p></div>
+      </details>
+
+      <details>
+        <summary>How long do I have, and how big is too big a file?</summary>
+        <div class="a"><p>Honestly: published guidance conflicts on both. Sources cite maximum transaction target counts anywhere from 350,000 to several million, and the real answer appears to depend on your version and migration path. The import window after creating a QuickBooks Online account is commonly cited between 60 and 180 days.</p><p>Verify both against Intuit's current documentation for your specific version before you build a timeline around them — including the version of them stated here.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap bio">
+    <div class="txt">
+      <div class="eyebrow">Who makes these</div>
+      <h2 class="sec" style="margin-top:8px;">Built by someone who actually closes books.</h2>
+      <p>Every template here started as something I built for a real company with a real deadline — not as a product idea. The job costing workbook exists because a contractor needed a WIP schedule for their bonding agent. The migration kit exists because moving a company off Desktop without losing five years of history is genuinely hard, and the official guides skip the part where it goes wrong.</p>
+      <p>I'm Jon Jorgenson, a working controller. My day job is QuickBooks Enterprise, IIF import design, payroll and labor allocation, and management reporting for a company that makes physical things and needs to know whether each job made money.</p>
+      <p style="color:var(--ink); font-weight:600;">If a template can't survive a real month-end, it doesn't get listed.</p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2 class="sec">Need someone to just do it?</h2>
+    <p class="lede">Fractional controller engagements — monthly close, cash forecasting, job costing, and reporting a bank will accept. A few clients at a time, because it's real work and not a subscription. If you're sitting on a file you'd rather refer out than fight, that works too.</p>
+    <a class="btn btn-ghost" href="/services/">Start with a free fit check</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div style="flex:1 1 280px;">
+        <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+        <div>Controller-grade fixes for messy books and converted files.</div>
+        <div style="margin-top:8px; font-size:14px;">Consulting engagements run through Northstar Rose, LLC. <a href="/services/">How that works</a>.</div>
+      </div>
+      <div>
+        <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+        <div><a href="/templates/">Templates</a></div>
+        <div><a href="/tools/">Free diagnostic</a></div>
+      </div>
+      <div>
+        <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+        <div><a href="#faq">QuickBooks Desktop FAQ</a></div>
+        <div><a href="/guides/">Guides</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+      </div>
+    </div>
+    <div class="disclaim">
+      &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+      Content here is general guidance for planning accounting work and software migrations, and is not accounting, tax, or legal advice. Inventory costing method changes in particular carry tax consequences — consult your tax preparer. Verify all dates and platform limits against Intuit's current documentation for your specific version. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks.
+    </div>
+  </div>
+</footer>
+
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

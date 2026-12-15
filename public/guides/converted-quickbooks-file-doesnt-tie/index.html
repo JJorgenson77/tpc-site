@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Your Converted QuickBooks Online File Doesn't Tie Out (and How to Fix It) — The Practical Controller</title>
+<meta name="description" content="After a QuickBooks Desktop to Online conversion, the balances don't match. Here's why a converted file doesn't tie, the accounts to check in order, and how to run the tie-out down to zero.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/converted-quickbooks-file-doesnt-tie/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/converted-quickbooks-file-doesnt-tie/">
+<meta property="og:title" content="Why your converted QuickBooks Online file doesn't tie out, and how to fix it">
+<meta property="og:description" content="A converted file that balances to itself isn't the same as one that ties to your Desktop reports. The usual culprits, and the tie-out order that finds them.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Why a converted QuickBooks Online file doesn't tie, and how to fix it.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:560px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink); white-space:nowrap;}
+  ol.tieout{counter-reset:t; list-style:none; padding-left:0; margin:18px 0; display:flex; flex-direction:column; gap:14px;}
+  ol.tieout li{counter-increment:t; position:relative; padding-left:44px; max-width:68ch;}
+  ol.tieout li::before{content:counter(t); position:absolute; left:0; top:-2px; width:28px; height:28px; display:flex; align-items:center; justify-content:center; border:1.5px solid var(--accent-line); border-radius:50%; color:var(--accent); font-weight:700; font-size:14px;}
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Why your converted QuickBooks Online file doesn't tie out, and how to fix it",
+        "datePublished": "2026-10-20",
+        "dateModified": "2026-10-20",
+        "author": {"@type": "Person", "name": "Jon Jorgenson", "jobTitle": "Controller", "url": "https://thepracticalcontroller.com/about/"},
+        "publisher": {"@type": "Organization", "name": "The Practical Controller", "url": "https://thepracticalcontroller.com/"},
+        "mainEntityOfPage": "https://thepracticalcontroller.com/guides/converted-quickbooks-file-doesnt-tie/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thepracticalcontroller.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://thepracticalcontroller.com/guides/"},
+          {"@type": "ListItem", "position": 3, "name": "Why a converted file doesn't tie", "item": "https://thepracticalcontroller.com/guides/converted-quickbooks-file-doesnt-tie/"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Why doesn't my converted QuickBooks Online file match Desktop?",
+           "acceptedAnswer": {"@type": "Answer", "text": "Because the conversion is a translation, not a copy. Inventory is recalculated on FIFO, payroll comes across as journal entries rather than paychecks, and mismatches are parked in Opening Balance Equity. The file balances to itself, but it won't match your Desktop reports until you tie out the accounts the conversion changed."}},
+          {"@type": "Question", "name": "What is Opening Balance Equity in a converted file?",
+           "acceptedAnswer": {"@type": "Answer", "text": "Opening Balance Equity is the account QuickBooks uses as a holding bucket during conversion and setup. In a correctly tied-out file it should end at zero. A non-zero Opening Balance Equity balance after conversion is the clearest sign something didn't land where it belonged and still needs to be reclassed."}},
+          {"@type": "Question", "name": "Why did my inventory and cost of goods sold change after converting?",
+           "acceptedAnswer": {"@type": "Answer", "text": "QuickBooks Online recalculates inventory on FIFO from a chosen date. If your Desktop file used average cost, inventory valuation and cost of goods sold will shift on conversion. The difference is expected, but it must be identified, quantified, and documented, and a costing method change can have tax consequences."}},
+          {"@type": "Question", "name": "In what order should I tie out a converted file?",
+           "acceptedAnswer": {"@type": "Answer", "text": "Start from the trial balance at the conversion date and compare Desktop to Online account by account. Work cash first, then A/R and A/P against the agings, then inventory and COGS, then payroll liabilities and wages, then sales tax, and finish by driving Opening Balance Equity to zero. Fix the biggest variances first; most small ones resolve once the big accounts are corrected."}},
+          {"@type": "Question", "name": "Is some variance after conversion acceptable?",
+           "acceptedAnswer": {"@type": "Answer", "text": "A small, explained variance can be acceptable, for example a rounding difference or a known FIFO recalculation. The standard is that every difference is identified and documented, not that the number is zero by accident. An unexplained variance is not acceptable; it means something is misstated."}}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; Migration remediation</div>
+    <h1>Why your converted QuickBooks Online file doesn't tie out, and how to fix it</h1>
+    <p class="byline">By Jon Jorgenson, controller &middot; Published October 20, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> A converted file that balances to itself is not the same as one that ties to your Desktop reports. The conversion is a translation, and a handful of known behaviors, FIFO inventory recalculation, payroll landing as journal entries, and mismatches dumped into Opening Balance Equity, move your numbers in predictable ways. You find them by tying out the trial balance in order, biggest accounts first, and you're done when Opening Balance Equity hits zero and every remaining difference is explained.</p>
+        </div>
+
+        <p>The migration tool hands you a file that balances. Debits equal credits, the dashboard loads, everything looks fine. Then you compare it to the Desktop reports you ran on the way out, and the numbers don't match. This is the moment most migration guides skip, because Intuit's job ends when the file balances. Yours doesn't. A file that balances internally but doesn't tie to your prior books is a misstated file that happens to be arithmetically consistent.</p>
+
+        <p>Here's why it happens and the exact order I work to run it down.</p>
+
+        <h2>Why a converted file drifts from Desktop</h2>
+        <p>The differences aren't random. They come from specific conversion behaviors, and knowing the mechanism tells you where to look.</p>
+
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>The usual culprits, and what they do to your numbers</caption>
+          <thead>
+            <tr><th scope="col">Mechanism</th><th scope="col">What moves</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Inventory recalculated FIFO</th><td>If Desktop used average cost, inventory value and COGS both shift. Often the single largest difference.</td></tr>
+            <tr><th scope="row">Payroll as journal entries</th><td>Wages and payroll liabilities land as summarized JEs, not paychecks, so the splits between accounts can differ from Desktop.</td></tr>
+            <tr><th scope="row">Opening Balance Equity</th><td>The conversion parks anything it can't place here. A non-zero balance is the flag that something didn't land right.</td></tr>
+            <tr><th scope="row">Negative inventory</th><td>Items that ever went negative convert with wrong valuation, or fail outright.</td></tr>
+            <tr><th scope="row">A/R and A/P detail</th><td>Open invoices and bills convert, but partial payments, credits, and old applied items can shuffle the aging.</td></tr>
+            <tr><th scope="row">Sales tax payable</th><td>QBO's sales tax engine is different; the payable balance and item mapping need re-checking.</td></tr>
+            <tr><th scope="row">Undeposited Funds</th><td>In-transit receipts can double-count or strand if deposits weren't clean at the cutoff.</td></tr>
+            <tr><th scope="row">Item-to-account mapping</th><td>Items pointed at the wrong income or COGS account land those amounts in the wrong place.</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h2>The tie-out, in order</h2>
+        <p>Don't chase the difference account by account at random. Work from the trial balance, largest variances first; most of the small ones vanish once the big accounts are right. Pull the Desktop trial balance as of the conversion date (on the same basis, accrual or cash, that you'll use in QBO) and the QBO trial balance at the same date, and put them side by side.</p>
+
+        <ol class="tieout">
+          <li><strong>Cash and bank accounts.</strong> These should match to the penny if your reconciliations were clean. If cash is off, stop and fix it before anything else; a cash difference usually means a deposit or in-transit item problem that cascades.</li>
+          <li><strong>A/R and A/P.</strong> Tie the control accounts to the customer and vendor agings. Watch partial payments, credits, and anything that was applied across the cutoff.</li>
+          <li><strong>Inventory and COGS.</strong> Expect a difference if you moved off average cost. Quantify the FIFO recalculation, confirm it's the whole variance, and document it, this one has tax implications.</li>
+          <li><strong>Payroll liabilities and wages.</strong> Compare the converted JE splits to your Desktop payroll summary. Reclass where the conversion lumped or misrouted amounts.</li>
+          <li><strong>Sales tax payable.</strong> Confirm the payable and that items map to the right tax treatment under QBO's engine.</li>
+          <li><strong>Undeposited Funds.</strong> Confirm nothing double-counted or stranded at the cutoff.</li>
+          <li><strong>Opening Balance Equity to zero.</strong> Whatever's left here is unplaced. Reclass each piece to where it belongs until the account is zero. This is the finish line.</li>
+        </ol>
+
+        <blockquote>
+          <p><strong>The controller's tell:</strong> Opening Balance Equity should be zero in a finished file. If there's a balance sitting in it, the conversion isn't done, no matter how good the dashboard looks.</p>
+        </blockquote>
+
+        <h2>"Tied out" doesn't always mean zero</h2>
+        <p>The goal isn't a difference of exactly zero by luck. It's that every difference is <em>identified and explained</em>. A known FIFO recalculation, a rounding penny, a deliberate reclass, those are acceptable variances as long as they're documented. What's not acceptable is an unexplained difference, because an unexplained difference means something is misstated and you don't yet know what. Write down each variance, its cause, and the amount. That record is what makes the converted file trustworthy, and it's the thing an auditor, lender, or future you will ask for. If you do this across client files, the <a href="https://practicalcontroller.gumroad.com/l/conversion-tie-out-sign-off">Conversion Tie-Out &amp; Sign-Off workbook</a> is the structured version: 26 areas, an automatic status against your tolerance, and a one-page sign-off.</p>
+
+        <h2>Prevention beats remediation</h2>
+        <p>Most of this traces back to the file you converted. Negative inventory, messy undeposited funds, unreconciled accounts, and bad item mappings all convert into bigger problems. Cleaning them up <em>before</em> you convert is a fraction of the work of untangling them after. For what does and doesn't come across in the first place, see <a href="/guides/quickbooks-desktop-to-online-what-converts/">what transfers from Desktop to Online</a>, and if you haven't converted yet, the pre-flight below is the cheap insurance.</p>
+
+        <div class="cta-box">
+          <h3>File won't tie, or you'd rather not do this at month-end?</h3>
+          <p>This is the exact work The Practical Controller does: tie out a converted file, find the variances, document them, and hand you books you can trust. If you'd rather run it yourself, the Conversion Tie-Out &amp; Sign-Off workbook is the protocol in a spreadsheet. And if you haven't converted yet, the free Go/No-Go Diagnostic tells you what to clean up first.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="/services/">Get it tied out</a>
+            <a class="btn ghost" href="https://practicalcontroller.gumroad.com/l/conversion-tie-out-sign-off">Tie-Out &amp; Sign-Off workbook, $29</a>
+            <a class="btn ghost" href="https://practicalcontroller.gumroad.com/l/migration-control-first-close-kit">Full remediation kit, $199</a>
+            <a class="btn ghost" href="https://practicalcontroller.gumroad.com/l/migration-go-no-go">Free pre-migration diagnostic</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Why doesn't my converted QuickBooks Online file match Desktop?</summary>
+            <div class="a"><p>Because the conversion is a translation, not a copy. Inventory is recalculated on FIFO, payroll comes across as journal entries rather than paychecks, and mismatches are parked in Opening Balance Equity. The file balances to itself, but it won't match your Desktop reports until you tie out the accounts the conversion changed.</p></div>
+          </details>
+          <details>
+            <summary>What is Opening Balance Equity in a converted file?</summary>
+            <div class="a"><p>It's the holding bucket QuickBooks uses during conversion and setup. In a correctly tied-out file it should end at zero. A non-zero balance after conversion is the clearest sign something didn't land where it belonged and still needs reclassing.</p></div>
+          </details>
+          <details>
+            <summary>Why did my inventory and cost of goods sold change after converting?</summary>
+            <div class="a"><p>QBO recalculates inventory on FIFO from a chosen date. If Desktop used average cost, inventory valuation and COGS will shift. The difference is expected, but it must be identified, quantified, and documented, and a costing method change can carry tax consequences.</p></div>
+          </details>
+          <details>
+            <summary>In what order should I tie out a converted file?</summary>
+            <div class="a"><p>Start from the trial balance at the conversion date and compare Desktop to Online account by account. Work cash first, then A/R and A/P against the agings, then inventory and COGS, then payroll liabilities and wages, then sales tax, and finish by driving Opening Balance Equity to zero. Fix the biggest variances first.</p></div>
+          </details>
+          <details>
+            <summary>Is some variance after conversion acceptable?</summary>
+            <div class="a"><p>A small, explained variance can be, like a rounding difference or a known FIFO recalculation. The standard is that every difference is identified and documented, not that the number is zero by accident. An unexplained variance is not acceptable; it means something is misstated.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance for remediating a QuickBooks conversion, not accounting, tax, or legal advice. Inventory costing method changes in particular carry tax consequences; consult your tax preparer. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free download</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Practitioner guides on migration remediation and controller-grade books. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/converted-quickbooks-file-doesnt-tie -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for planning accounting work and software migrations, and is not accounting, tax, or legal advice. Inventory costing method changes in particular carry tax consequences &mdash; consult your tax preparer. Verify all dates and platform limits against Intuit's current documentation for your specific version. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

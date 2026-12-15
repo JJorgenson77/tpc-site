@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Pre-Migration Cleanup List: What to Fix in QuickBooks Desktop Before You Convert — The Practical Controller</title>
+<meta name="description" content="What to clean up in QuickBooks Desktop before converting to Online: reconcile everything, clear undeposited funds and negative inventory, prune lists, finalize payroll, export what won&#x27;t convert, check the Total Targets limit, and run Verify and Rebuild.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/pre-migration-cleanup-checklist-quickbooks/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/pre-migration-cleanup-checklist-quickbooks/">
+<meta property="og:title" content="The pre-migration cleanup list: what to fix in Desktop before you convert to Online">
+<meta property="og:description" content="The converter copies your mess faithfully. Here&#x27;s what to fix in Desktop first, in order, so the Online file starts clean and the tie-out takes an afternoon instead of a month.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The pre-migration cleanup list: what to fix in Desktop before you convert to Online.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "The pre-migration cleanup list: what to fix in Desktop before you convert to Online",
+      "datePublished": "2026-10-26",
+      "dateModified": "2026-10-26",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/pre-migration-cleanup-checklist-quickbooks/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Pre-migration cleanup list",
+          "item": "https://thepracticalcontroller.com/guides/pre-migration-cleanup-checklist-quickbooks/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What should I do in QuickBooks Desktop before converting to Online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Reconcile every bank, credit card, loan, payroll, and sales tax account through the conversion date; clear Undeposited Funds, Opening Balance Equity, and the uncategorized accounts to zero; fix negative inventory and complete a count; prune and de-duplicate lists; finalize payroll and sales tax; export everything that won't convert; check the Total Targets count; run Verify and Rebuild; and keep a permanent backup."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the Total Targets limit for converting QuickBooks Desktop to Online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "750,000 targets. Press F2 in Desktop to see the count. Files above the limit convert lists and balances only, without transaction history, unless the file is condensed first. Verify the current limit on Intuit's conversion documentation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does payroll convert from QuickBooks Desktop to Online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not in a usable form. Historical payroll comes across as journal entries at best; payroll items, tax setup, and employee year-to-date detail don't convert. Plan to set up payroll fresh in QBO or a third-party provider and enter YTD figures manually, using reports saved from Desktop."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why should I clear Undeposited Funds before converting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Any balance in Undeposited Funds converts as a balance the Online file can't explain, and it usually means payments were received but never deposited, or deposited twice. Clearing it in Desktop, where you can match payments to deposits, is far easier than reconstructing it after."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I fix negative inventory before converting to QuickBooks Online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. QuickBooks Online recalculates inventory on FIFO from the conversion date, and an item that was ever negative has no clean cost layers to build from. Negative inventory is the main source of unexplainable inventory variances after conversion."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; Migration remediation</div>
+    <h1>The pre-migration cleanup list: what to fix in Desktop before you convert to Online</h1>
+    <p class="byline">By Jon Jorgenson, controller &middot; Published October 26, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> The conversion tool doesn't clean anything; it copies the file as it is, including every unreconciled account, stranded deposit, and negative inventory item. Fix those in Desktop first, where you know the file and the tools are better. The sequence: reconcile every account, clear the holding accounts, fix inventory, prune the lists, finalize payroll and sales tax, export everything that won't convert, check the file against the Total Targets limit, run Verify and Rebuild, and take a backup you keep forever. Then convert.</p>
+        </div>
+
+
+        <p>Every converted file I've remediated had one thing in common: the problems in the Online file were already in the Desktop file. The converter just carried them across and, in a few cases, made them harder to see. The cleanup list below is the work I do on a Desktop file in the two weeks before a conversion. It's the difference between a <a href="/guides/converted-quickbooks-file-doesnt-tie/">tie-out</a> that takes an afternoon and one that takes a month.</p>
+        <p>First, though: <a href="/guides/should-i-switch-quickbooks-desktop-to-online/">decide whether to convert at all</a>. There's no deadline forcing it. If you're going, this is the prep.</p>
+
+        <h2 class="phase"><span class="pn">Phase 1</span> Reconcile everything, through the conversion date</h2>
+        <p>An unreconciled account converts as an unverified balance, and the reconciliation history itself doesn't come across in a usable form. So the Desktop file is your last chance to prove the balances.</p>
+        <ul class="checklist">
+          <li>Every bank account reconciled through the most recent statement</li>
+          <li>Every credit card account reconciled through the most recent statement</li>
+          <li>Loans tied to lender statements, interest and principal split correctly</li>
+          <li>Payroll liabilities tied to what's actually owed (Pay Liabilities screen vs. the balance sheet)</li>
+          <li>Sales tax payable tied to the Sales Tax Liability report, and any adjustments explained</li>
+          <li>Print or save every reconciliation report as PDF. Past reconciliation reports don't convert; this is your only copy.</li>
+        </ul>
+
+        <h2 class="phase"><span class="pn">Phase 2</span> Clear the holding accounts</h2>
+        <p>Desktop has several accounts that are supposed to be empty and usually aren't. Each one converts as a balance that the Online file can't explain.</p>
+        <ul class="checklist">
+          <li><strong>Undeposited Funds</strong> to zero. Every received payment either became a deposit or was recorded twice. Match and clear.</li>
+          <li><strong>Opening Balance Equity</strong> to zero, with each piece traced (see <a href="/guides/opening-balance-equity-explained/">clearing OBE</a>). The converter is going to post its own differences here; don't make it share the account with five years of setup errors.</li>
+          <li><strong>Uncategorized Income and Uncategorized Expense</strong> to zero. These come from bank feed imports that were never coded.</li>
+          <li><strong>Ask My Accountant</strong>, or whatever your suspense account is called, to zero.</li>
+          <li><strong>Reconciliation Discrepancies</strong> reviewed. Anything in there is a forced reconciliation; find the real cause.</li>
+        </ul>
+
+        <h2 class="phase"><span class="pn">Phase 3</span> Fix inventory</h2>
+        <p>Inventory is where conversions produce the most unexplainable numbers, because the Online file rebuilds cost layers from the conversion date (on FIFO unless you can select Moving Average Cost). Give it clean data to start from.</p>
+        <ul class="checklist">
+          <li>No negative quantities on hand, for any item, as of the conversion date. Run the Inventory Valuation Summary and fix every negative with a dated adjustment or by correcting the entry sequence.</li>
+          <li>Physical count completed and quantities adjusted to actual.</li>
+          <li>Items with zero cost reviewed; they'll convert at zero and understate inventory.</li>
+          <li>Inventory assemblies: export the bills of materials to a spreadsheet. QBO has no assemblies; they convert as plain items and the BOMs are lost.</li>
+          <li>Inactive items with quantity on hand either zeroed out or reactivated. Inactive items with a balance confuse the conversion.</li>
+          <li>Check whether the current conversion tool lets you choose Moving Average Cost for the Online file (Intuit added it alongside FIFO; it's chosen once at inventory setup and locked). If your Desktop file is on average cost and you can keep it, do.</li>
+          <li>Otherwise accept that the inventory value will change on conversion, and read <a href="/guides/inventory-costing-after-quickbooks-conversion-fifo-form-3115/">what that means for the books and the tax return</a> before you do it.</li>
+        </ul>
+
+        <h2 class="phase"><span class="pn">Phase 4</span> Prune the lists</h2>
+        <p>The converter brings every list item across, active or not. Online's list limits are generous but not infinite, and a file with 4,000 inactive customers is a worse file to work in.</p>
+        <ul class="checklist">
+          <li>Chart of accounts: merge duplicates, make dead accounts inactive, confirm the structure you want (the <a href="/guides/chart-of-accounts-design-quickbooks/">design guide</a> walks it). Easier to fix here than after.</li>
+          <li>Customers, vendors, employees: make inactive anything with no activity in two years and no balance. Fix duplicate names (the same vendor as "ABC Supply" and "A.B.C. Supply").</li>
+          <li>Items: make inactive what you don't sell. Check that every item points to the right income and COGS accounts; mappings carry over as-is.</li>
+          <li>Classes: consolidate. Decide the class structure for Online now; QBO Plus and Advanced support classes, lower tiers don't.</li>
+          <li>Names that collide: Desktop allows a customer and a vendor with the same name. QBO doesn't. Find and rename them before conversion or the tool will rename them for you.</li>
+          <li>Custom fields: they don't convert. Export any custom field data you rely on to a spreadsheet.</li>
+        </ul>
+
+        <h2 class="phase"><span class="pn">Phase 5</span> Finalize payroll and sales tax</h2>
+        <ul class="checklist">
+          <li>Run the last payroll in Desktop and reconcile the liabilities. Payroll converts as journal entries at best; employee year-to-date detail, payroll items, and tax setup don't. Plan to set up payroll fresh in QBO (or with a third-party provider) and enter YTD figures manually.</li>
+          <li>Save payroll reports for the year to date: Payroll Summary, Payroll Detail, each employee's YTD. You'll need them for the QBO setup and for year-end forms.</li>
+          <li>File and pay any sales tax due through the conversion date. Sales tax converts as a balance, and the tax agency and rate setup is rebuilt in QBO. Clean cutoff makes the first Online filing far easier.</li>
+          <li>If the conversion date is mid-quarter, document exactly which payroll runs and sales tax periods are Desktop and which are Online.</li>
+        </ul>
+
+        <h2 class="phase"><span class="pn">Phase 6</span> Export what won't convert</h2>
+        <p>The <a href="/guides/quickbooks-desktop-to-online-what-converts/">full reference table</a> is in the conversion guide. The short list of things to export now because they're gone after:</p>
+        <ul class="checklist">
+          <li>Attachments (the Attach Documents folder, on disk alongside the company file)</li>
+          <li>Memorized reports: export each to Excel or save the layout notes</li>
+          <li>Reconciliation reports as PDF (from Phase 1)</li>
+          <li>Payroll detail (from Phase 5)</li>
+          <li>Custom fields and price levels</li>
+          <li>Budgets other than P&amp;L budgets</li>
+          <li>Audit Trail report for the last year, as PDF, if anyone might ever ask</li>
+          <li>A trial balance, balance sheet, P&amp;L, A/R aging, A/P aging, and inventory valuation as of the conversion date. These are the source side of the tie-out.</li>
+        </ul>
+
+        <h2 class="phase"><span class="pn">Phase 7</span> Check the file itself</h2>
+        <ul class="checklist">
+          <li><strong>Total Targets.</strong> Press F2 (or Ctrl+1) in Desktop and read the Total Targets count. Intuit's conversion limit is 750,000 targets; above that, only lists and balances convert, not transaction history. If you're over, the options are condensing the file or converting lists and balances only and keeping Desktop for history.</li>
+          <li><strong>Verify Data, then Rebuild Data</strong> (File &gt; Utilities). Fix every error the log reports. A file that fails Verify fails conversion in ways that are hard to diagnose.</li>
+          <li><strong>Update Desktop</strong> to the current release. The conversion tool requires it.</li>
+          <li><strong>Multicurrency.</strong> If it's on, it converts, but confirm every foreign-currency balance reconciles first; it can't be turned off in either product.</li>
+          <li><strong>Close the books</strong> with a closing date and password as of the conversion date. Nobody should be posting to Desktop after the file is copied.</li>
+          <li><strong>Back up the file</strong> to a location you'll keep for at least seven years. Then make a second copy. The Desktop file is your permanent record of everything that didn't convert.</li>
+        </ul>
+
+        <h2>Then convert, and tie out immediately</h2>
+        <p>Run the conversion, and the same day, pull the Online trial balance as of the conversion date and lay it next to the Desktop one from Phase 6. Work the tie-out in order: cash, A/R and A/P, inventory, payroll, sales tax, and drive Opening Balance Equity to zero with every variance documented. With this cleanup done, most of the rows tie on the first pass and the ones that don't are the known ones: inventory revaluation and payroll reconstruction.</p>
+
+        <blockquote>
+          <p><strong>The rule:</strong> fix it in Desktop. You know the file, the reclassify and find tools are better, and every problem you carry across becomes two problems, one in each system, that have to be explained to each other.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>Run the cleanup from a checklist, not from memory.</h3>
+          <p>The free Migration Go/No-Go Diagnostic tells you in ten minutes whether the file is ready. The Pre-Migration Prep Kit is the full working checklist above, with the export list, the holding-account clearing steps, and the conversion-date report pack built in.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="https://practicalcontroller.gumroad.com/l/pre-migration-prep-kit">Get the Prep Kit ($39)</a>
+            <a class="btn ghost" href="/tools/">Free Go/No-Go Diagnostic</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>What should I do in QuickBooks Desktop before converting to Online?</summary>
+            <div class="a"><p>Reconcile every bank, credit card, loan, payroll, and sales tax account through the conversion date; clear Undeposited Funds, Opening Balance Equity, and the uncategorized accounts to zero; fix negative inventory and complete a count; prune and de-duplicate lists; finalize payroll and sales tax; export everything that won't convert; check the Total Targets count; run Verify and Rebuild; and keep a permanent backup.</p></div>
+          </details>
+          <details>
+            <summary>What is the Total Targets limit for converting QuickBooks Desktop to Online?</summary>
+            <div class="a"><p>750,000 targets. Press F2 in Desktop to see the count. Files above the limit convert lists and balances only, without transaction history, unless the file is condensed first. Verify the current limit on Intuit's conversion documentation.</p></div>
+          </details>
+          <details>
+            <summary>Does payroll convert from QuickBooks Desktop to Online?</summary>
+            <div class="a"><p>Not in a usable form. Historical payroll comes across as journal entries at best; payroll items, tax setup, and employee year-to-date detail don't convert. Plan to set up payroll fresh in QBO or a third-party provider and enter YTD figures manually, using reports saved from Desktop.</p></div>
+          </details>
+          <details>
+            <summary>Why should I clear Undeposited Funds before converting?</summary>
+            <div class="a"><p>Any balance in Undeposited Funds converts as a balance the Online file can't explain, and it usually means payments were received but never deposited, or deposited twice. Clearing it in Desktop, where you can match payments to deposits, is far easier than reconstructing it after.</p></div>
+          </details>
+          <details>
+            <summary>Should I fix negative inventory before converting to QuickBooks Online?</summary>
+            <div class="a"><p>Yes. QuickBooks Online recalculates inventory on FIFO from the conversion date, and an item that was ever negative has no clean cost layers to build from. Negative inventory is the main source of unexplainable inventory variances after conversion.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance on preparing a QuickBooks file for conversion, not accounting, tax, or legal advice. Conversion limits and what transfers change with Intuit's tooling; verify against Intuit's current documentation for your version before converting.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free download</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Practitioner guides on controller-grade books, the close, and cleaner reporting. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/pre-migration-cleanup-checklist-quickbooks -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for planning accounting work and software migrations, and is not accounting, tax, or legal advice. Inventory costing method changes in particular carry tax consequences &mdash; consult your tax preparer. Verify all dates and platform limits against Intuit's current documentation for your specific version. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

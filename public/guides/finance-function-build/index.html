@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a Finance-Function Build Actually Looks Like: The First Six to Eight Weeks — The Practical Controller</title>
+<meta name="description" content="The sequence for taking a small business from books it doesn&#x27;t trust to a finance operation it can run on: assess, clean and rebuild, stand up the close, build the reporting, hand off. Week-by-week, with the deliverables at each phase and why the order matters.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/finance-function-build/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/finance-function-build/">
+<meta property="og:title" content="What a finance-function build actually looks like: the first six to eight weeks">
+<meta property="og:description" content="Assess, clean, stand up the close, build the reporting, hand it off. The six-to-eight-week sequence, phase by phase, with the deliverables and the reason each phase has to come before the next.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What a finance-function build actually looks like: the first six to eight weeks.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What a finance-function build actually looks like: the first six to eight weeks",
+      "datePublished": "2026-11-24",
+      "dateModified": "2026-11-24",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Fractional CFO and Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/finance-function-build/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What a finance-function build looks like",
+          "item": "https://thepracticalcontroller.com/guides/finance-function-build/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does it take to set up a finance function for a small business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Six to eight weeks for a typical small business with one entity and a few years of history, running the five phases in order: assess, clean and rebuild, stand up the close, build the reporting, hand off. Multi-entity structures, conversions, or years of unreconciled history take longer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the first step in fixing a company's finances?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An honest assessment of the books as they are: reconciliation status, holding-account balances, whether the balance sheet ties, and whether anyone can produce a trusted number. The findings list from that assessment sets the order of everything after it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why not start with a dashboard or forecast?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because they run on the ledger underneath them. A dashboard built on unreconciled books charts numbers that aren't true, and a forecast built on a P&L with overhead in COGS and owner pay in expenses inherits every distortion. Clean first, then build."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a month-end close and why does it matter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A repeatable process, on a calendar, that takes the books from open to final each month: cutoff, reconciliations, adjusting entries, review, and lock. It's what keeps clean books clean, and it's the prerequisite for reporting the owner can act on while the numbers still matter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a finance-function build mean hiring a full-time controller or CFO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The build is a project with an end. Afterward, many businesses run the close with their existing bookkeeper and keep a fractional controller or CFO on a light monthly cadence for the review and the forward-looking work. The hand-off phase is designed to make that possible."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; For business owners</div>
+    <h1>What a finance-function build actually looks like: the first six to eight weeks</h1>
+    <p class="byline">By Jon Jorgenson, fractional CFO and controller &middot; Published November 24, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> "Get the finances under control" isn't a hire, it's a project with a sequence. A finance-function build runs six to eight weeks in five overlapping phases: find the truth (assessment), clean and rebuild the foundation (reconcile, clear holding accounts, fix the chart), stand up a repeatable month-end close, build the reporting the owner will actually use (monthly package, cash forecast, one-page dashboard), then document and hand off so it runs without the person who built it. The order is the whole method; builds that start with dashboards fail.</p>
+        </div>
+
+
+        <p>When a business decides to get its finances under control, the instinct is to hire someone and hope it sorts itself out. It rarely does, because "get the finances under control" isn't a hire, it's a project, and projects need a sequence. A finance-function build is that sequence: a defined six-to-eight-week effort that takes a business from books it doesn't trust to a finance operation it can actually run on.</p>
+        <p>Here's what that build looks like, phase by phase, because the order matters more than any single piece.</p>
+
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>The build at a glance</caption>
+          <thead><tr><th>Phase</th><th>Weeks</th><th>Question it answers</th><th>Deliverable</th></tr></thead>
+          <tbody>
+            <tr><th>1. Assess</th><td>1–2</td><td>What's actually true?</td><td>A one-page findings list: what's broken, what's missing, what blocks everything else</td></tr>
+            <tr><th>2. Clean and rebuild</th><td>2–4</td><td>Can the books be trusted?</td><td>Reconciled accounts, holding accounts at zero, a chart that reads, a balance sheet that ties</td></tr>
+            <tr><th>3. Stand up the close</th><td>3–5</td><td>Will they stay trustworthy?</td><td>A documented close checklist with owners and a calendar; first close run on it</td></tr>
+            <tr><th>4. Build the reporting</th><td>4–6</td><td>What do the numbers say?</td><td>Monthly package, 13-week cash forecast, one-page dashboard, built around the owner's decisions</td></tr>
+            <tr><th>5. Hand off</th><td>6–8</td><td>Does it run without me?</td><td>Process docs, trained staff, controls, and a defined ongoing role (or none)</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h2 class="phase"><span class="pn">Weeks 1–2</span> Find the truth</h2>
+        <p>You can't fix what you can't see, so the build starts with an honest assessment, not with new reports. That means getting into the actual file: are the accounts reconciled, does the balance sheet tie, what's sitting in Opening Balance Equity and Ask My Accountant, how old is the close, and can anyone produce a number anyone trusts.</p>
+        <p>The assessment checklist I run:</p>
+        <ul class="checklist">
+          <li>Every bank, credit card, and loan account: reconciled through when? Any forced reconciliation adjustments?</li>
+          <li>Holding accounts (<a href="/guides/opening-balance-equity-explained/">Opening Balance Equity</a>, Uncategorized, Ask My Accountant, suspense): balances and what's in them</li>
+          <li>Balance sheet: does every line have support? Loans tied to statements? Fixed assets and depreciation current?</li>
+          <li>P&amp;L: does gross margin mean anything, or is overhead mixed into COGS? Is owner pay booked as an expense or a draw?</li>
+          <li>A/R and A/P aging: anything over 90 days that's really uncollectible or already paid?</li>
+          <li>Payroll and sales tax liabilities: do the balance sheet accounts match what's actually owed?</li>
+          <li>Last tax return vs. the books: do they reconcile, and does anyone know the differences?</li>
+          <li>Process: who does what, on what schedule, and what happens when they're out?</li>
+        </ul>
+        <p>This phase usually surfaces the real state of things, which is often worse than the owner thought and rarely as bad as they fear. It produces a short, blunt list: what's broken, what's missing, and what has to be fixed before any forward-looking work can stand on it. Skipping this and jumping to dashboards is how you get a beautiful report built on numbers that aren't true.</p>
+
+        <h2 class="phase"><span class="pn">Weeks 2–4</span> Clean and rebuild the foundation</h2>
+        <p>Then the unglamorous part, the part that makes everything after it possible. The books get cleaned: accounts reconciled back to the last known-good point, holding accounts cleared transaction by transaction, miscoded entries fixed, the balance sheet made to actually tie. If the chart of accounts was never designed, it gets <a href="/guides/chart-of-accounts-design-quickbooks/">rebuilt</a> so the reports can be read. If there's a conversion mess or stranded history, it gets resolved.</p>
+        <p>This is the foundation, and there's no skipping it. Forecasting, pricing, and reporting all run on the ledger underneath them. Build those on books that don't tie and you've built on sand. Most of the real effort in a finance-function build lives here, and it's where the owner stops dreading their numbers because, maybe for the first time, the numbers are real. The <a href="/guides/signs-your-books-are-a-mess/">cleanup guide</a> walks the full sequence.</p>
+
+        <h2 class="phase"><span class="pn">Weeks 3–5</span> Stand up the close</h2>
+        <p>With a clean foundation, the next job is making it stay clean, which means a repeatable <a href="/guides/month-end-close-checklist/">month-end close</a>. Not a heroic scramble that produces statements three weeks late, but a documented process that lands on a predictable day.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>A typical close calendar for a small business</caption>
+          <thead><tr><th>Business day</th><th>What happens</th><th>Owner</th></tr></thead>
+          <tbody>
+            <tr><th>Day 1–2</th><td>Cutoff: last invoices and bills for the period entered; payroll posted</td><td>Bookkeeper</td></tr>
+            <tr><th>Day 3–5</th><td>Bank, card, and loan reconciliations; A/R and A/P aging reviewed</td><td>Bookkeeper</td></tr>
+            <tr><th>Day 5–7</th><td>Recurring and adjusting entries: prepaids, accruals, depreciation, WIP or inventory adjustments</td><td>Controller</td></tr>
+            <tr><th>Day 7–9</th><td>Review: balance sheet tie-out, P&amp;L flux vs. prior month and budget, holding accounts at zero</td><td>Controller</td></tr>
+            <tr><th>Day 10</th><td>Period locked; reporting package issued</td><td>Controller → owner</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>The close is the heartbeat of a finance function. Everything downstream, every report, every decision, depends on the books being current and trustworthy on a known schedule. A business that can close its books by the tenth of the month, every month, has something most small businesses never get: numbers they can act on while they still matter.</p>
+
+        <h2 class="phase"><span class="pn">Weeks 4–6</span> Build the reporting</h2>
+        <p>Now the forward-looking work finally has a foundation to sit on. This is where the management reporting gets built, designed around the decisions the owner actually makes, not a generic template:</p>
+        <ul>
+          <li><strong>The monthly package:</strong> a <a href="/guides/management-pl-vs-tax-pl/">management P&amp;L</a> with margin by line and payroll by function, a balance sheet with the notes that matter, and a short narrative of what moved and why.</li>
+          <li><strong>The <a href="/guides/13-week-cash-flow-forecast/">13-week cash flow forecast</a>,</strong> built from real receivables, payables, and payroll dates, so the owner sees the low point before it arrives.</li>
+          <li><strong>The <a href="/guides/owner-financial-dashboard-kpis/">one-page dashboard</a>:</strong> the handful of numbers the owner reads weekly.</li>
+          <li><strong>The budget or forecast,</strong> if the business is ready for one, with the monthly package reporting against it.</li>
+        </ul>
+        <p>This is the part the owner was really after the whole time. But it only works because of the four weeks of foundation underneath it, which is why a build that starts here instead of ending here fails.</p>
+
+        <h2 class="phase"><span class="pn">Weeks 6–8</span> Hand off and systematize</h2>
+        <p>The last phase makes the whole thing durable. The processes get documented so they don't live in one person's head. The bookkeeper or the owner learns to run the close and the reports without the person who built them. Controls get set so the books can't quietly drift back into the state they started in: closing dates, review steps, a short list of accounts that must read zero.</p>
+        <p>A good build is designed to end, or to shrink to a light ongoing role, rather than to create a permanent dependency. You come out of it with a finance function that runs, a team that can keep it running, and numbers you trust, which is the entire point.</p>
+
+        <h2>Why the sequence matters</h2>
+        <p>The reason businesses fail to fix their finances on their own usually isn't effort. It's sequence. They buy software before cleaning the books, build dashboards on numbers that don't tie, or hire for the reporting layer while the foundation is still broken.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Common out-of-order attempts and why they fail</caption>
+          <thead><tr><th>What the owner tried</th><th>Why it didn't hold</th></tr></thead>
+          <tbody>
+            <tr><th>Bought a dashboard tool first</th><td>It charted the unreconciled numbers. Looked great, meant nothing.</td></tr>
+            <tr><th>Hired a part-time CFO before the cleanup</th><td>A forecaster with no trustworthy actuals; they spent the engagement doing bookkeeping at CFO rates.</td></tr>
+            <tr><th>Switched accounting software to "start fresh"</th><td>The mess converted with the file. Now there were two messes.</td></tr>
+            <tr><th>Built a budget on last year's P&amp;L</th><td>Last year's P&amp;L had owner pay in expenses and overhead in COGS. The budget inherited both.</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>A finance-function build works because it goes in the only order that holds: find the truth, fix the foundation, make it repeatable, then build the forward-looking work on top. Each phase is load-bearing for the next.</p>
+
+        <h2>Where to start</h2>
+        <p>The two-minute version: ask whether you could produce a trustworthy profit number for last month in under ten minutes. If the answer is no, you're earlier in this sequence than you'd like, and the fix starts with the foundation, not the dashboard.</p>
+        <p>The full version is exactly the six-to-eight-week build above, scoped to your business: assess, clean, stand up the close, build the reporting, hand it off. It's a defined engagement with an end, and it's the fastest way I know to take a business from books it doesn't trust to a finance operation it can run on.</p>
+
+        <blockquote>
+          <p><strong>The rule:</strong> nothing forward-looking gets built until the books tie. Not the forecast, not the dashboard, not the budget. Foundation first, every time.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>Want the build run for your business?</h3>
+          <p>This is the engagement I do most: assess, clean, stand up the close, build the reporting, hand it off. Six to eight weeks, a defined end, and a finance function that runs without me afterward.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="/services/">Talk about an engagement</a>
+            <a class="btn ghost" href="/guides/what-is-a-fractional-cfo/">What a fractional CFO does</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>How long does it take to set up a finance function for a small business?</summary>
+            <div class="a"><p>Six to eight weeks for a typical small business with one entity and a few years of history, running the five phases in order: assess, clean and rebuild, stand up the close, build the reporting, hand off. Multi-entity structures, conversions, or years of unreconciled history take longer.</p></div>
+          </details>
+          <details>
+            <summary>What's the first step in fixing a company's finances?</summary>
+            <div class="a"><p>An honest assessment of the books as they are: reconciliation status, holding-account balances, whether the balance sheet ties, and whether anyone can produce a trusted number. The findings list from that assessment sets the order of everything after it.</p></div>
+          </details>
+          <details>
+            <summary>Why not start with a dashboard or forecast?</summary>
+            <div class="a"><p>Because they run on the ledger underneath them. A dashboard built on unreconciled books charts numbers that aren't true, and a forecast built on a P&L with overhead in COGS and owner pay in expenses inherits every distortion. Clean first, then build.</p></div>
+          </details>
+          <details>
+            <summary>What is a month-end close and why does it matter?</summary>
+            <div class="a"><p>A repeatable process, on a calendar, that takes the books from open to final each month: cutoff, reconciliations, adjusting entries, review, and lock. It's what keeps clean books clean, and it's the prerequisite for reporting the owner can act on while the numbers still matter.</p></div>
+          </details>
+          <details>
+            <summary>Does a finance-function build mean hiring a full-time controller or CFO?</summary>
+            <div class="a"><p>No. The build is a project with an end. Afterward, many businesses run the close with their existing bookkeeper and keep a fractional controller or CFO on a light monthly cadence for the review and the forward-looking work. The hand-off phase is designed to make that possible.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance for business owners, not accounting, tax, or legal advice. Engagements are contracted through Northstar Rose, LLC.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free updates</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Plain-English guides on running the finances of a small business. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/finance-function-build -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for business owners and is not accounting, tax, legal, or investment advice. Consult your own professionals for advice specific to your situation. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks. Consulting engagements are contracted through Northstar Rose, LLC.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

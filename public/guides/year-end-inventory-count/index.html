@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The year-end inventory count: how to run it, and what to do with the number — The Practical Controller</title>
+<meta name="description" content="How to run a year-end physical inventory count for a small business: preparation, cutoff, count teams and tags, reconciling count to book, investigating variances before you post them, the QuickBooks adjustment, and what the shrink number is telling you.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/year-end-inventory-count/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/year-end-inventory-count/">
+<meta property="og:title" content="The year-end inventory count: how to run it, and what to do with the number">
+<meta property="og:description" content="Your ending inventory sets cost of goods sold for the whole year. A controller&#x27;s process for the count, the cutoff, and the adjustment, with a worked variance review.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The year-end inventory count: how to run it, and what to do with the number.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "The year-end inventory count: how to run it, and what to do with the number",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Fractional CFO and Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/year-end-inventory-count/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Year-end inventory count",
+          "item": "https://thepracticalcontroller.com/guides/year-end-inventory-count/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "When should I do a year-end inventory count?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As close to December 31 as you can stop moving product, ideally on the 31st or the first business day after. If you count later, roll the count back to December 31 using shipments and receipts between the two dates, and keep that schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the inventory count affect profit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cost of goods sold equals beginning inventory plus purchases minus ending inventory. Every dollar you overcount reduces cost of goods sold and increases profit by a dollar, and every dollar you undercount does the reverse."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is inventory cutoff?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Matching the books to the same moment as the count. Goods received but not entered, shipped but not invoiced, in transit, or on consignment all need to be treated consistently, or the difference looks like shrink when it isn't."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I post the whole count difference to cost of goods sold?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Investigate first. Large variances are usually cutoff, units of measure, or unrecorded receipts. After you correct those, post the remaining true shrink and damage as an adjustment dated December 31."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I adjust inventory in QuickBooks at year-end?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Desktop, use Adjust Quantity/Value on Hand dated December 31. In Online, use an inventory quantity adjustment dated December 31. Post to a dedicated shrinkage or adjustment account and reference the count file in the memo."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; For owners and controllers</div>
+    <h1>The year-end inventory count: how to run it, and what to do with the number</h1>
+    <p class="byline">By Jon Jorgenson, fractional CFO and controller &middot; Published December 16, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> Ending inventory is the plug that sets cost of goods sold for the entire year, so a sloppy count moves profit dollar for dollar. Count as close to December 31 as you can, freeze receiving and shipping during the count (or document every movement), use two-person teams with pre-numbered tags, and recount anything that differs from the book by more than your threshold. Investigate the variance before you post it: a big swing is usually cutoff, units of measure, or a receiving error, not theft. Then adjust QuickBooks to the verified count and keep the count sheets with the year-end file.</p>
+        </div>
+
+
+        <p>Every dollar of inventory you miscount at year-end becomes a dollar of profit you got wrong. Overcount by $40,000 and the business looks $40,000 more profitable than it was, pays tax on money it didn't make, and starts the new year with a balance sheet that will have to give the number back. The count is a once-a-year event with an outsized effect, which is why it deserves a plan.</p>
+
+        <h2>Why the count matters more than it looks</h2>
+        <p>Cost of goods sold for the year is, at bottom, beginning inventory plus purchases minus ending inventory. Beginning inventory and purchases are mostly facts. Ending inventory is whatever you say it is on December 31. That makes the count the single biggest judgment in a product business's annual P&amp;L, and the one most often done in a hurry.</p>
+        <p>Even with perpetual inventory in QuickBooks, the book quantity is only as good as every receipt, sale, assembly, and adjustment recorded all year. The count is how you find out.</p>
+
+        <h2>Before the count</h2>
+        <ul class="checklist">
+          <li>Pick the date: December 31, or the closest day you can stop moving product</li>
+          <li>Clean and organize the space; segregate damaged, obsolete, and customer-owned goods</li>
+          <li>Print count sheets or pre-number tags by location, without book quantities (blind count)</li>
+          <li>Assign two-person teams: one counts, one records; nobody counts the area they manage</li>
+          <li>Decide your recount threshold (for example, any item off by more than 5% or $500)</li>
+          <li>Record the last receiving report and last shipping document number before the count</li>
+          <li>Identify consigned goods (yours at a customer, or a vendor's in your building) and goods in transit</li>
+        </ul>
+
+        <h2>Cutoff: where most count errors actually come from</h2>
+        <p>The count captures what's on the shelf at a moment. The books have to reflect the same moment. Anything moving across that line creates a difference that looks like shrink but isn't.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Cutoff situations and treatment</caption>
+          <thead><tr><th>Situation</th><th>In the count?</th><th>In the books at Dec 31?</th></tr></thead>
+          <tbody>
+            <tr><th>Received Dec 30, vendor bill arrives Jan 8</th><td>Yes</td><td>Yes: accrue the bill or record the receipt in December</td></tr>
+            <tr><th>Shipped Dec 31, invoiced Jan 2</th><td>No</td><td>Sale and COGS in December if title passed on shipment</td></tr>
+            <tr><th>In transit, shipped by vendor Dec 28, FOB shipping point</th><td>No (not here yet)</td><td>Yes: it's yours; add it to the count</td></tr>
+            <tr><th>In transit, FOB destination</th><td>No</td><td>No: still the vendor's</td></tr>
+            <tr><th>Your goods on consignment at a customer</th><td>Not in your building</td><td>Yes: confirm with the customer and add</td></tr>
+            <tr><th>Customer-owned goods awaiting pickup (already invoiced)</th><td>Exclude</td><td>No: already sold</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h2>Reconcile before you adjust</h2>
+        <p>The tempting move is to type the count into QuickBooks and let the difference fall into cost of goods sold. Don't, at least not yet. Compare count to book by item, sort by dollar variance, and investigate the top of the list first.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Worked example: a distributor with $612,000 book inventory</caption>
+          <thead><tr><th>Item group</th><th>Book</th><th>Count</th><th>Variance</th><th>What it turned out to be</th></tr></thead>
+          <tbody>
+            <tr><th>Fasteners, case vs. each</th><td>$48,300</td><td>$4,830</td><td>($43,470)</td><td>Count recorded in cases; book in eaches. Recounted in eaches: ties</td></tr>
+            <tr><th>Pump assemblies</th><td>$96,500</td><td>$118,700</td><td>$22,200</td><td>Dec 30 receipt counted but not entered; bill accrued, books now match</td></tr>
+            <tr><th>Fittings</th><td>$71,200</td><td>$66,950</td><td>($4,250)</td><td>Genuine shrink and damage; adjust</td></tr>
+            <tr><th>Everything else</th><td>$396,000</td><td>$392,600</td><td>($3,400)</td><td>Within threshold; adjust</td></tr>
+            <tr><th><strong>Total</strong></th><td><strong>$612,000</strong></td><td><strong>$583,080</strong></td><td><strong>($28,920)</strong></td><td>Real adjustment after investigation: ($7,650)</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>Posted blind, the raw difference would have cut profit by $28,920. After two hours of investigation, the real number was $7,650. The difference is the value of reconciling first.</p>
+
+        <h2>Posting the adjustment in QuickBooks</h2>
+        <p>In <strong>Desktop</strong>, use Adjust Quantity/Value on Hand dated December 31, with an adjustment account you'll recognize (an inventory shrinkage or adjustment account under cost of goods sold). In <strong>Online</strong>, use an inventory quantity adjustment dated December 31 and the same kind of account. Either way, add a memo pointing to the count file, and make sure the adjustment date is in the old year before you set the closing date.</p>
+        <p>If your count is a few days into January, roll it back: start with the count, add what shipped between 12/31 and the count date, and subtract what was received. Keep that roll-back schedule with the count sheets.</p>
+
+        <h2>What the shrink number tells you</h2>
+        <p>A small, steady shrink rate is normal. A rising one is information. Damage points at handling and storage. Unexplained losses in high-value, portable items point at controls. Persistent overages point at receiving that doesn't get recorded. Track the adjusted shrink as a percentage of inventory each year; it's one of the few operational numbers a count gives you for free.</p>
+        <p>Also look for items that didn't move all year. Obsolete stock carried at full cost overstates the balance sheet; your CPA may want it written down to what you could actually sell it for.</p>
+
+        <blockquote>
+          <p><strong>The rule:</strong> a count variance is a question before it's an entry. Answer the big ones, then post what's left.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>Inventory that doesn't tie after a conversion?</h3>
+          <p>The Migration Review includes inventory quantity and value among its eight tie-out areas, with a written findings memo in five business days.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="/services/migration-review/">See the Migration Review ($499)</a>
+            <a class="btn ghost" href="/guides/year-end-close-checklist/">Year-end close checklist</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>When should I do a year-end inventory count?</summary>
+            <div class="a"><p>As close to December 31 as you can stop moving product, ideally on the 31st or the first business day after. If you count later, roll the count back to December 31 using shipments and receipts between the two dates, and keep that schedule.</p></div>
+          </details>
+          <details>
+            <summary>Why does the inventory count affect profit?</summary>
+            <div class="a"><p>Cost of goods sold equals beginning inventory plus purchases minus ending inventory. Every dollar you overcount reduces cost of goods sold and increases profit by a dollar, and every dollar you undercount does the reverse.</p></div>
+          </details>
+          <details>
+            <summary>What is inventory cutoff?</summary>
+            <div class="a"><p>Matching the books to the same moment as the count. Goods received but not entered, shipped but not invoiced, in transit, or on consignment all need to be treated consistently, or the difference looks like shrink when it isn't.</p></div>
+          </details>
+          <details>
+            <summary>Should I post the whole count difference to cost of goods sold?</summary>
+            <div class="a"><p>Investigate first. Large variances are usually cutoff, units of measure, or unrecorded receipts. After you correct those, post the remaining true shrink and damage as an adjustment dated December 31.</p></div>
+          </details>
+          <details>
+            <summary>How do I adjust inventory in QuickBooks at year-end?</summary>
+            <div class="a"><p>In Desktop, use Adjust Quantity/Value on Hand dated December 31. In Online, use an inventory quantity adjustment dated December 31. Post to a dedicated shrinkage or adjustment account and reference the count file in the memo.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance for business owners and controllers, not accounting, tax, or legal advice. Title transfer depends on your shipping terms and contracts. Inventory valuation and write-downs should be decided with your CPA. The worked example is illustrative. Not affiliated with Intuit. Engagements are contracted through Northstar Rose, LLC.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free updates</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Plain-English guides on running the finances of a small business. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/year-end-inventory-count -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for business owners and is not accounting, tax, legal, or investment advice. Consult your own professionals for advice specific to your situation. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks. Consulting engagements are contracted through Northstar Rose, LLC.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

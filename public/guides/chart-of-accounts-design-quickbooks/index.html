@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chart of Accounts Design for QuickBooks: Build It for the Reports You Need — The Practical Controller</title>
+<meta name="description" content="How to design a QuickBooks chart of accounts that produces useful reports: numbering, how many accounts, when to use classes instead, COGS structure, and a sample construction chart of accounts.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/chart-of-accounts-design-quickbooks/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/chart-of-accounts-design-quickbooks/">
+<meta property="og:title" content="Chart of accounts design for QuickBooks: build it for the reports you need">
+<meta property="og:description" content="Start from the reports you want, number the accounts, keep it flat, and let classes and items carry the detail. With a sample construction chart of accounts.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chart of accounts design for QuickBooks: build it for the reports you need.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Chart of accounts design for QuickBooks: build it for the reports you need",
+      "datePublished": "2026-10-26",
+      "dateModified": "2026-10-26",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/chart-of-accounts-design-quickbooks/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Chart of accounts design",
+          "item": "https://thepracticalcontroller.com/guides/chart-of-accounts-design-quickbooks/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many accounts should a small business chart of accounts have?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most small businesses land between 60 and 120 accounts with a clean design. Over 200 usually means detail that belongs in items, classes, or customer jobs is being tracked as accounts instead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I use account numbers in QuickBooks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Account numbers force a structure, sort predictably in every report, and make imports and account mapping far less error-prone. Use the standard ranges (1000s assets through 7000s other income and expense) and leave gaps so you can insert later."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What goes in cost of goods sold vs. operating expenses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "COGS holds only the costs that scale directly with revenue: materials, direct labor and its burden, subcontractors, direct equipment, and freight-in. Everything else, including owner salary, office staff, rent, and general insurance, is operating expense. Mixing overhead into COGS makes gross margin meaningless."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I create a separate account for each product line or location?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Use items for product and service detail, classes for departments or locations, and customer jobs for projects. One revenue account and one COGS account with well-mapped items and classes produce better reports than dozens of accounts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I merge two accounts in QuickBooks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rename one account to exactly match the other account of the same type; QuickBooks asks whether to merge and moves all history to the surviving account. This works in both Desktop and Online. Deleting or deactivating an account instead leaves balances stranded."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; Controller-grade books</div>
+    <h1>Chart of accounts design for QuickBooks: build it for the reports you need</h1>
+    <p class="byline">By Jon Jorgenson, controller &middot; Published October 26, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> A chart of accounts is a reporting design, not a filing system. Start from the reports you need to run the business, then build the fewest accounts that produce them. Number the accounts, keep the list flat, put product and job detail in items and classes rather than accounts, and structure cost of goods sold so gross margin means something. A sample construction chart is below.</p>
+        </div>
+
+
+        <p>Most charts of accounts were never designed. They accumulated. Somebody added an account for a one-off expense in 2019, the bookkeeper added "Misc" the year after, and now the P&amp;L runs four pages and tells you nothing. I've rebuilt a lot of these, in both QuickBooks Desktop and Online, and the fix is always the same: decide what you need to see, then build backward from that.</p>
+
+        <h2>Start from the reports, not the transactions</h2>
+        <p>Before you touch the list, write down the five or six questions the owner asks every month. Usually they're some version of: what's our gross margin, is it holding by product line or job type, what does payroll really cost, which overhead is creeping, and how much cash did we throw off. Every account on the chart should help answer one of those. If it doesn't, it's clutter.</p>
+        <p>That one habit, reports first, changes everything downstream. You stop creating an account per vendor. You stop splitting "Office supplies" into four sub-accounts nobody looks at. You stop treating the chart of accounts as a place to store detail that belongs somewhere else.</p>
+
+        <h2>Number the accounts</h2>
+        <p>Turn on account numbers (Desktop: Preferences &gt; Accounting; Online: Settings &gt; Advanced &gt; Chart of accounts). Numbers force a structure, they sort predictably in every report, and they make imports and mapping far less error-prone. The standard ranges work fine:</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Standard numbering ranges</caption>
+          <thead><tr><th>Range</th><th>Type</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><th>1000–1999</th><td>Assets</td><td>Cash first, then receivables, inventory, prepaids, fixed assets, accumulated depreciation.</td></tr>
+            <tr><th>2000–2999</th><td>Liabilities</td><td>Payables, credit cards, payroll liabilities, sales tax, then loans by term.</td></tr>
+            <tr><th>3000–3999</th><td>Equity</td><td>Keep it short. Opening Balance Equity should be zero and stay zero.</td></tr>
+            <tr><th>4000–4999</th><td>Revenue</td><td>One account per revenue stream you'd price or staff differently. Rarely more than six.</td></tr>
+            <tr><th>5000–5999</th><td>Cost of goods sold</td><td>Direct costs only: materials, direct labor and burden, subcontractors, direct equipment, freight-in.</td></tr>
+            <tr><th>6000–6999</th><td>Operating expenses</td><td>Overhead, grouped by function: facilities, people, sales and marketing, admin, insurance, technology.</td></tr>
+            <tr><th>7000–7999</th><td>Other income and expense</td><td>Interest, gains and losses, one-time items. Keeps operating income clean.</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>Leave gaps. Number in tens or hundreds so you can insert later without renumbering. And give every sub-account the parent's prefix, so 6100 Facilities has 6110 Rent, 6120 Utilities, 6130 Repairs underneath it.</p>
+
+        <h2>Keep the list flat</h2>
+        <p>Two levels is the working maximum: a parent for the report line, sub-accounts for the detail. Three levels looks organized and is unreadable on an actual P&amp;L. A small business with a clean chart usually lands between 60 and 120 accounts total. If you're over 200, something is being tracked in accounts that should live in a list.</p>
+        <p>The two questions I ask about every proposed account:</p>
+        <ul>
+          <li><strong>Would it change a decision?</strong> If the balance in this account doubled, would anyone do anything differently? If not, fold it into its parent.</li>
+          <li><strong>Is this an account or a dimension?</strong> "Rent" is an account. "Rent for the Henderson shop" is rent plus a location. Locations, departments, product lines, and jobs are dimensions, and QuickBooks has tools for those.</li>
+        </ul>
+
+        <h2>Put the detail in items and classes, not accounts</h2>
+        <p>This is where most charts go wrong. People want to see sales by product line, so they create a revenue account per product. Then they want cost by product line, so they create a COGS account per product. Then they add a location, and the chart doubles.</p>
+        <p>Use the dimensions instead:</p>
+        <ul>
+          <li><strong>Items</strong> carry what you sold and what it cost. One revenue account, one COGS account, and a hundred items mapped to them will give you sales and margin by item, by item type, and by customer without touching the chart. On job-based work, items are the whole engine; see <a href="/guides/quickbooks-job-costing-contractors/">job costing in QuickBooks</a>.</li>
+          <li><strong>Classes</strong> (Desktop and QBO Plus or Advanced) carry the department, division, or location. One rent account, classed by location, gives you rent by location on a P&amp;L by Class. Same for payroll, same for everything.</li>
+          <li><strong>Customer:Job</strong> carries the project. Never create an account per job.</li>
+          </ul>
+        <p>The rule of thumb: the chart of accounts answers "what kind of cost is it." Classes answer "which part of the business." Items answer "which product or service." Jobs answer "which project." Keep them in their lanes and every report gets simpler.</p>
+
+        <h2>Structure COGS so margin means something</h2>
+        <p>Gross margin is the number that tells you whether the business works. It only means something if cost of goods sold contains exactly the costs that scale with revenue, and nothing else. For a product or project business, that's usually:</p>
+        <ul>
+          <li>Materials and parts</li>
+          <li>Direct labor, the wages of people producing the work</li>
+          <li>Labor burden on that direct labor: payroll taxes, workers' comp, benefits</li>
+          <li>Subcontractors</li>
+          <li>Direct equipment and small tools used on the work</li>
+          <li>Freight-in and job-specific permits or fees</li>
+        </ul>
+        <p>Everything else, including the owner's salary, the office staff, the shop rent, and the truck insurance, is overhead. If you need a fully loaded job cost, build an <a href="/guides/how-to-build-an-overhead-rate/">overhead rate</a> and apply it in the job reports, not by stuffing overhead into COGS. The moment overhead leaks into COGS, gross margin stops telling you anything about pricing.</p>
+        <p>The one exception worth making: put payroll for production labor in COGS and payroll for everyone else in operating expenses, even though it's one payroll run. That split is the single most useful thing a service or trades P&amp;L can show, and it only happens if the chart and the payroll mapping are designed for it.</p>
+
+        <h2>A sample construction chart of accounts</h2>
+        <p>Construction and trades get asked about most, so here's a condensed working chart. It's built for a contractor running job costing with items and using classes for divisions (say, residential and commercial). Scale it down for a smaller shop.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Condensed construction chart (P&amp;L section)</caption>
+          <thead><tr><th>Number</th><th>Account</th><th>Purpose</th></tr></thead>
+          <tbody>
+            <tr><th>4000</th><td>Contract revenue</td><td>All job revenue. Division comes from class; job type from items.</td></tr>
+            <tr><th>4100</th><td>Change order revenue</td><td>Tracked separately so you can see how much margin comes from changes.</td></tr>
+            <tr><th>4200</th><td>Service and T&amp;M revenue</td><td>Non-contract work billed by time and materials.</td></tr>
+            <tr><th>5000</th><td>Materials</td><td>Job materials, by item.</td></tr>
+            <tr><th>5100</th><td>Direct labor</td><td>Field wages, mapped from payroll items.</td></tr>
+            <tr><th>5150</th><td>Direct labor burden</td><td>Field payroll taxes, workers' comp, benefits.</td></tr>
+            <tr><th>5200</th><td>Subcontractors</td><td>1099 subs on jobs.</td></tr>
+            <tr><th>5300</th><td>Equipment, job</td><td>Rentals and allocated equipment cost on jobs.</td></tr>
+            <tr><th>5400</th><td>Other direct costs</td><td>Permits, dump fees, job-specific insurance, freight.</td></tr>
+            <tr><th>6000–6099</th><td>Indirect job costs</td><td>Shop supplies, small tools, vehicle costs. Overhead, but allocable.</td></tr>
+            <tr><th>6100–6199</th><td>Facilities</td><td>Rent, utilities, repairs, property insurance.</td></tr>
+            <tr><th>6200–6299</th><td>Office payroll and benefits</td><td>Owner, estimating, admin, their burden.</td></tr>
+            <tr><th>6300–6399</th><td>Sales and marketing</td><td>Advertising, website, bids, entertainment.</td></tr>
+            <tr><th>6400–6499</th><td>Insurance</td><td>General liability, umbrella, auto, bond premiums.</td></tr>
+            <tr><th>6500–6599</th><td>Administrative</td><td>Accounting and legal, software, bank fees, licenses, office.</td></tr>
+            <tr><th>7000–7099</th><td>Other income and expense</td><td>Interest, gains and losses on equipment sales.</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>On the balance sheet, a contractor needs two accounts most charts miss: <strong>Costs in excess of billings</strong> (an asset, underbillings) and <strong>Billings in excess of costs</strong> (a liability, overbillings). Those are what a percentage-of-completion WIP schedule posts to, and without them a contractor's monthly P&amp;L swings with billing timing instead of actual progress.</p>
+
+        <h2>Cleaning up a chart that already exists</h2>
+        <p>You rarely get to start from blank. The practical sequence for an existing file:</p>
+        <ol class="steps">
+          <li><strong>Map first, change second.</strong> Export the current chart to a spreadsheet and map every account to its destination on the new structure. Half the accounts will merge into something else.</li>
+          <li><strong>Merge, don't delete.</strong> In both Desktop and Online, renaming an account to exactly match another account of the same type merges their history. The old transactions move. Deleting (or making inactive) leaves balances stranded.</li>
+          <li><strong>Reclassify the stragglers.</strong> Use the reclassify tool (Accountant Edition in Desktop, Accountant Tools in QBO) to move batches of transactions to the right account without re-entering them.</li>
+          <li><strong>Make the rest inactive.</strong> Anything with no balance and no future use. Inactive accounts keep their history and stop cluttering drop-downs.</li>
+          <li><strong>Fix the mappings.</strong> Items, payroll items, bank rules, and any integration that posts to QuickBooks all point at accounts. Update every one, or the mess rebuilds itself within a month.</li>
+          <li><strong>Lock it with a closing date</strong> and run the new P&amp;L for a prior period to confirm the restructured history reads correctly.</li>
+        </ol>
+        <p>If you're about to convert from Desktop to Online, do this cleanup <em>before</em> the conversion. The converter carries the chart across as-is, and merging accounts is easier in the file you know. The <a href="/guides/pre-migration-cleanup-checklist-quickbooks/">pre-migration cleanup list</a> walks the full sequence.</p>
+
+        <blockquote>
+          <p><strong>The design test:</strong> hand the P&amp;L to the owner with no explanation. If they can read it in two minutes and ask a good question, the chart is right. If they ask what half the lines mean, it isn't.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>Converting to Online? Fix the chart first.</h3>
+          <p>The Pre-Migration Prep Kit walks the whole cleanup, chart of accounts included, so the file you convert is the file you want. If you'd rather hand the redesign to someone who's done it a few dozen times, that's a fractional controller engagement.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="https://practicalcontroller.gumroad.com/l/pre-migration-prep-kit">Get the Prep Kit ($39)</a>
+            <a class="btn ghost" href="/services/">Have it done for you</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>How many accounts should a small business chart of accounts have?</summary>
+            <div class="a"><p>Most small businesses land between 60 and 120 accounts with a clean design. Over 200 usually means detail that belongs in items, classes, or customer jobs is being tracked as accounts instead.</p></div>
+          </details>
+          <details>
+            <summary>Should I use account numbers in QuickBooks?</summary>
+            <div class="a"><p>Yes. Account numbers force a structure, sort predictably in every report, and make imports and account mapping far less error-prone. Use the standard ranges (1000s assets through 7000s other income and expense) and leave gaps so you can insert later.</p></div>
+          </details>
+          <details>
+            <summary>What goes in cost of goods sold vs. operating expenses?</summary>
+            <div class="a"><p>COGS holds only the costs that scale directly with revenue: materials, direct labor and its burden, subcontractors, direct equipment, and freight-in. Everything else, including owner salary, office staff, rent, and general insurance, is operating expense. Mixing overhead into COGS makes gross margin meaningless.</p></div>
+          </details>
+          <details>
+            <summary>Should I create a separate account for each product line or location?</summary>
+            <div class="a"><p>No. Use items for product and service detail, classes for departments or locations, and customer jobs for projects. One revenue account and one COGS account with well-mapped items and classes produce better reports than dozens of accounts.</p></div>
+          </details>
+          <details>
+            <summary>How do I merge two accounts in QuickBooks?</summary>
+            <div class="a"><p>Rename one account to exactly match the other account of the same type; QuickBooks asks whether to merge and moves all history to the surviving account. This works in both Desktop and Online. Deleting or deactivating an account instead leaves balances stranded.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance on chart of accounts design, not accounting, tax, or legal advice. Account structures should fit your entity, industry, and reporting needs; confirm tax-sensitive classifications with your preparer.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free download</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Practitioner guides on controller-grade books, the close, and cleaner reporting. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/chart-of-accounts-design-quickbooks -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for planning accounting work and software migrations, and is not accounting, tax, or legal advice. Inventory costing method changes in particular carry tax consequences &mdash; consult your tax preparer. Verify all dates and platform limits against Intuit's current documentation for your specific version. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inventory Costing After a QuickBooks Conversion: Average Cost to FIFO and Form 3115 — The Practical Controller</title>
+<meta name="description" content="QuickBooks Desktop costs inventory at average cost; QuickBooks Online uses FIFO. What changes in the converted file, why COGS and inventory move, how to tie it out, and when the change needs Form 3115.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/inventory-costing-after-quickbooks-conversion-fifo-form-3115/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/inventory-costing-after-quickbooks-conversion-fifo-form-3115/">
+<meta property="og:title" content="Inventory costing after a Desktop-to-Online conversion: average cost to FIFO, and when Form 3115 enters the picture">
+<meta property="og:description" content="Desktop uses average cost, Online uses FIFO. Here&#x27;s what moves in a converted file, how to tie inventory out, and when the costing change becomes a tax method change.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Inventory costing after a Desktop-to-Online conversion: average cost to FIFO, and when Form 3115 enters the picture.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Inventory costing after a Desktop-to-Online conversion: average cost to FIFO, and when Form 3115 enters the picture",
+      "datePublished": "2026-10-26",
+      "dateModified": "2026-10-26",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/inventory-costing-after-quickbooks-conversion-fifo-form-3115/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Inventory costing after a conversion",
+          "item": "https://thepracticalcontroller.com/guides/inventory-costing-after-quickbooks-conversion-fifo-form-3115/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does QuickBooks Online use FIFO or average cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both are now offered: FIFO and Moving Average Cost, chosen once when inventory tracking is set up and not changeable afterward. If an inventory item exists before the choice is made, the file defaults to FIFO. QuickBooks Desktop Pro and Premier use weighted average; Enterprise can use FIFO with Advanced Inventory."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did my inventory value change after converting to QuickBooks Online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The conversion rebuilds each item's cost on the FIFO basis from the inventory start date, so inventory and cost of goods sold are recomputed. The difference between the old average-cost figures and the new FIFO figures usually lands in Opening Balance Equity or a conversion adjustment and has to be identified and documented."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to file Form 3115 after switching QuickBooks Desktop to Online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you change the inventory costing method you use for tax, from average cost to FIFO, that is generally a change in accounting method requiring Form 3115, often under automatic consent procedures with a Section 481(a) adjustment. Converting software alone doesn't change your tax method; your preparer should decide whether to file the change or keep reconciling books to tax."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I tie out inventory after a QuickBooks conversion?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Run the Inventory Valuation Summary in both files as of the conversion date, match quantities item by item first, then compare values. With quantities matched, the value difference is the costing-method revaluation. Document it by item, find where it posted, clear it out of Opening Balance Equity with a labeled entry, and note the method break point for the tax preparer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to inventory assemblies when converting to QuickBooks Online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "QuickBooks Online has no assembly feature, so Desktop assemblies convert to regular inventory items. Built quantities carry over; bills of materials do not. Export the BOMs before converting if you need them."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; Migration remediation</div>
+    <h1>Inventory costing after a Desktop-to-Online conversion: average cost to FIFO, and when Form 3115 enters the picture</h1>
+    <p class="byline">By Jon Jorgenson, controller &middot; Published October 26, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> QuickBooks Desktop values inventory at average cost. QuickBooks Online now offers two methods, FIFO and Moving Average Cost, chosen once when inventory tracking is set up and locked after that. A converted file has historically landed on FIFO, which revalues every item from the conversion's inventory start date and changes inventory on the balance sheet and cost of goods sold on the P&amp;L. Before you convert, confirm with Intuit's current migration documentation whether your conversion can keep average cost; if it can, most of this article's variance disappears. If it can't, the books-side fix is a documented tie-out; the tax-side question is whether you've changed your method of accounting, which generally means Form 3115. Talk to your preparer before the first tax return on the new file.</p>
+        </div>
+
+
+        <p>Of everything that moves in a Desktop-to-Online conversion, inventory is the one that surprises people most, because the converter isn't making an error. It's doing exactly what it's designed to do, and the result is still different numbers. If you carry inventory, this is the part of the <a href="/guides/converted-quickbooks-file-doesnt-tie/">tie-out</a> you can't skip.</p>
+
+        <h2>Why the numbers change at all</h2>
+        <p>QuickBooks Desktop (Pro, Premier, and Enterprise without Advanced Inventory's FIFO option) costs inventory at <strong>weighted average</strong>. Every receipt recalculates the average cost of the item, and every sale relieves inventory at that average.</p>
+        <p>QuickBooks Online, for most of its life, costed inventory at <strong>FIFO</strong> only. Intuit's current help documentation now describes two options, FIFO and <strong>Moving Average Cost</strong> (Intuit's name for weighted average), with two important conditions: the method is chosen when inventory tracking is first turned on, it can't be changed afterward, and if any inventory item exists before the choice is made, the file defaults to FIFO. Whether a Desktop-to-Online conversion lets you pick average cost, or creates the items first and locks you into FIFO, is a question to settle with Intuit's migration documentation (or a test conversion) before you run the real one. If you can keep average cost, the revaluation below largely goes away.</p>
+        <p>Assume the common case, a converted file on FIFO. The conversion tool can't carry the average-cost history. Instead, it establishes an inventory start date (generally the conversion date, or the date you specify) and rebuilds each item's cost layers on the FIFO basis from there. Intuit's own documentation on what converts says inventory comes across as quantity and value as of the start date, recalculated under FIFO, and that historical transactions before that date may be adjusted. Which means:</p>
+        <ul>
+          <li><strong>Inventory asset</strong> on the converted balance sheet can differ from Desktop, sometimes materially, if your items have had cost swings.</li>
+          <li><strong>Cost of goods sold</strong> on prior periods can shift, because the relief on each historical sale is recomputed with FIFO layers instead of the average that existed at the time.</li>
+          <li><strong>The difference lands somewhere.</strong> Usually in Opening Balance Equity, sometimes in a conversion adjustment to COGS or inventory, depending on the version of the tool. Either way it has to be found and explained.</li>
+        </ul>
+
+        <h2>A worked example</h2>
+        <p>Say you stock one part. You bought 100 units at $10 in January, 100 at $14 in March, and sold 120 by the end of April.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Same transactions, two costing methods</caption>
+          <thead><tr><th></th><th>Average cost (Desktop)</th><th>FIFO (Online)</th></tr></thead>
+          <tbody>
+            <tr><th>Units on hand</th><td>80</td><td>80</td></tr>
+            <tr><th>COGS on 120 units</th><td>120 × $12.00 = $1,440</td><td>100 × $10 + 20 × $14 = $1,280</td></tr>
+            <tr><th>Ending inventory</th><td>80 × $12.00 = $960</td><td>80 × $14 = $1,120</td></tr>
+            <tr><th>Difference</th><td colspan="2">Inventory up $160, COGS down $160, gross profit up $160, in the converted file, for the same business activity.</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>One part, a $160 swing. Multiply by a few hundred SKUs with real price volatility and the variance is the biggest single line on the tie-out. In a rising-cost environment FIFO shows lower COGS and higher inventory than average cost; in a falling-cost environment it's the reverse.</p>
+
+        <h2>How to tie inventory out after the conversion</h2>
+        <p>The standard is the same as everywhere else in a converted file: every variance identified and documented, not zero by accident.</p>
+        <ol class="steps">
+          <li><strong>Pull both inventory valuation reports as of the conversion date.</strong> Desktop: Inventory Valuation Summary. QBO: Inventory Valuation Summary. Export both to a spreadsheet and match on item.</li>
+          <li><strong>Confirm quantities first.</strong> Quantity on hand should match exactly, item by item. If quantities differ, the problem isn't costing; it's a transaction that didn't convert, a negative-inventory item the converter couldn't layer, or an assembly that came across as a plain item. Fix quantities before you look at a single dollar.</li>
+          <li><strong>Then compare value.</strong> With quantities matched, every dollar difference is the costing method. Document the total variance by item, and total it. That number is your average-to-FIFO revaluation.</li>
+          <li><strong>Find where it landed.</strong> Look at Opening Balance Equity and at COGS in the conversion period. The revaluation went into one of them, and your working paper should show which.</li>
+          <li><strong>Decide what to do with it.</strong> For the books, most practitioners post a documented adjustment that moves the revaluation out of OBE into retained earnings or a labeled "inventory method change" equity line, so OBE goes to zero and the balance sheet still ties to supporting detail. See <a href="/guides/opening-balance-equity-explained/">clearing Opening Balance Equity</a>.</li>
+          <li><strong>Reconcile COGS for the year to date.</strong> If the conversion happened mid-year, the P&amp;L for the year is now part average cost (before) and part FIFO (after). Note the break point in your working papers; the preparer will need it.</li>
+          <li><strong>Sign it off and move on.</strong> Record the method, the date, the total variance, and where it was posted. That one page is what you'll hand the preparer and, later, anyone who audits the file.</li>
+        </ol>
+
+        <h2>Watch for these in the item list</h2>
+        <ul>
+          <li><strong>Negative inventory.</strong> Any item that went negative in Desktop at any point has no clean FIFO layers to build from. The converter does its best, and "its best" is where most of the unexplainable variances come from. Clear negative inventory before converting.</li>
+          <li><strong>Inventory assemblies.</strong> Desktop assemblies (Premier and Enterprise) convert to regular inventory items in QBO, which has no assembly feature. Built assemblies become a quantity of the finished item; the bill of materials is lost. Export it before you convert.</li>
+          <li><strong>Items with zero cost.</strong> Items that were never received through a bill or item receipt, just adjusted in, may carry no cost at all. They'll convert at zero and understate inventory.</li>
+          <li><strong>The costing-method choice itself.</strong> If Intuit's current tooling offers Moving Average Cost on conversion and your Desktop file is on average cost, choosing it is the single biggest simplification available. Confirm before converting; the choice is permanent once transactions post.</li>
+          <li><strong>Units of measure and multiple locations.</strong> Enterprise's Advanced Inventory features (sites, bins, lot and serial numbers) don't convert. If you rely on them, the question isn't how to tie out; it's whether to <a href="/guides/should-i-switch-quickbooks-desktop-to-online/">convert at all</a>.</li>
+        </ul>
+
+        <h2>The tax question: is this a change in accounting method?</h2>
+        <p>Here's the part that catches owners. For tax purposes, the inventory costing method you use is a <em>method of accounting</em>, and changing it generally requires IRS consent via <strong>Form 3115, Application for Change in Accounting Method</strong>. Switching from average cost to FIFO is a recognized method change, and for many taxpayers it falls under the automatic consent procedures, meaning you attach the form to the timely filed return for the year of change and file a copy with the IRS, rather than requesting advance approval. The automatic procedures also typically require a Section 481(a) adjustment, which is the cumulative difference between the old and new methods as of the beginning of the year of change, spread over the period the rules prescribe.</p>
+        <p>Three things to be clear about:</p>
+        <ul>
+          <li><strong>Converting your software is not the same as electing a tax method.</strong> Your tax return reports inventory on the method you've been using. If the books now say FIFO and the return says average cost, your preparer has to reconcile the two every year, or file to change.</li>
+          <li><strong>Small taxpayers may have more room.</strong> Businesses under the gross receipts threshold for the small business taxpayer exemption (indexed annually, in the low tens of millions) can use simplified inventory methods under Section 471(c), which changes the analysis entirely. Whether you qualify, and whether you've already made that election, is a preparer question.</li>
+          <li><strong>The year of change matters.</strong> The method change is tied to a tax year, not the conversion date. Converting in July doesn't make the first half of the year FIFO.</li>
+        </ul>
+        <p>None of this is a reason to avoid converting. It's a reason to put "inventory method change" on the preparer's list before the first return on the new file, with your tie-out working paper attached, so the Section 481(a) adjustment is computed from real numbers instead of reconstructed ones.</p>
+
+        <blockquote>
+          <p><strong>The controller's rule:</strong> the inventory variance on a conversion is never zero and never a surprise. If your tie-out shows zero on inventory with cost history, look again.</p>
+        </blockquote>
+
+        <p>Inventory is one row of the tie-out. The full sequence, cash through Opening Balance Equity, is in <a href="/guides/converted-quickbooks-file-doesnt-tie/">why your converted file doesn't tie out</a>, and the reference table of what does and doesn't convert is in <a href="/guides/quickbooks-desktop-to-online-what-converts/">what transfers from Desktop to Online</a>.</p>
+
+
+        <div class="cta-box">
+          <h3>Tie the converted file out, inventory included.</h3>
+          <p>The Conversion Tie-Out &amp; Sign-Off workbook covers 26 tie-out areas, source file against converted file, with inventory and Opening Balance Equity built in and a one-page sign-off for the preparer. If the file is already a mess, remediation is what the fractional controller service is for.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="https://practicalcontroller.gumroad.com/l/conversion-tie-out-sign-off">Get the Tie-Out workbook ($29)</a>
+            <a class="btn ghost" href="/services/">Have it remediated</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Does QuickBooks Online use FIFO or average cost?</summary>
+            <div class="a"><p>Both are now offered: FIFO and Moving Average Cost, chosen once when inventory tracking is set up and not changeable afterward. If an inventory item exists before the choice is made, the file defaults to FIFO. QuickBooks Desktop Pro and Premier use weighted average; Enterprise can use FIFO with Advanced Inventory.</p></div>
+          </details>
+          <details>
+            <summary>Why did my inventory value change after converting to QuickBooks Online?</summary>
+            <div class="a"><p>The conversion rebuilds each item's cost on the FIFO basis from the inventory start date, so inventory and cost of goods sold are recomputed. The difference between the old average-cost figures and the new FIFO figures usually lands in Opening Balance Equity or a conversion adjustment and has to be identified and documented.</p></div>
+          </details>
+          <details>
+            <summary>Do I need to file Form 3115 after switching QuickBooks Desktop to Online?</summary>
+            <div class="a"><p>If you change the inventory costing method you use for tax, from average cost to FIFO, that is generally a change in accounting method requiring Form 3115, often under automatic consent procedures with a Section 481(a) adjustment. Converting software alone doesn't change your tax method; your preparer should decide whether to file the change or keep reconciling books to tax.</p></div>
+          </details>
+          <details>
+            <summary>How do I tie out inventory after a QuickBooks conversion?</summary>
+            <div class="a"><p>Run the Inventory Valuation Summary in both files as of the conversion date, match quantities item by item first, then compare values. With quantities matched, the value difference is the costing-method revaluation. Document it by item, find where it posted, clear it out of Opening Balance Equity with a labeled entry, and note the method break point for the tax preparer.</p></div>
+          </details>
+          <details>
+            <summary>What happens to inventory assemblies when converting to QuickBooks Online?</summary>
+            <div class="a"><p>QuickBooks Online has no assembly feature, so Desktop assemblies convert to regular inventory items. Built quantities carry over; bills of materials do not. Export the BOMs before converting if you need them.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance on inventory accounting after a software conversion, not accounting, tax, or legal advice. Inventory method changes carry tax consequences and specific filing requirements; confirm your situation with your tax preparer before filing.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free download</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Practitioner guides on controller-grade books, the close, and cleaner reporting. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/inventory-costing-after-quickbooks-conversion-fifo-form-3115 -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for planning accounting work and software migrations, and is not accounting, tax, or legal advice. Inventory costing method changes in particular carry tax consequences &mdash; consult your tax preparer. Verify all dates and platform limits against Intuit's current documentation for your specific version. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

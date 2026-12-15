@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuickBooks class tracking: how to set it up so the reports actually mean something — The Practical Controller</title>
+<meta name="description" content="How to set up class tracking in QuickBooks Online and Desktop: when to use classes vs. locations, projects, customers, or sub-accounts; how to design a class list; the settings that enforce it; plan limits; and how to fix a year of unclassified transactions before January starts.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/quickbooks-class-tracking-setup/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/quickbooks-class-tracking-setup/">
+<meta property="og:title" content="QuickBooks class tracking: how to set it up so the reports actually mean something">
+<meta property="og:description" content="Most class lists fail in the design, not the software. When to use classes, what they should represent, the settings that enforce them, and why January is the time to start.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="QuickBooks class tracking: how to set it up so the reports actually mean something.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "QuickBooks class tracking: how to set it up so the reports actually mean something",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Fractional CFO and Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/quickbooks-class-tracking-setup/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "QuickBooks class tracking",
+          "item": "https://thepracticalcontroller.com/guides/quickbooks-class-tracking-setup/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which QuickBooks Online plans have class tracking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Plus and Advanced. Simple Start and Essentials don't include classes. Plus allows 40 classes and locations combined; Advanced has no limit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the difference between classes and locations in QuickBooks Online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both add a dimension to reports. Locations are assigned once per transaction and are typically used for stores, regions, or entities; classes can be assigned per line and are typically used for departments or service lines. Use them together for two dimensions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I use classes for jobs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not. Jobs belong in projects (Online) or customer:jobs (Desktop). A class list built from jobs grows forever and makes the class report unreadable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many classes should I have?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Five to fifteen for most small businesses. If you need many more, you're probably tracking a different dimension, like jobs or customers, that has a better home."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I make sure every transaction gets a class?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turn on the warning or prompt for missing classes, set default classes on bank rules, items, and payroll, and review the unclassified column on the P&L by Class report every month."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; For bookkeepers and controllers</div>
+    <h1>QuickBooks class tracking: how to set it up so the reports actually mean something</h1>
+    <p class="byline">By Jon Jorgenson, fractional CFO and controller &middot; Published December 16, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> Classes give you a second way to slice the P&L, usually by department, service line, or location, without multiplying your chart of accounts. Use them for one dimension the owner actually manages by, keep the list short (five to fifteen), and turn on the setting that warns when a transaction is missing a class. Use locations for a second dimension, projects or customers for jobs, and the chart of accounts for what kind of expense something is. In QuickBooks Online, classes require Plus or Advanced, and Plus caps classes and locations at 40 combined. Start on January 1, so the whole year reports consistently.</p>
+        </div>
+
+
+        <p>Class tracking is one of the most useful features in QuickBooks and one of the most often wasted. The typical file either doesn't use it, or uses it for everything: classes for departments, some customers, a few jobs, and a class called "Misc" holding a third of the expenses. The result is a "P&amp;L by Class" report nobody trusts. The fix is in the design, and January 1 is the cleanest time to put it in.</p>
+
+        <h2>What classes are for</h2>
+        <p>The chart of accounts tells you <em>what</em> you spent money on: rent, wages, materials. Classes tell you <em>which part of the business</em> it was for. Together they let you run a P&amp;L for each part without building a separate set of accounts for each one.</p>
+        <p>Good class dimensions answer a question the owner already asks: "Is the service side making money, or just the install side?" "Which location is carrying the other?" "Is the commercial division worth the overhead?"</p>
+
+        <h2>Classes vs. everything else</h2>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Which tool for which question</caption>
+          <thead><tr><th>You want to track</th><th>Use</th><th>Why not a class</th></tr></thead>
+          <tbody>
+            <tr><th>Type of income or expense</th><td>Chart of accounts</td><td>That's what accounts are for; classes are a second axis</td></tr>
+            <tr><th>Department, division, or service line</th><td>Classes</td><td>This is the core use</td></tr>
+            <tr><th>Physical location, store, or region</th><td>Locations (Online) or a second class level</td><td>Keeps classes free for the department dimension</td></tr>
+            <tr><th>Individual jobs or contracts</th><td>Projects (Online) or customer:jobs (Desktop)</td><td>Jobs come and go; a class list built from jobs grows forever</td></tr>
+            <tr><th>Individual customers</th><td>Customer name on the transaction</td><td>Already tracked; reports filter by customer</td></tr>
+            <tr><th>Property in a real estate portfolio</th><td>Classes (or locations), one per property</td><td>Works well when properties share one entity and file. See <a href="/guides/real-estate-investor-financial-stack/">the RE stack</a></td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h2>Designing the list</h2>
+        <ul class="checklist">
+          <li>One dimension. Departments <em>or</em> locations <em>or</em> service lines. Use locations for a second</li>
+          <li>Five to fifteen classes. If you need forty, you're tracking jobs</li>
+          <li>An "Overhead" or "Admin" class for shared costs, so nothing is left blank</li>
+          <li>Names the owner uses out loud, not codes only the bookkeeper understands</li>
+          <li>Sub-classes only when the parent is a real rollup (Install: Residential, Commercial)</li>
+          <li>A written rule for each class: what goes in it and what doesn't</li>
+        </ul>
+        <p>Decide up front how to handle shared costs. Some firms leave rent and admin salaries in Overhead and judge each class on contribution margin. Others allocate overhead monthly with a journal entry. Contribution margin is simpler and usually more honest; allocations invite arguments about the formula.</p>
+
+        <h2>Setting it up</h2>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Settings by version</caption>
+          <thead><tr><th>Version</th><th>Turn it on</th><th>Enforce it</th><th>Limits</th></tr></thead>
+          <tbody>
+            <tr><th>QuickBooks Online</th><td>Settings, Account and settings, Advanced, Categories, Track classes</td><td>Turn on "Warn me when a transaction isn't assigned a class." Choose one class per row or per transaction</td><td>Plus and Advanced only. Plus: 40 classes and locations combined. Advanced: unlimited</td></tr>
+            <tr><th>QuickBooks Desktop</th><td>Edit, Preferences, Accounting, Company Preferences, Use class tracking for transactions</td><td>Check "Prompt to assign classes"</td><td>No practical class limit in normal use</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>Choose "one to each row" in Online if a single bill or invoice can belong to more than one class (a shared supply order, for instance). It's more work at entry and much better data.</p>
+        <p>Then set defaults wherever the software allows them: bank rules that assign a class, items or products that carry a default class, and payroll mapped by employee or department. Every default is a transaction nobody has to remember to class.</p>
+
+        <h2>Fixing a year of unclassified transactions</h2>
+        <p>Run Profit and Loss by Class for the year. The "Not specified" (Online) or "Unclassified" (Desktop) column is your to-do list. Sort its accounts by size. Payroll and rent are usually the biggest; class them by department or move them to Overhead. Online Advanced supports batch editing of classes on many transactions at once; in Plus and Desktop, a journal entry that reclasses account totals by class is often faster than editing each transaction, as long as the memo says what you did.</p>
+        <p>Don't try to perfect last year if it's a mess. Clean the big lines, document the rest, and start the new year right. One clean year of class data is worth more than three half-classed ones.</p>
+
+        <h2>Reading the report</h2>
+        <p>Run Profit and Loss by Class monthly. Look at gross margin by class first, then contribution after each class's direct overhead. A class that's busy but thin is the most common finding, and the most useful one: it's where pricing or scope needs work. If one class shows wildly better margins than the rest, check the coding before you celebrate; costs landing in the wrong class are the usual cause.</p>
+
+        <blockquote>
+          <p><strong>The rule:</strong> one dimension, a short list, every transaction classed. A class report you can't trust is worse than no class report at all.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>Setting up a new chart and class structure for January?</h3>
+          <p>Chart of accounts and class design is usually the first week of a finance-function build. If you'd rather have it designed once, correctly, that's a short engagement.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="/services/">Talk about an engagement</a>
+            <a class="btn ghost" href="/guides/chart-of-accounts-design-quickbooks/">Chart of accounts guide</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Which QuickBooks Online plans have class tracking?</summary>
+            <div class="a"><p>Plus and Advanced. Simple Start and Essentials don't include classes. Plus allows 40 classes and locations combined; Advanced has no limit.</p></div>
+          </details>
+          <details>
+            <summary>What's the difference between classes and locations in QuickBooks Online?</summary>
+            <div class="a"><p>Both add a dimension to reports. Locations are assigned once per transaction and are typically used for stores, regions, or entities; classes can be assigned per line and are typically used for departments or service lines. Use them together for two dimensions.</p></div>
+          </details>
+          <details>
+            <summary>Should I use classes for jobs?</summary>
+            <div class="a"><p>Usually not. Jobs belong in projects (Online) or customer:jobs (Desktop). A class list built from jobs grows forever and makes the class report unreadable.</p></div>
+          </details>
+          <details>
+            <summary>How many classes should I have?</summary>
+            <div class="a"><p>Five to fifteen for most small businesses. If you need many more, you're probably tracking a different dimension, like jobs or customers, that has a better home.</p></div>
+          </details>
+          <details>
+            <summary>How do I make sure every transaction gets a class?</summary>
+            <div class="a"><p>Turn on the warning or prompt for missing classes, set default classes on bank rules, items, and payroll, and review the unclassified column on the P&L by Class report every month.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance for bookkeepers and controllers, not accounting or legal advice. Plan features, limits, and menu paths reflect QuickBooks as of the publish date and Intuit's usage-limits page; they can change. Not affiliated with or endorsed by Intuit Inc. Engagements are contracted through Northstar Rose, LLC.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free updates</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Plain-English guides on running the finances of a small business. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/quickbooks-class-tracking-setup -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for business owners and is not accounting, tax, legal, or investment advice. Consult your own professionals for advice specific to your situation. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks. Consulting engagements are contracted through Northstar Rose, LLC.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

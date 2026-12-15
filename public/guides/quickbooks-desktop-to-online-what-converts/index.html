@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Converts From QuickBooks Desktop to Online (and What Doesn't) — The Practical Controller</title>
+<meta name="description" content="A plain-English reference for what data actually transfers from QuickBooks Desktop to QuickBooks Online, what lands thinner, and what doesn't come across at all. Attachments, budgets, payroll history, reconciliations, custom fields, and more.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/quickbooks-desktop-to-online-what-converts/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/quickbooks-desktop-to-online-what-converts/">
+<meta property="og:title" content="What converts from QuickBooks Desktop to Online, and what doesn't">
+<meta property="og:description" content="The practitioner's reference table: what transfers clean, what lands thinner, and what doesn't come across at all. Because Intuit's own docs disagree.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What converts from QuickBooks Desktop to Online, and what doesn't.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  /* reference table */
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15.5px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 14px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:13px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:600; color:var(--ink); white-space:normal;}
+  table.ref .band td, table.ref .band th{background:var(--panel); font-weight:700; color:var(--ink); letter-spacing:.02em; text-transform:uppercase; font-size:12.5px;}
+  table.ref .verdict{white-space:nowrap; font-weight:700;}
+  .v-yes{color:#15803d;} .v-part{color:#b45309;} .v-no{color:var(--accent);}
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "What converts from QuickBooks Desktop to Online, and what doesn't",
+        "datePublished": "2026-10-20",
+        "dateModified": "2026-10-20",
+        "author": {"@type": "Person", "name": "Jon Jorgenson", "jobTitle": "Controller", "url": "https://thepracticalcontroller.com/about/"},
+        "publisher": {"@type": "Organization", "name": "The Practical Controller", "url": "https://thepracticalcontroller.com/"},
+        "mainEntityOfPage": "https://thepracticalcontroller.com/guides/quickbooks-desktop-to-online-what-converts/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thepracticalcontroller.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://thepracticalcontroller.com/guides/"},
+          {"@type": "ListItem", "position": 3, "name": "What converts from Desktop to Online", "item": "https://thepracticalcontroller.com/guides/quickbooks-desktop-to-online-what-converts/"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Does everything transfer from QuickBooks Desktop to QuickBooks Online?",
+           "acceptedAnswer": {"@type": "Answer", "text": "No. The migration tool moves your lists and transactions so the balances tie, but a real part of your setup does not come across, and some data that converts lands in a thinner form. Attachments, past reconciliation reports, payroll item detail, custom fields, and price levels do not convert."}},
+          {"@type": "Question", "name": "Do attachments convert from QuickBooks Desktop to Online?",
+           "acceptedAnswer": {"@type": "Answer", "text": "No. Receipt images and documents attached in Desktop are not carried into QuickBooks Online. Save anything you need before you convert."}},
+          {"@type": "Question", "name": "Do budgets convert to QuickBooks Online?",
+           "acceptedAnswer": {"@type": "Answer", "text": "Only Profit and Loss budgets convert, and only if you are on QuickBooks Online Plus or Advanced. Balance Sheet and other budget types do not convert and must be re-entered."}},
+          {"@type": "Question", "name": "Does payroll history convert to QuickBooks Online?",
+           "acceptedAnswer": {"@type": "Answer", "text": "Partly. Payroll transactions come across as journal entries so the books balance, but payroll item breakdowns and employee year-to-date figures do not. You re-enter prior payroll totals per employee, and you lose a true paycheck history for the pre-migration period."}},
+          {"@type": "Question", "name": "Do past reconciliation reports convert?",
+           "acceptedAnswer": {"@type": "Answer", "text": "No. Reconciled transactions keep their reconciled marker, but the reconciliation reports themselves do not convert. Export every bank and credit card reconciliation report to PDF before you migrate."}},
+          {"@type": "Question", "name": "Is there a size limit on the conversion?",
+           "acceptedAnswer": {"@type": "Answer", "text": "Yes. The conversion is capped by your file's Total Targets count, which you can read by pressing F2 in Desktop. Over the limit, you convert a subset or start with lists and balances only. Check Intuit's current limit, since the number has changed over time."}}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; Desktop to Online migration</div>
+    <h1>What transfers from QuickBooks Desktop to Online, and what doesn't</h1>
+    <p class="byline">By Jon Jorgenson, controller &middot; Published October 20, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> The migration tool moves your lists and open transactions so the balances tie on day one. But a real part of your setup doesn't come across, and some of what "converts" lands in a thinner form. The table below is the plain-English version, because Intuit's own help pages disagree on the details, attachments and budgets most of all. Read it before you click convert, not after.</p>
+        </div>
+
+        <p>The pitch is that QuickBooks Online is just the cloud version of Desktop. It isn't. It's a different product with a different data model, and the conversion is a translation, not a copy. Most of the translation is fine. The parts that aren't are the parts that cost you a weekend.</p>
+
+        <p>I've moved client files both directions and cleaned up books that got mangled on the way across. Here's what actually happens to your data, grouped by how much you'll feel it.</p>
+
+        <h2>The reference table</h2>
+        <p>Three buckets: comes across clean, converts but lands thinner, and doesn't come across at all. The third bucket is the one that bites.</p>
+
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>QuickBooks Desktop to Online: what happens to your data</caption>
+          <thead>
+            <tr><th scope="col">Data or feature</th><th scope="col">What happens on conversion</th><th scope="col" class="verdict">Verdict</th></tr>
+          </thead>
+          <tbody>
+            <tr class="band"><th scope="rowgroup" colspan="3">Comes across clean</th></tr>
+            <tr><th scope="row">Chart of accounts, customers, vendors, items</th><td>Lists transfer intact.</td><td class="verdict v-yes">Converts</td></tr>
+            <tr><th scope="row">Open transactions and balances</th><td>Invoices, bills, and account balances come across so the file ties on day one.</td><td class="verdict v-yes">Converts</td></tr>
+            <tr><th scope="row">Reconciled status</th><td>Reconciled transactions keep an "R" marker in the Cleared column.</td><td class="verdict v-yes">Converts</td></tr>
+            <tr><th scope="row">Closing date</th><td>The Desktop closing date comes across.</td><td class="verdict v-yes">Converts</td></tr>
+            <tr><th scope="row">Current inventory quantities</th><td>Quantities and item accounts transfer; inventory is recalculated FIFO from a date you pick. Requires QBO Plus; Windows only, not Mac.</td><td class="verdict v-yes">Converts</td></tr>
+            <tr><th scope="row">Profit &amp; Loss budget</th><td>The P&amp;L budget converts, if you're on Plus or Advanced.</td><td class="verdict v-yes">Converts</td></tr>
+
+            <tr class="band"><th scope="rowgroup" colspan="3">Converts, but lands thinner</th></tr>
+            <tr><th scope="row">Payroll history</th><td>Comes across as journal entries so the books balance. You lose true paycheck history for the pre-migration period.</td><td class="verdict v-part">Partial</td></tr>
+            <tr><th scope="row">Jobs under customers</th><td>Become sub-customers. Fine until you run a Desktop-style job report that no longer exists.</td><td class="verdict v-part">Partial</td></tr>
+            <tr><th scope="row">Classes and locations</th><td>Both exist, but the hierarchy is flatter. Deeply nested Desktop class trees collapse.</td><td class="verdict v-part">Partial</td></tr>
+            <tr><th scope="row">1099 tracking</th><td>Comes across, but the account-to-1099-box mapping needs re-verifying after the move.</td><td class="verdict v-part">Partial</td></tr>
+            <tr><th scope="row">Reports</th><td>The engine is narrower. Complex customizations don't survive and get rebuilt.</td><td class="verdict v-part">Partial</td></tr>
+
+            <tr class="band"><th scope="rowgroup" colspan="3">Doesn't come across at all</th></tr>
+            <tr><th scope="row">Attachments</th><td>Receipt images and attached documents are stripped. Save them first.</td><td class="verdict v-no">No</td></tr>
+            <tr><th scope="row">Past reconciliation reports</th><td>The reports don't convert (the "R" markers do). Export every one to PDF first.</td><td class="verdict v-no">No</td></tr>
+            <tr><th scope="row">Payroll item detail &amp; employee YTD</th><td>Item breakdowns and year-to-date numbers don't convert. Re-enter per employee.</td><td class="verdict v-no">No</td></tr>
+            <tr><th scope="row">Memorized reports</th><td>None convert. Rebuild and re-memorize each one in QBO.</td><td class="verdict v-no">No</td></tr>
+            <tr><th scope="row">Custom fields</th><td>Custom fields on customers, vendors, employees, and items are dropped.</td><td class="verdict v-no">No</td></tr>
+            <tr><th scope="row">Price levels</th><td>Don't convert; QBO can't auto-adjust item prices the same way.</td><td class="verdict v-no">No</td></tr>
+            <tr><th scope="row">Closing-date password &amp; Desktop audit trail</th><td>The password and the prior audit trail don't come across. The new file is open to edits in prior years.</td><td class="verdict v-no">No</td></tr>
+            <tr><th scope="row">Non-P&amp;L budgets</th><td>Balance Sheet and other budget types don't convert.</td><td class="verdict v-no">No</td></tr>
+            <tr><th scope="row">Sales orders, statement charges</th><td>No true equivalent in QBO. Open sales orders arrive as estimates and lose status.</td><td class="verdict v-no">No</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <p class="fine">Where Intuit's help pages conflict, this reflects what actually lands in the file. Verify the specifics for your edition against Intuit's current conversion documentation, since behavior changes release to release.</p>
+
+        <h2>What comes across clean</h2>
+        <p>The backbone transfers. Your chart of accounts, your name and item lists, your open invoices and bills, and your account balances all come across, so the converted file ties to Desktop on the conversion date. Reconciled transactions keep their status, the closing date follows, and current inventory quantities move (recalculated on FIFO from a date you choose, on Plus, Windows only). If all you care about is a file that balances, the tool delivers that.</p>
+
+        <h2>What converts but lands thinner</h2>
+        <p>This is the bucket people underestimate. The data is technically there, but the shape changed.</p>
+        <p><strong>Payroll</strong> is the clearest example. Your payroll transactions come across as journal entries so the ledger balances, but you can't pull a real employee paycheck history for anything before the move, and the item-level detail is gone. <strong>Job costing</strong> survives as sub-customers, which looks right until a Desktop job report you relied on simply doesn't exist in QBO. <strong>Classes</strong> flatten. <strong>Reports</strong> are the daily one: if your month-end leans on a stack of memorized Desktop reports, budget time to rebuild them and accept you'll lose some fidelity.</p>
+
+        <h2>What doesn't come across at all</h2>
+        <p>These are the ones that generate the "wait, where did it go" support ticket a week later.</p>
+        <p><strong>Attachments</strong> are the big one. Every receipt image and signed document you attached in Desktop is stripped in the move. <strong>Past reconciliation reports</strong> don't convert either; the reconciled markers follow, but the reports you'd hand an auditor do not, so export them to PDF first. <strong>Custom fields</strong>, <strong>price levels</strong>, <strong>memorized reports</strong>, your <strong>closing-date password</strong>, the <strong>Desktop audit trail</strong>, and any <strong>budget that isn't a P&amp;L budget</strong> all stay behind. None of these stop the file from balancing, which is exactly why they're easy to miss until you need one.</p>
+
+        <h2>The size gate most people hit late</h2>
+        <p>The conversion is capped by your file's <strong>Total Targets</strong> count. Press <strong>F2</strong> in Desktop and read the number. Over Intuit's limit, you can't bring the full transaction history; you convert a recent subset, or start with lists and balances and leave the history in an archived Desktop copy. Check Intuit's current threshold rather than an old number from a forum, because it has moved over the years. Know this before you schedule the cutover, not during it.</p>
+
+        <h2>Before you convert: five things that save the weekend</h2>
+        <ol>
+          <li>Run and PDF every memorized report you rely on. QBO won't reproduce them identically.</li>
+          <li>Export full reconciliation reports for every bank and credit card account, as far back as you reconcile.</li>
+          <li>Clear negative inventory and bad data first. The conversion amplifies every existing mess.</li>
+          <li>Document your Desktop payroll setup in detail: state IDs, deposit schedules, item mappings. You'll rebuild it.</li>
+          <li>Make a full Desktop backup and keep the installer. You may need to open the old file in 2028 to answer one question.</li>
+        </ol>
+
+        <blockquote>
+          <p><strong>The rule I use:</strong> a converted file that balances is not a finished conversion. It's finished when it balances <em>and</em> ties to the Desktop reports you saved on the way out. If you didn't save those reports, you have nothing to tie to.</p>
+        </blockquote>
+
+        <p>None of this is a reason not to move. Plenty of businesses should, for remote access, integrations, or staffing. It's a reason to save what you need first and to tie the new file out before you trust it. For why a converted file so often <em>doesn't</em> tie, and how to run that down, see the related guides below as they publish. And if you're still deciding whether to move at all, start with <a href="/guides/quickbooks-desktop-2024-no-sunset-deadline/">what Intuit's 2026 lifecycle change actually means</a>, because there's no longer a deadline forcing your hand.</p>
+
+        <div class="cta-box">
+          <h3>Free: find out whether your file is ready to convert</h3>
+          <p>The Migration Go/No-Go Diagnostic asks 22 questions about your company file (target count, inventory, payroll history, integrations, reconciliations) and tells you whether to migrate as-is, clean up first, rebuild clean, or hire it out, with every reason shown. For the full pre-flight, the Pre-Migration Prep Kit walks the whole checklist.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="https://practicalcontroller.gumroad.com/l/migration-go-no-go">Get the free diagnostic</a>
+            <a class="btn ghost" href="https://practicalcontroller.gumroad.com/l/pre-migration-prep-kit">See the Prep Kit ($39)</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Does everything transfer from QuickBooks Desktop to Online?</summary>
+            <div class="a"><p>No. The tool moves your lists and transactions so the balances tie, but a real part of your setup doesn't come across, and some data that converts lands thinner. Attachments, past reconciliation reports, payroll item detail, custom fields, and price levels don't convert.</p></div>
+          </details>
+          <details>
+            <summary>Do attachments convert from Desktop to Online?</summary>
+            <div class="a"><p>No. Receipt images and documents attached in Desktop are not carried into QBO. Save anything you need before you convert.</p></div>
+          </details>
+          <details>
+            <summary>Do budgets convert to QuickBooks Online?</summary>
+            <div class="a"><p>Only Profit and Loss budgets, and only on QBO Plus or Advanced. Balance Sheet and other budget types don't convert and must be re-entered.</p></div>
+          </details>
+          <details>
+            <summary>Does payroll history convert?</summary>
+            <div class="a"><p>Partly. Payroll transactions come across as journal entries so the books balance, but item breakdowns and employee year-to-date figures don't. You re-enter prior totals per employee and lose true paycheck history for the pre-migration period.</p></div>
+          </details>
+          <details>
+            <summary>Do past reconciliation reports convert?</summary>
+            <div class="a"><p>No. Reconciled transactions keep their marker, but the reports themselves don't convert. Export every bank and credit card reconciliation report to PDF before you migrate.</p></div>
+          </details>
+          <details>
+            <summary>Is there a size limit on the conversion?</summary>
+            <div class="a"><p>Yes. It's capped by your file's Total Targets count (press F2 in Desktop to read it). Over the limit, you convert a subset or start with lists and balances only. Check Intuit's current limit, since the number has changed over time.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance for planning a QuickBooks migration, not accounting, tax, or legal advice. Conversion behavior and platform limits change between releases; verify the specifics for your edition against Intuit's current documentation. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free download</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Next in the series: why a converted file doesn't tie out, and how to run it down. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/quickbooks-desktop-to-online-what-converts -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for planning accounting work and software migrations, and is not accounting, tax, or legal advice. Inventory costing method changes in particular carry tax consequences &mdash; consult your tax preparer. Verify all dates and platform limits against Intuit's current documentation for your specific version. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

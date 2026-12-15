@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Cash Conversion Cycle: The Cash Trapped in Your Business, and How to Free It — The Practical Controller</title>
+<meta name="description" content="How to measure your cash conversion cycle (DIO + DSO − DPO), what each day of it costs you, and the levers that free trapped cash: faster collections, leaner inventory, and deliberate payables. With a worked example and the formulas.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/cash-conversion-cycle/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/cash-conversion-cycle/">
+<meta property="og:title" content="The cash conversion cycle: the cash trapped in your business, and how to free it">
+<meta property="og:description" content="Days inventory + days to collect − days to pay = how long every dollar is trapped. The formulas, a worked example that frees $40,000 without earning a dollar more, and the levers in order.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The cash conversion cycle: the cash trapped in your business, and how to free it.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "The cash conversion cycle: the cash trapped in your business, and how to free it",
+      "datePublished": "2026-11-24",
+      "dateModified": "2026-11-24",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Fractional CFO and Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/cash-conversion-cycle/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The cash conversion cycle",
+          "item": "https://thepracticalcontroller.com/guides/cash-conversion-cycle/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the cash conversion cycle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The number of days a dollar is tied up in the business between paying for inputs and collecting from customers: days inventory outstanding plus days sales outstanding minus days payable outstanding. A shorter cycle means less cash is needed to run and grow the business."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I calculate days sales outstanding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Average accounts receivable divided by revenue, times 365 (or times the days in the period you're measuring). If A/R averages $148,000 on $1.2M of annual revenue, DSO is about 45 days."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a cash conversion cycle be negative?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Businesses that collect before they pay, such as subscription models, prepaid services, or retailers with fast turnover and long supplier terms, run negative cycles, meaning customers finance the operation. Most small businesses with invoiced sales run positive cycles."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the fastest way to shorten the cash conversion cycle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Collections. Invoice immediately, take deposits, make payment easy, and chase on the first day past due. For most small businesses, days sales outstanding is the largest component and the cheapest to fix."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I take early-payment discounts from suppliers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only when the discount beats the value of the cash. A 2/10 net 30 term (2% for paying 20 days early) is worth about 36% annualized and is almost always worth taking. Small discounts for paying well ahead of terms usually aren't."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; For business owners</div>
+    <h1>The cash conversion cycle: the cash trapped in your business, and how to free it</h1>
+    <p class="byline">By Jon Jorgenson, fractional CFO and controller &middot; Published November 24, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> The cash conversion cycle is how many days a dollar is tied up in the business before it comes back: days inventory outstanding, plus days sales outstanding, minus days payable outstanding. Every day of the cycle is cash you have to finance. Shrinking it (collect faster, hold less inventory, use the supplier terms you're given) frees cash the business already has, permanently, without earning another dollar of profit. For most small businesses, collections is the biggest and cheapest lever.</p>
+        </div>
+
+
+        <p>There is usually a pile of cash sitting inside a business that the owner can't spend, because it's locked up in the gap between paying for things and getting paid for them. You can't see it on the P&amp;L and you can't withdraw it from the bank, but it's real money, and for most small businesses it's the single largest source of cash they're not using. The cash conversion cycle is how you measure that gap, and shrinking it is how you free the money.</p>
+
+        <h2>The cycle, in plain terms</h2>
+        <p>The cash conversion cycle measures how long a dollar is tied up in the business before it comes back as cash. It has three pieces:</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>The three components and how to compute them</caption>
+          <thead><tr><th>Component</th><th>What it measures</th><th>Formula (annual figures)</th></tr></thead>
+          <tbody>
+            <tr><th>Days inventory outstanding (DIO)</th><td>How long you hold inventory before selling it. Cash on the shelf.</td><td>Average inventory ÷ cost of goods sold × 365</td></tr>
+            <tr><th>Days sales outstanding (DSO)</th><td>How long it takes to collect after a sale. Cash in your customers' accounts.</td><td>Average accounts receivable ÷ revenue × 365</td></tr>
+            <tr><th>Days payable outstanding (DPO)</th><td>How long you take to pay suppliers. Works in your favor: while you owe them, you hold the cash.</td><td>Average accounts payable ÷ cost of goods sold × 365</td></tr>
+            <tr><th><strong>Cash conversion cycle</strong></th><td>Days every dollar is trapped</td><td><strong>DIO + DSO − DPO</strong></td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>A business that holds inventory 40 days, collects in 45, and pays suppliers in 30 has a cash conversion cycle of 55 days. For 55 days, every dollar of activity is tied up before it comes back. A pure service business with no inventory has a cycle of DSO minus DPO, which is why a consultant who collects in 60 days and pays in 15 is financing 45 days of their own work.</p>
+
+        <h2>Why the number matters</h2>
+        <p>That 55 days is cash you're financing, out of your own pocket or a line of credit. The longer the cycle, the more cash the business needs just to operate at its current size, and the more it needs to grow, because every new dollar of sales has to be funded for 55 days before it returns. It's the mechanism behind <a href="/guides/why-growing-businesses-run-out-of-cash/">why fast-growing businesses run out of cash</a>.</p>
+        <p>Flip it around and the cycle becomes the biggest lever most owners never touch. Cut it from 55 days to 40, and you've freed up 15 days of operating cash, permanently, without earning another dollar of profit.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Worked example: $1.2M revenue, $800k COGS</caption>
+          <thead><tr><th></th><th>Before</th><th>After</th><th>Cash freed</th></tr></thead>
+          <tbody>
+            <tr><th>DIO</th><td>40 days (inventory $87,700)</td><td>32 days (inventory $70,100)</td><td>$17,600</td></tr>
+            <tr><th>DSO</th><td>45 days (A/R $147,900)</td><td>35 days (A/R $115,100)</td><td>$32,800</td></tr>
+            <tr><th>DPO</th><td>30 days (A/P $65,800)</td><td>35 days (A/P $76,700)</td><td>$10,900</td></tr>
+            <tr><th>Cash conversion cycle</th><td>55 days</td><td>32 days</td><td></td></tr>
+            <tr><th><strong>Total cash released</strong></th><td></td><td></td><td><strong>$61,300</strong></td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>Sixty-one thousand dollars, once, that stays free as long as the cycle stays at 32 days. It's not new income. It's cash the business already had, finally unlocked. On a business that size, that's more than most owners could borrow on a line of credit, and it costs nothing in interest.</p>
+
+        <h2>Where the cash is hiding, and how to free it</h2>
+        <p>Each piece of the cycle is a place cash is trapped and a lever to free it. Work them in this order, because the first is the biggest and the cheapest.</p>
+
+        <h3>Collect faster (shrink DSO)</h3>
+        <ul class="checklist">
+          <li>Invoice the day the work is done or the goods ship, not at month-end. A month-end billing habit alone adds an average of 15 days to DSO.</li>
+          <li>Take deposits and bill milestones on anything that runs longer than a few weeks.</li>
+          <li>Put the due date on the invoice as a date, not "net 30." Add a late fee and enforce it once.</li>
+          <li>Make paying easy: ACH and card links on the invoice, not "mail a check."</li>
+          <li>Chase on day 1 past due, not day 30. A short, polite email the day it's late collects more than a firm one a month later.</li>
+          <li>Run the A/R aging every week and know the top five balances by name.</li>
+        </ul>
+        <p>Most businesses leak weeks here out of pure inattention, and fixing it is free.</p>
+
+        <h3>Hold less inventory (shrink DIO)</h3>
+        <ul class="checklist">
+          <li>Identify dead stock (no movement in 6–12 months) and clear it, even at a loss. It's already a loss; it's just undated.</li>
+          <li>Set reorder points from actual usage, not from what feels safe.</li>
+          <li>Order smaller and more often where the supplier allows it, trading a little freight for a lot of cash.</li>
+          <li>Separate the fast movers from the long tail. Stock the fast movers deep; order the tail to demand.</li>
+        </ul>
+
+        <h3>Pay suppliers deliberately (extend DPO)</h3>
+        <ul class="checklist">
+          <li>Pay on the due date, not on receipt. Paying a net-30 invoice on day 5 hands the supplier free use of your cash.</li>
+          <li>Take an early-pay discount only when it beats what the cash is worth to you. A 2% discount for paying 20 days early is worth roughly 36% annualized; take that one. A 0.5% discount isn't.</li>
+          <li>Ask your largest suppliers for net 45 or net 60. The answer is often yes for a customer who pays reliably.</li>
+          <li>Put payables on a weekly run so nothing gets paid early by accident.</li>
+        </ul>
+
+        <h2>A caution on stretching payables</h2>
+        <p>Extending days payable has a floor. Stretching suppliers past their terms to hold cash damages relationships, costs you early-pay discounts, and eventually gets you worse terms or COD. The goal is to use the terms you have fully and negotiate better ones where you can, not to quietly become the customer nobody wants to carry. The sustainable wins are almost always on the collection and inventory side.</p>
+
+        <h2>Tracking it</h2>
+        <p>Compute DSO, DIO, and DPO monthly from the balance sheet and P&amp;L, trend them, and put the cycle on the <a href="/guides/owner-financial-dashboard-kpis/">owner's dashboard</a>. The number moves slowly, which is the point: a cycle creeping up three days a month is a slow leak that will be a crisis in a year, and the trend shows it long before the bank balance does.</p>
+
+        <h2>Where to start</h2>
+        <p>The two-minute version: estimate your days sales outstanding, roughly how long after a sale you typically get paid. If it's materially longer than your terms say it should be, that gap alone is a chunk of trapped cash, and tightening collections is the fastest money you'll find.</p>
+        <p>The full version is measuring your actual cash conversion cycle, finding where the cash is trapped, and working all three levers to free it. It's some of the highest-return work there is, because you're not trying to earn new money, you're unlocking cash the business already has, and that cash comes back once and stays free.</p>
+
+        <blockquote>
+          <p><strong>The rule:</strong> a day off the cycle is worth one day of revenue in permanent cash. On a $1.2M business, that's about $3,300 per day. Count the days you're leaking.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>Want to find the cash trapped in your cycle?</h3>
+          <p>Measuring the cycle, finding the leaks, and setting up the collections and payables routines that keep it short is a defined piece of work. It usually frees more cash than a loan would, at zero interest.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="/services/">Talk about an engagement</a>
+            <a class="btn ghost" href="/guides/why-growing-businesses-run-out-of-cash/">The growth cash trap</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>What is the cash conversion cycle?</summary>
+            <div class="a"><p>The number of days a dollar is tied up in the business between paying for inputs and collecting from customers: days inventory outstanding plus days sales outstanding minus days payable outstanding. A shorter cycle means less cash is needed to run and grow the business.</p></div>
+          </details>
+          <details>
+            <summary>How do I calculate days sales outstanding?</summary>
+            <div class="a"><p>Average accounts receivable divided by revenue, times 365 (or times the days in the period you're measuring). If A/R averages $148,000 on $1.2M of annual revenue, DSO is about 45 days.</p></div>
+          </details>
+          <details>
+            <summary>Can a cash conversion cycle be negative?</summary>
+            <div class="a"><p>Yes. Businesses that collect before they pay, such as subscription models, prepaid services, or retailers with fast turnover and long supplier terms, run negative cycles, meaning customers finance the operation. Most small businesses with invoiced sales run positive cycles.</p></div>
+          </details>
+          <details>
+            <summary>What's the fastest way to shorten the cash conversion cycle?</summary>
+            <div class="a"><p>Collections. Invoice immediately, take deposits, make payment easy, and chase on the first day past due. For most small businesses, days sales outstanding is the largest component and the cheapest to fix.</p></div>
+          </details>
+          <details>
+            <summary>Should I take early-payment discounts from suppliers?</summary>
+            <div class="a"><p>Only when the discount beats the value of the cash. A 2/10 net 30 term (2% for paying 20 days early) is worth about 36% annualized and is almost always worth taking. Small discounts for paying well ahead of terms usually aren't.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance for business owners planning their finances, not accounting, tax, legal, or investment advice. The worked example is illustrative. Engagements are contracted through Northstar Rose, LLC.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free updates</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Plain-English guides on running the finances of a small business. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/cash-conversion-cycle -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for business owners and is not accounting, tax, legal, or investment advice. Consult your own professionals for advice specific to your situation. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks. Consulting engagements are contracted through Northstar Rose, LLC.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

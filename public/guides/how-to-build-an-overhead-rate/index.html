@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Build an Overhead Rate for a Job Shop or Trades Business — The Practical Controller</title>
+<meta name="description" content="A controller&#x27;s method for building an overhead rate: define the overhead pool, pick the allocation base (labor hours, labor dollars, or machine hours), do the math, apply it to jobs, and true it up at year-end. With a worked example.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/how-to-build-an-overhead-rate/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/how-to-build-an-overhead-rate/">
+<meta property="og:title" content="How to build an overhead rate for a job shop or trades business">
+<meta property="og:description" content="Pool, base, rate, apply, true-up. The method that turns &#x27;we&#x27;re busy but broke&#x27; into a number you can price with, with a worked example.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to build an overhead rate for a job shop or trades business.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to build an overhead rate for a job shop or trades business",
+      "datePublished": "2026-10-26",
+      "dateModified": "2026-10-26",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/how-to-build-an-overhead-rate/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to build an overhead rate",
+          "item": "https://thepracticalcontroller.com/guides/how-to-build-an-overhead-rate/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is an overhead rate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The amount of indirect cost (shop, equipment, vehicles, insurance, office) charged to each unit of activity, usually each direct labor hour. It's calculated as the annual overhead pool divided by the expected productive direct labor hours, and it's added to wages and burden to get a fully loaded cost per hour for estimating and job costing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I calculate an overhead rate per labor hour?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Total next year's expected overhead costs (every cost not traceable to a specific job), then divide by the productive direct labor hours you expect to charge to jobs, which is paid hours minus PTO, holidays, training, and idle time. Using paid hours instead of productive hours understates the rate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should overhead be included in cost of goods sold?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Keep actual overhead in operating expenses so gross margin reflects direct costs only. Apply overhead to jobs through estimating and job cost reports, or through an applied-overhead entry that offsets to a contra account, rather than reclassifying actual overhead into COGS."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a typical overhead rate for a trades business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It varies too much by shop to generalize usefully. Fully loaded labor cost commonly runs two to three times the base wage once burden and overhead are included, which is why a wage of $28 an hour can need a billing rate well above $100. Calculate yours from your own numbers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should I recalculate the overhead rate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Annually, as part of budgeting, and any time the business changes materially: a new location, a big equipment purchase, a significant change in headcount. Compare applied overhead to actual at year-end to see how far off the current rate was."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; Controller-grade books</div>
+    <h1>How to build an overhead rate for a job shop or trades business</h1>
+    <p class="byline">By Jon Jorgenson, controller &middot; Published October 26, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> An overhead rate is how you charge each job its fair share of the costs that don't attach to any one job: the shop, the trucks, the office, the owner. Build it in five steps: define the overhead pool from last year's actuals, pick the allocation base that drives overhead (usually direct labor hours in a job shop or trades business), divide pool by base to get the rate, apply it to every job estimate and job cost report, and compare applied overhead to actual at year-end. The rate lives in your estimating and job reports, not in cost of goods sold.</p>
+        </div>
+
+
+        <p>"We're busy but we're broke" is the most common sentence I hear from job-shop and trades owners, and the cause is almost always the same: jobs are priced on materials and labor, and the shop, trucks, insurance, and office are supposed to come out of what's left. They don't. An overhead rate is how you put those costs into the price of every job before you quote it, so the margin on the estimate is the margin you actually keep.</p>
+
+        <h2>Step 1: define the overhead pool</h2>
+        <p>Overhead is every cost of running the operation that can't be traced to a specific job. The pool is the annual total. Pull last year's P&amp;L and sort every expense line into one of three buckets:</p>
+        <ul>
+          <li><strong>Direct cost</strong> (not overhead): materials, direct labor and its burden, subcontractors, job-specific equipment rental, permits. These are already in the job.</li>
+          <li><strong>Production overhead</strong> (in the pool): shop rent and utilities, shop supplies, small tools, equipment depreciation and repairs, vehicle costs, shop supervision, indirect labor like a shop helper or a dispatcher, production software, uniform and safety costs, general liability and property insurance.</li>
+          <li><strong>General and administrative</strong> (your call): owner's salary, office staff, accounting and legal, marketing, office rent. Some shops put G&amp;A in the pool so every job carries its full share; some keep it separate and add it as a markup on top. Either works as long as you're consistent. For a business under a few million in revenue, one combined rate is simpler and harder to misapply.</li>
+        </ul>
+        <p>Watch the direct-labor line. If field or shop wages are sitting in operating expenses, pull them out to cost of goods sold before you build the pool, or you'll be allocating labor to itself. The <a href="/guides/chart-of-accounts-design-quickbooks/">chart of accounts</a> has to separate direct from indirect labor for any of this to work.</p>
+        <p>Adjust the pool for the year ahead: known rent increases, an added truck, a planned hire. The rate is forward-looking because it's used on quotes for next year's work.</p>
+
+        <h2>Step 2: pick the allocation base</h2>
+        <p>The base is the measure of activity that drives overhead. The right base is the one that, when a job uses more of it, the shop costs more to run. The candidates:</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Allocation bases compared</caption>
+          <thead><tr><th>Base</th><th>Best for</th><th>Watch out for</th></tr></thead>
+          <tbody>
+            <tr><th>Direct labor hours</th><td>Trades, service, fabrication, any shop where people-time drives the work. The usual default.</td><td>Needs reliable time tracking by job. If hours aren't captured, the rate is applied to a guess.</td></tr>
+            <tr><th>Direct labor dollars</th><td>Shops where wage rates vary a lot by job type and higher-skill work also consumes more overhead.</td><td>A raise changes the allocation even though the shop cost didn't. Rate expressed as a percentage.</td></tr>
+            <tr><th>Machine hours</th><td>Equipment-heavy work: CNC, printing, routing, large-format, where the machine is the bottleneck and the main cost.</td><td>Needs machine time by job, which few small shops log. Often used for one department and labor hours for the rest.</td></tr>
+            <tr><th>Direct cost (materials + labor)</th><td>Quick and crude; common in construction as a flat percentage.</td><td>Allocates more overhead to material-heavy jobs that didn't use the shop much. Distorts pricing on big-material work.</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>For most job shops and trades businesses, direct labor hours is the answer. If you have one department that's clearly machine-driven, give it its own rate on machine hours. Don't build five departmental rates for a twelve-person shop; the precision is fake and nobody will maintain it.</p>
+
+        <h2>Step 3: do the math</h2>
+        <p>Rate = overhead pool ÷ expected base. Use the hours you expect to <em>bill to jobs</em>, not the hours you'll pay for. The difference matters.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Worked example: eight-person shop</caption>
+          <thead><tr><th>Line</th><th>Amount</th></tr></thead>
+          <tbody>
+            <tr><th>Overhead pool (production + G&amp;A), adjusted for next year</th><td>$486,000</td></tr>
+            <tr><th>Direct labor headcount</th><td>6 people</td></tr>
+            <tr><th>Paid hours per person (52 weeks × 40)</th><td>2,080</td></tr>
+            <tr><th>Less PTO, holidays, training, shop cleanup, idle time (~22%)</th><td>(458)</td></tr>
+            <tr><th>Productive hours per person</th><td>1,622</td></tr>
+            <tr><th>Total productive direct labor hours</th><td>6 × 1,622 = 9,732</td></tr>
+            <tr><th>Overhead rate</th><td>$486,000 ÷ 9,732 = <strong>$49.94 per direct labor hour</strong></td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>Call it $50. If the shop had used paid hours (12,480) instead of productive hours, the rate would be $38.94, and every job would be under-recovering overhead by about $11 an hour. That one mistake, using paid hours instead of productive hours, is the most common reason a calculated rate doesn't cover the shop.</p>
+        <p>Now the fully loaded labor cost per hour:</p>
+        <pre><code>Average direct wage                     $28.00
+Labor burden (taxes, WC, benefits ~24%)   6.72
+Overhead rate                            50.00
+                                        ------
+Fully loaded cost per labor hour        $84.72</code></pre>
+        <p>That's the number that goes into estimating. A job you quote at $75 an hour for labor is losing money before materials, and the P&amp;L will confirm it at year-end, just too late to do anything about it.</p>
+
+        <h2>Step 4: apply it</h2>
+        <p>The rate is applied in two places:</p>
+        <ul>
+          <li><strong>Estimating.</strong> Every estimate carries labor hours × fully loaded rate, plus materials and subs with their own markup, plus profit. The profit line is now real profit, not the pool you're hoping covers rent.</li>
+          <li><strong>Job cost reporting.</strong> In QuickBooks, you can apply overhead to jobs with a zero-dollar item or a monthly journal entry that debits an "applied overhead" line in job costs (by job) and credits an "overhead applied" contra account in operating expenses. That gives you job profitability after overhead without ever moving actual overhead into COGS, which keeps the P&amp;L clean. Many shops skip the ledger entry and apply the rate only in estimating and a job-margin spreadsheet; that's fine for a smaller operation, as long as somebody is actually comparing estimated to actual by job. The <a href="/guides/quickbooks-job-costing-contractors/">job costing guide</a> covers the item setup.</li>
+        </ul>
+
+        <h2>Step 5: true it up</h2>
+        <p>At year-end, compare overhead applied (hours × rate) to actual overhead spent. The difference is over- or under-applied overhead, and it tells you something:</p>
+        <ul>
+          <li><strong>Under-applied</strong> (actual higher than applied): either the pool grew, or productive hours came in below plan. Both mean next year's rate goes up, and this year's job margins were overstated.</li>
+          <li><strong>Over-applied</strong> (applied higher than actual): you ran leaner or busier than planned. Job margins were understated. Rate can come down, or you can hold it and bank the cushion.</li>
+        </ul>
+        <p>For the books, the difference is usually closed to cost of goods sold at year-end if you've been applying overhead through the ledger. For the business, the point is the recalculation: new pool, new productive hours, new rate, every January. A rate that hasn't been recalculated in three years is wrong in a direction you can't see.</p>
+
+        <blockquote>
+          <p><strong>The owner's test:</strong> add up a year of labor hours on invoices and multiply by the overhead rate. If that's less than what the shop actually cost to run, you've been paying the difference out of profit, every job, all year.</p>
+        </blockquote>
+
+        <h2>Common mistakes</h2>
+        <ul class="checklist">
+          <li>Using paid hours as the base instead of productive, billable-to-jobs hours</li>
+          <li>Leaving the owner's shop time out of direct labor while including the owner's salary in the pool</li>
+          <li>Letting direct labor sit in operating expenses so it gets allocated to itself</li>
+          <li>Building departmental rates for a shop too small to track them</li>
+          <li>Pushing actual overhead into COGS by journal entry so the "job margin" on the P&amp;L looks right and gross margin stops meaning anything</li>
+          <li>Never recalculating; the rate from the year you had three trucks is still running the year you have six</li>
+        </ul>
+
+
+        <div class="cta-box">
+          <h3>Want the rate built and wired into your job reports?</h3>
+          <p>Building the pool, choosing the base, and setting up job costing so estimated-versus-actual actually works is a standard first project for a fractional controller.</p>
+          <p>The <a href="https://practicalcontroller.gumroad.com/l/contractor-job-costing-wip">Contractor Job Costing &amp; WIP Schedule workbook</a> covers the layer underneath this one. Its Labor Burden tab takes your actual employer tax, workers comp, benefit and unbillable-hour rates and returns a fully burdened hourly rate, which is the wage-plus-burden figure you add the overhead rate to. It also carries estimate versus actual by cost type, job margin against what you bid, and a percentage-of-completion WIP schedule. What it deliberately does not do is allocate the overhead pool into job cost, for the reason above: applied overhead belongs in estimating and in an entry that offsets to a contra account, not reclassified into COGS. Build the rate here, cost the labor there.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="/services/">Talk about a job-costing setup</a>
+            <a class="btn ghost" href="https://practicalcontroller.gumroad.com/l/contractor-job-costing-wip">Job Costing &amp; WIP workbook, $129</a>
+            <a class="btn ghost" href="/templates/">See the templates</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>What is an overhead rate?</summary>
+            <div class="a"><p>The amount of indirect cost (shop, equipment, vehicles, insurance, office) charged to each unit of activity, usually each direct labor hour. It's calculated as the annual overhead pool divided by the expected productive direct labor hours, and it's added to wages and burden to get a fully loaded cost per hour for estimating and job costing.</p></div>
+          </details>
+          <details>
+            <summary>How do I calculate an overhead rate per labor hour?</summary>
+            <div class="a"><p>Total next year's expected overhead costs (every cost not traceable to a specific job), then divide by the productive direct labor hours you expect to charge to jobs, which is paid hours minus PTO, holidays, training, and idle time. Using paid hours instead of productive hours understates the rate.</p></div>
+          </details>
+          <details>
+            <summary>Should overhead be included in cost of goods sold?</summary>
+            <div class="a"><p>No. Keep actual overhead in operating expenses so gross margin reflects direct costs only. Apply overhead to jobs through estimating and job cost reports, or through an applied-overhead entry that offsets to a contra account, rather than reclassifying actual overhead into COGS.</p></div>
+          </details>
+          <details>
+            <summary>What is a typical overhead rate for a trades business?</summary>
+            <div class="a"><p>It varies too much by shop to generalize usefully. Fully loaded labor cost commonly runs two to three times the base wage once burden and overhead are included, which is why a wage of $28 an hour can need a billing rate well above $100. Calculate yours from your own numbers.</p></div>
+          </details>
+          <details>
+            <summary>How often should I recalculate the overhead rate?</summary>
+            <div class="a"><p>Annually, as part of budgeting, and any time the business changes materially: a new location, a big equipment purchase, a significant change in headcount. Compare applied overhead to actual at year-end to see how far off the current rate was.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance on cost allocation for management purposes, not accounting, tax, or legal advice. Overhead treatment for tax inventory costing (Section 263A and related rules) follows different requirements; confirm with your preparer.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free download</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Practitioner guides on controller-grade books, the close, and cleaner reporting. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/how-to-build-an-overhead-rate -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for planning accounting work and software migrations, and is not accounting, tax, or legal advice. Inventory costing method changes in particular carry tax consequences &mdash; consult your tax preparer. Verify all dates and platform limits against Intuit's current documentation for your specific version. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

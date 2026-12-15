@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Year-end cutoff and accruals: what belongs in December, and how to book it — The Practical Controller</title>
+<meta name="description" content="How to handle year-end cutoff in a small business: the accruals and deferrals that put revenue and expenses in the right year (unbilled revenue, bills received late, accrued payroll, prepaids, deferred revenue, bonuses, interest), a worked set of entries, and how reversing entries keep January clean.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/year-end-cutoff-accruals/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/year-end-cutoff-accruals/">
+<meta property="og:title" content="Year-end cutoff and accruals: what belongs in December, and how to book it">
+<meta property="og:description" content="The bill arrives in January but the work happened in December. Cutoff is how the year shows what actually happened in it. The usual accruals, a worked set of entries, and the reversal that keeps January clean.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Year-end cutoff and accruals: what belongs in December, and how to book it.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Year-end cutoff and accruals: what belongs in December, and how to book it",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Fractional CFO and Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/year-end-cutoff-accruals/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Year-end cutoff and accruals",
+          "item": "https://thepracticalcontroller.com/guides/year-end-cutoff-accruals/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is year-end cutoff?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Making sure revenue earned and costs incurred in the year are recorded in that year, regardless of when the invoice was sent, the bill arrived, or the cash moved. It's done with accruals and deferrals dated December 31."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the most common year-end accruals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Accrued payroll for a pay period that straddles year-end, vendor bills for December goods or services received in January, unbilled revenue for work completed in December, interest owed on loans, and bonuses or commissions earned for the year."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a reversing entry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An entry dated January 1 that cancels a December 31 accrual. When the actual bill or payroll is entered in January, the reversal offsets it, so the expense stays in December and isn't counted twice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do cash-basis businesses need accruals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not for the tax return, which follows cash. Accruals still give the owner, lenders, and buyers an accurate picture of each month and year. Many small businesses keep accrual books and file on the cash basis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I find unrecorded liabilities at year-end?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Review every vendor bill dated in the first several weeks of January and ask whether the goods or services were received in December. Also check the payroll calendar, loan statements, and any recurring service billed in arrears."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; For bookkeepers and controllers</div>
+    <h1>Year-end cutoff and accruals: what belongs in December, and how to book it</h1>
+    <p class="byline">By Jon Jorgenson, fractional CFO and controller &middot; Published December 16, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> Cutoff means each year's books show the revenue earned and the costs incurred in that year, no matter when the paper arrived or the money moved. At year-end, look for six things: work done but not invoiced, bills for December costs that arrive in January, wages earned but not paid, prepaid expenses to spread over the coming months, customer deposits for work not yet done, and interest or bonuses owed. Book each as a dated December 31 entry with support, set it to reverse on January 1, and keep a short schedule. Even cash-basis taxpayers benefit from accrual-basis management books.</p>
+        </div>
+
+
+        <p>A December P&amp;L built from bank activity and bills on hand is a December P&amp;L built from timing. The supplier who invoices on the 5th, the payroll that covers the last week of the year, the job finished on the 30th and billed after New Year's: each one pushes a real December number into January. Over twelve months those timing differences mostly wash out. At year-end, they don't, because the year ends and the return gets filed.</p>
+
+        <h2>The six cutoff questions</h2>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>What to look for and how to book it</caption>
+          <thead><tr><th>Question</th><th>If yes</th><th>Entry at Dec 31</th></tr></thead>
+          <tbody>
+            <tr><th>Did we earn revenue in December we haven't invoiced?</th><td>Unbilled revenue</td><td>Dr Unbilled Receivables, Cr Revenue</td></tr>
+            <tr><th>Did we incur December costs that will be billed in January?</th><td>Accrued expenses</td><td>Dr the expense (or COGS/inventory), Cr Accrued Liabilities</td></tr>
+            <tr><th>Did employees earn wages in December that we'll pay in January?</th><td>Accrued payroll and taxes</td><td>Dr Wages and Payroll Tax Expense, Cr Accrued Payroll</td></tr>
+            <tr><th>Did we pay in advance for something that benefits next year?</th><td>Prepaid expense</td><td>Dr Prepaid Expenses, Cr the expense originally charged</td></tr>
+            <tr><th>Did customers pay us for work we haven't done?</th><td>Deferred revenue</td><td>Dr Revenue, Cr Customer Deposits / Deferred Revenue</td></tr>
+            <tr><th>Do we owe interest, bonuses, or commissions for the year?</th><td>Other accruals</td><td>Dr the expense, Cr Accrued Liabilities</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h2>Where to find them</h2>
+        <ul>
+          <li><strong>January's bills.</strong> Open every vendor bill dated in the first three or four weeks of January and ask whether the goods or service were received in December. This one search finds most accrued expenses.</li>
+          <li><strong>The payroll calendar.</strong> If the last pay period of the year ends after December 31 or is paid in January, part of it is December's.</li>
+          <li><strong>Job and project status.</strong> For contractors and service firms, work completed or progressed in December but not billed. Construction firms get this through the <a href="/guides/construction-wip-schedule-explained/">WIP schedule</a>.</li>
+          <li><strong>Insurance, software, and rent.</strong> Annual premiums or subscriptions paid in a lump.</li>
+          <li><strong>Deposits received.</strong> Customer payments recorded as income before the work happened.</li>
+          <li><strong>Loan statements.</strong> Interest from the last payment date to December 31.</li>
+        </ul>
+
+        <h2>A worked set of entries</h2>
+        <p>A 20-person service firm, biweekly payroll, closing December 31.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Year-end cutoff entries, Dec 31</caption>
+          <thead><tr><th>Item</th><th>Support</th><th>Entry</th><th>Amount</th></tr></thead>
+          <tbody>
+            <tr><th>Payroll for Dec 28 – Jan 10, paid Jan 15: four of ten workdays fall in December</th><td>Payroll register, 4/10 of gross plus employer taxes</td><td>Dr Wages, Dr Payroll Taxes, Cr Accrued Payroll</td><td>$27,400</td></tr>
+            <tr><th>Subcontractor work completed Dec 18–31, invoice dated Jan 6</th><td>Sub invoice, job log</td><td>Dr Cost of Services, Cr Accrued Liabilities</td><td>$14,800</td></tr>
+            <tr><th>Utilities for December, bill dated Jan 9</th><td>Bill showing service period</td><td>Dr Utilities, Cr Accrued Liabilities</td><td>$2,150</td></tr>
+            <tr><th>Project milestone completed Dec 29, invoiced Jan 4</th><td>Signed milestone acceptance</td><td>Dr Unbilled Receivables, Cr Revenue</td><td>$36,000</td></tr>
+            <tr><th>Annual insurance paid Oct 1, $24,000, expensed when paid</th><td>Policy, 9 of 12 months remaining</td><td>Dr Prepaid Insurance, Cr Insurance Expense</td><td>$18,000</td></tr>
+            <tr><th>Retainer received Dec 20 for January work</th><td>Engagement letter, deposit</td><td>Dr Revenue, Cr Deferred Revenue</td><td>$12,000</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>Net effect on December profit: −$27,400 − $14,800 − $2,150 + $36,000 + $18,000 − $12,000 = <strong>−$2,350</strong>. Small in total, but the individual lines moved revenue by $24,000 and expenses by $26,350 (net of the prepaid). On a monthly P&amp;L, December without these entries would have looked like a different business.</p>
+
+        <h2>Reversing entries keep January clean</h2>
+        <p>Set each accrual to reverse on January 1. When the actual bill or payroll arrives in January, it gets entered normally, and the reversal cancels it out of January, leaving the expense in December where it belongs. Without the reversal, January gets the expense twice: once from the accrual you forgot to clear and once from the real bill.</p>
+        <p>In QuickBooks Online Advanced and Accountant, journal entries can be marked to reverse automatically. In Desktop, Accountant and Enterprise editions include a reverse option on the journal entry; otherwise, enter the reversing entry dated January 1 by hand. Prepaids and deferred revenue don't reverse; they amortize, so schedule them out month by month.</p>
+
+        <h2>Cash basis taxpayers: do you need this?</h2>
+        <p>If your return is filed on the cash basis, accruals don't change your taxable income, and your CPA will back them out (or you'll keep a cash-basis view for tax). They still matter for management. Banks, buyers, and anyone pricing your business want accrual numbers, and you can't see real monthly margins without them. Keeping accrual books and reporting on cash for tax is common and fine; see <a href="/guides/management-pl-vs-tax-pl/">management P&amp;L vs. tax P&amp;L</a>.</p>
+
+        <h2>Materiality: how small is too small to bother</h2>
+        <p>Set a threshold before you start: for a small business, something like $1,000 per item or 1% of monthly expenses. Accrue anything above it. Let the rest land when it lands. The goal is a December that represents December, not an entry for every $40 invoice.</p>
+
+        <blockquote>
+          <p><strong>The rule:</strong> book revenue when you earn it and costs when you incur them. The calendar decides the year, not the mailbox.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>Build accruals into every month.</h3>
+          <p>The Month-End Close System includes a recurring-entries and accruals step in each close, with reversals tracked so January (and every other month) starts clean.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="https://practicalcontroller.gumroad.com/l/month-end-close-system">Get the Month-End Close System ($49)</a>
+            <a class="btn ghost" href="/guides/year-end-close-checklist/">Year-end close checklist</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>What is year-end cutoff?</summary>
+            <div class="a"><p>Making sure revenue earned and costs incurred in the year are recorded in that year, regardless of when the invoice was sent, the bill arrived, or the cash moved. It's done with accruals and deferrals dated December 31.</p></div>
+          </details>
+          <details>
+            <summary>What are the most common year-end accruals?</summary>
+            <div class="a"><p>Accrued payroll for a pay period that straddles year-end, vendor bills for December goods or services received in January, unbilled revenue for work completed in December, interest owed on loans, and bonuses or commissions earned for the year.</p></div>
+          </details>
+          <details>
+            <summary>What is a reversing entry?</summary>
+            <div class="a"><p>An entry dated January 1 that cancels a December 31 accrual. When the actual bill or payroll is entered in January, the reversal offsets it, so the expense stays in December and isn't counted twice.</p></div>
+          </details>
+          <details>
+            <summary>Do cash-basis businesses need accruals?</summary>
+            <div class="a"><p>Not for the tax return, which follows cash. Accruals still give the owner, lenders, and buyers an accurate picture of each month and year. Many small businesses keep accrual books and file on the cash basis.</p></div>
+          </details>
+          <details>
+            <summary>How do I find unrecorded liabilities at year-end?</summary>
+            <div class="a"><p>Review every vendor bill dated in the first several weeks of January and ask whether the goods or services were received in December. Also check the payroll calendar, loan statements, and any recurring service billed in arrears.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance for bookkeepers and controllers, not accounting, tax, or legal advice. Revenue recognition for contracts can be more involved than shown here; confirm treatment with your CPA. The worked example is illustrative. Not affiliated with Intuit. Engagements are contracted through Northstar Rose, LLC.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free updates</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Plain-English guides on running the finances of a small business. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/year-end-cutoff-accruals -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for business owners and is not accounting, tax, legal, or investment advice. Consult your own professionals for advice specific to your situation. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks. Consulting engagements are contracted through Northstar Rose, LLC.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

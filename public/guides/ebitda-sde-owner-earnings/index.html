@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EBITDA, SDE, and Owner Earnings: What Your Business Actually Makes — The Practical Controller</title>
+<meta name="description" content="Why net income understates what a small business earns, how to compute EBITDA and seller&#x27;s discretionary earnings with a worked add-back schedule, which measure applies to your business, and why add-backs you can document are worth a multiple at sale or loan time.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/ebitda-sde-owner-earnings/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/ebitda-sde-owner-earnings/">
+<meta property="og:title" content="EBITDA, SDE, and owner earnings: what your business actually makes">
+<meta property="og:description" content="Net income is built for tax. EBITDA and SDE are built to show earning power. The formulas, a worked add-back schedule, which one a buyer will use on your business, and why documentation is worth a multiple.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="EBITDA, SDE, and owner earnings: what your business actually makes.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "EBITDA, SDE, and owner earnings: what your business actually makes",
+      "datePublished": "2026-11-24",
+      "dateModified": "2026-11-24",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Fractional CFO and Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/ebitda-sde-owner-earnings/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "EBITDA, SDE, and owner earnings",
+          "item": "https://thepracticalcontroller.com/guides/ebitda-sde-owner-earnings/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between EBITDA and SDE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EBITDA adds interest, taxes, depreciation, and amortization back to net income and measures operating performance for a business with management in place. SDE (seller's discretionary earnings) adds back one owner's full compensation and benefits plus personal and one-time expenses on top of that, and measures what an owner-operator would take home. Small owner-run businesses are usually valued on SDE."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I calculate seller's discretionary earnings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with net income; add back interest, taxes, depreciation, and amortization (that's EBITDA); then add back one owner's salary, benefits, and payroll taxes, personal expenses run through the business, and documented one-time items. Subtract anything that understates true costs, such as below-market rent to a related party or an unpaid family member doing real work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What add-backs do buyers accept?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ones with documentation: owner compensation from payroll records, personal expenses with ledger detail, one-time events with invoices and correspondence, and non-cash items from the depreciation schedule. Recurring 'one-time' costs, undocumented personal items, and a second working owner's pay are typically rejected."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a business valued on EBITDA or SDE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depends on who runs it. If the owner is essential to operations, buyers use SDE and a lower multiple, since they must replace the owner's labor. If a management team runs the business and the owner sits above it, buyers use EBITDA and typically a higher multiple."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my tax return show so much less than my SDE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because the return is built to compute taxable income, after owner salary, benefits, accelerated depreciation, interest, and every legitimate deduction. Those are real for tax purposes but they say more about your structure than about the business's earning power, which is what SDE measures."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; For business owners</div>
+    <h1>EBITDA, SDE, and owner earnings: what your business actually makes</h1>
+    <p class="byline">By Jon Jorgenson, fractional CFO and controller &middot; Published November 24, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> Net income is the measure built to look small: it's after interest (a financing choice), taxes (your situation), depreciation (non-cash), and whatever owner pay and perks you ran through the business. EBITDA adds back interest, taxes, depreciation, and amortization to show core operating performance; it's the standard for businesses with a management team. Seller's discretionary earnings (SDE) goes further, adding back one owner's full compensation and benefits plus personal and one-time expenses, and it's the measure a buyer or lender uses on an owner-operated business. Both are worth a multiple at sale, which makes documented add-backs real money.</p>
+        </div>
+
+
+        <p>The net income on your tax return is almost never what your business really earns, and it's almost never what a buyer, a lender, or a serious partner will use to value it. That's not because the return is wrong. It's because net income is built for tax, and it's loaded with things that say more about how you've structured the business than about how much money it actually produces. EBITDA and SDE are the two measures that cut through to the real earning power. Knowing which one applies to you, and what it actually is, is basic financial literacy for an owner, and it's the number your business will eventually be judged on.</p>
+
+        <h2>Why net income understates the truth</h2>
+        <p>Your bottom line is dragged down by things that aren't really costs of running the business, or aren't cash, or are choices you made to lower taxes:</p>
+        <ul>
+          <li><strong>Interest</strong>, which reflects how you financed the business, not how it performs.</li>
+          <li><strong>Taxes</strong>, which depend on your structure and situation.</li>
+          <li><strong>Depreciation and amortization</strong>, which are non-cash: you deduct them now for equipment you bought years ago, and no money leaves the account.</li>
+          <li><strong>Your own above-market pay and perks</strong>, the salary you take, the vehicle, the personal expenses run through the business, all legitimate, all suppressing the apparent profit.</li>
+        </ul>
+        <p>Strip those out and you get closer to what the business genuinely throws off. That's what EBITDA and SDE do.</p>
+
+        <h2>The two measures, side by side</h2>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>EBITDA vs. SDE</caption>
+          <thead><tr><th></th><th>EBITDA</th><th>SDE</th></tr></thead>
+          <tbody>
+            <tr><th>Stands for</th><td>Earnings before interest, taxes, depreciation, and amortization</td><td>Seller's discretionary earnings</td></tr>
+            <tr><th>Starts from</th><td>Net income (or operating income)</td><td>EBITDA</td></tr>
+            <tr><th>Adds back</th><td>Interest, taxes, depreciation, amortization</td><td>All of EBITDA's add-backs, plus one owner's total compensation and benefits, personal expenses run through the business, and one-time or non-recurring items</td></tr>
+            <tr><th>Answers</th><td>What does the business produce independent of financing and tax, with management in place?</td><td>What would one owner-operator take home before paying themselves?</td></tr>
+            <tr><th>Used for</th><td>Businesses with a management team the owner sits above; larger deals; bank and private-equity analysis</td><td>Owner-operated businesses, typically under a few million in revenue; most small-business sales and SBA lending</td></tr>
+            <tr><th>Typical valuation</th><td>A multiple of EBITDA, varying widely by industry and size</td><td>A multiple of SDE, commonly lower than EBITDA multiples because the buyer must replace the owner's labor</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>The rough dividing line: if the business runs on the owner, it's valued on SDE; if it runs on a management team the owner sits above, it's valued on EBITDA. Most owner-run businesses are SDE businesses, and the number is usually a lot higher than the owner expects.</p>
+
+        <h2>A worked add-back schedule</h2>
+        <p>A $2.1M-revenue S-corp, owner working full time. The tax return shows $84,000 of net income.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>From net income to SDE</caption>
+          <thead><tr><th>Line</th><th>Amount</th><th>Documentation a buyer will ask for</th></tr></thead>
+          <tbody>
+            <tr><th>Net income per return</th><td>$84,000</td><td>Tax return, financials</td></tr>
+            <tr><th>+ Interest expense</th><td>18,000</td><td>Loan statements</td></tr>
+            <tr><th>+ Depreciation and amortization</th><td>31,000</td><td>Depreciation schedule</td></tr>
+            <tr><th>+ State income tax (entity level)</th><td>2,500</td><td>Return</td></tr>
+            <tr><th><strong>= EBITDA</strong></th><td><strong>$135,500</strong></td><td></td></tr>
+            <tr><th>+ Owner's W-2 salary</th><td>110,000</td><td>Payroll records, W-2</td></tr>
+            <tr><th>+ Owner's health insurance and retirement contributions</th><td>22,000</td><td>Payroll and benefit records</td></tr>
+            <tr><th>+ Owner's vehicle (lease, fuel, insurance), personal portion</th><td>9,500</td><td>Ledger detail; a mileage log helps</td></tr>
+            <tr><th>+ Family cell phones, travel with a personal component</th><td>4,200</td><td>Ledger detail, receipts</td></tr>
+            <tr><th>+ One-time: legal fees on a settled dispute</th><td>14,000</td><td>Invoices, settlement</td></tr>
+            <tr><th>+ One-time: flood damage repair not covered by insurance</th><td>7,800</td><td>Invoices, claim correspondence</td></tr>
+            <tr><th>− Below-market rent on a building the owner also owns (adjust to market)</th><td>(12,000)</td><td>Lease, market comps. Buyers adjust this one against you.</td></tr>
+            <tr><th>− Spouse on payroll at $0, doing real work (add a market cost)</th><td>(30,000)</td><td>Job description. Also against you.</td></tr>
+            <tr><th><strong>= SDE</strong></th><td><strong>$261,000</strong></td><td></td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>The tax return said $84,000. The business, as a buyer would see it, produces $261,000 for an owner-operator before paying themselves. That's a threefold difference, and it's the gap between what owners think their business is worth and what it actually is. Notice the two negative lines: honest normalization cuts both ways, and a buyer's accountant will find the spouse working for free and the below-market rent whether you disclose them or not.</p>
+
+        <h2>Add-backs are where the number is won or lost</h2>
+        <p>Both measures depend on add-backs, and this is where real money is made or lost, because the business sells or borrows on a multiple, and every dollar of defensible add-back is multiplied. At a 2.5× SDE multiple, the $9,500 vehicle add-back above is worth about $24,000 of sale price. The $14,000 legal add-back is worth $35,000. If you can't document them, they're worth zero.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Add-backs that hold up, and ones that don't</caption>
+          <thead><tr><th>Usually accepted</th><th>Usually rejected</th></tr></thead>
+          <tbody>
+            <tr><td>Owner's salary, benefits, and payroll taxes on them (one owner, for SDE)</td><td>A second working owner's pay (a buyer has to replace that labor)</td></tr>
+            <tr><td>Clearly personal expenses with ledger detail</td><td>"Trust me, that was personal" with no detail</td></tr>
+            <tr><td>Documented one-time events: litigation, casualty, a failed product line that's shut down</td><td>"One-time" costs that recur every year (the annual bad debt, the regular equipment failure)</td></tr>
+            <tr><td>Non-cash items: depreciation, amortization</td><td>Discretionary spending the buyer will also need (marketing, maintenance)</td></tr>
+            <tr><td>Interest and entity-level taxes</td><td>Rent to yourself at above-market rates, counted as an add-back (buyers normalize to market, not to zero)</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>The catch is "defensible." A buyer's accountant will test every add-back, and the ones you can't document get thrown out. The difference between sloppy books and clean ones, at the moment of a sale or a loan, is the add-backs you can prove, and that difference is often multiplied into real money. Coding personal items to a draw account as they happen (see <a href="/guides/how-to-pay-yourself-salary-vs-distributions/">how to pay yourself</a>) makes the add-back schedule a report instead of a reconstruction.</p>
+
+        <h2>Why you should know your number now</h2>
+        <p>You don't need to be selling to care about this. Knowing your EBITDA or SDE tells you what your business is actually worth as an asset, which is information you want long before any transaction. It's the number a lender sizes a loan against, a partner values a stake on, and a buyer makes an offer from. Owners who only know their tax net income are consistently surprised, usually downward, when a real number gets calculated, because they've been reading the measure built to look small.</p>
+        <p>It also tells you something about the business day to day. If SDE is $261,000 and the owner is working 65 hours a week, the business is paying roughly $77 an hour for the owner's labor and nothing for the risk. That's a pricing and staffing conversation, not just a valuation one. <a href="/guides/getting-your-business-ready-to-sell/">Getting ready to sell</a> walks what a buyer does with the number once they have it.</p>
+
+        <h2>Where to start</h2>
+        <p>The two-minute version: take last year's net income and add back your own total compensation and any obvious personal or one-time expenses. That rough SDE is probably a lot higher than your tax bottom line, and it's closer to what the business really makes.</p>
+        <p>The full version is a proper calculation of your EBITDA or SDE with documented, defensible add-backs, so you know what your business is worth and can prove it when it counts. That calculation is foundational to any financing, partnership, or sale, and it's work worth having done before you need it rather than in the pressure of a deal.</p>
+
+        <blockquote>
+          <p><strong>The rule:</strong> every add-back is worth its multiple, and only if you can prove it. Clean books are a valuation strategy.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>Want your SDE calculated and documented?</h3>
+          <p>A proper earnings normalization, with the add-back schedule and the support behind each line, is a short engagement that pays for itself many times over at the next loan, partnership, or sale. It's also the first thing a buyer's accountant will redo, so it's better to have done it first.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="/services/">Talk about an engagement</a>
+            <a class="btn ghost" href="/guides/getting-your-business-ready-to-sell/">Getting ready to sell</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>What is the difference between EBITDA and SDE?</summary>
+            <div class="a"><p>EBITDA adds interest, taxes, depreciation, and amortization back to net income and measures operating performance for a business with management in place. SDE (seller's discretionary earnings) adds back one owner's full compensation and benefits plus personal and one-time expenses on top of that, and measures what an owner-operator would take home. Small owner-run businesses are usually valued on SDE.</p></div>
+          </details>
+          <details>
+            <summary>How do I calculate seller's discretionary earnings?</summary>
+            <div class="a"><p>Start with net income; add back interest, taxes, depreciation, and amortization (that's EBITDA); then add back one owner's salary, benefits, and payroll taxes, personal expenses run through the business, and documented one-time items. Subtract anything that understates true costs, such as below-market rent to a related party or an unpaid family member doing real work.</p></div>
+          </details>
+          <details>
+            <summary>What add-backs do buyers accept?</summary>
+            <div class="a"><p>Ones with documentation: owner compensation from payroll records, personal expenses with ledger detail, one-time events with invoices and correspondence, and non-cash items from the depreciation schedule. Recurring 'one-time' costs, undocumented personal items, and a second working owner's pay are typically rejected.</p></div>
+          </details>
+          <details>
+            <summary>Is a business valued on EBITDA or SDE?</summary>
+            <div class="a"><p>Depends on who runs it. If the owner is essential to operations, buyers use SDE and a lower multiple, since they must replace the owner's labor. If a management team runs the business and the owner sits above it, buyers use EBITDA and typically a higher multiple.</p></div>
+          </details>
+          <details>
+            <summary>Why does my tax return show so much less than my SDE?</summary>
+            <div class="a"><p>Because the return is built to compute taxable income, after owner salary, benefits, accelerated depreciation, interest, and every legitimate deduction. Those are real for tax purposes but they say more about your structure than about the business's earning power, which is what SDE measures.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance for business owners, not accounting, tax, legal, or investment advice. The worked example and multiples are illustrative; business valuation depends on many factors specific to your situation. Work with your CPA and advisors. Engagements are contracted through Northstar Rose, LLC.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free updates</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Plain-English guides on running the finances of a small business. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/ebitda-sde-owner-earnings -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for business owners and is not accounting, tax, legal, or investment advice. Consult your own professionals for advice specific to your situation. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks. Consulting engagements are contracted through Northstar Rose, LLC.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

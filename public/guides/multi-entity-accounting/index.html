@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi-Entity Accounting Without the Mess: Intercompany, Due-To/Due-From, and Consolidation — The Practical Controller</title>
+<meta name="description" content="How to run the books across multiple LLCs and companies: one set of books per entity, intercompany due-to/due-from accounts that reconcile, documented related-party arrangements, a shared chart of accounts, and a consolidation that eliminates intercompany activity.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/multi-entity-accounting/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/multi-entity-accounting/">
+<meta property="og:title" content="Multi-entity accounting without the mess">
+<meta property="og:description" content="One entity, one set of books, one bank account. Intercompany accounts that reconcile every close. A consolidation that eliminates the family&#x27;s own activity. The disciplines that keep a portfolio of entities readable.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Multi-entity accounting without the mess.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  table.ref.compact{font-size:13px; min-width:0;}
+  table.ref.compact th, table.ref.compact td{padding:8px 7px;}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Multi-entity accounting without the mess",
+      "datePublished": "2026-11-24",
+      "dateModified": "2026-11-24",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Fractional CFO and Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/multi-entity-accounting/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Multi-entity accounting",
+          "item": "https://thepracticalcontroller.com/guides/multi-entity-accounting/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I run multiple LLCs in one QuickBooks file using classes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can, and you shouldn't. Each legal entity needs its own complete books and bank account to preserve the liability separation and to produce entity-level financials a lender, buyer, or court will accept. Classes are for divisions within one entity, not for separate companies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are due-to and due-from accounts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Intercompany balance sheet accounts that track money owed between related entities. When one entity pays something on behalf of another, the payer books a due-from (a receivable) and the other entity books a due-to (a payable) for the same amount. The two balances must match at every close."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do related-party transactions need written agreements?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in practice. The IRS expects transactions between related entities to resemble arm's-length dealings, and a management fee, allocation, lease, or intercompany loan with no agreement and inconsistent treatment is a common exam problem. Document the basis and apply it the same way every period."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is consolidation in multi-entity accounting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Combining the financial statements of related entities into one set, with intercompany transactions eliminated so revenue, expenses, and balances that occurred within the group are not double-counted. The consolidated view shows only the group's activity with outside parties."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should intercompany accounts be reconciled?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At every month-end close. A one-sided entry found a week later takes minutes to fix; the same entry found at year-end can take days, and unreconciled balances that accumulate for years turn into undocumented loans."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; For business owners</div>
+    <h1>Multi-entity accounting without the mess</h1>
+    <p class="byline">By Jon Jorgenson, fractional CFO and controller &middot; Published November 24, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> Multi-entity books stay clean on five disciplines: every legal entity gets its own complete books and bank account; every transaction between entities lands in matching due-to and due-from accounts that reconcile at every close; every recurring flow between entities (management fees, allocations, loans, leases) is written down and booked the same way every period; the chart of accounts is standardized across entities; and a consolidation eliminates intercompany activity so the combined picture shows only what the group did with the outside world.</p>
+        </div>
+
+
+        <p>The first entity is simple. One company, one set of books, one bank account. By the time you have five, or fifteen, or thirty, the picture is different: holding companies, operating companies, a property LLC per building, a management company that charges the others, and money moving between all of them. Done loosely, it turns into a web nobody can untangle at year-end, where no single report tells you how the whole thing is actually doing.</p>
+        <p>I've run the books across portfolios like that, including one close calendar spanning more than twenty entities. The difference between a clean multi-entity structure and a mess is not how many entities you have. It's whether a few disciplines are in place from the start. Here's what keeps it clean.</p>
+
+        <h2>Every entity is its own set of books</h2>
+        <p>The cardinal rule, and the one most often broken: each legal entity gets its own complete set of books, its own bank account, and its own records. Not a single file with classes standing in for companies. Not one checking account paying everyone's bills.</p>
+        <p>The temptation is obvious. It's less work to run three LLCs out of one account and sort it out later. But "later" is a forensic reconstruction, and worse, commingling funds across entities is exactly what collapses the legal separation you formed the entities to get. If the books can't tell where one company ends and the next begins, a court may decide they can't either. The separation is only as real as the bookkeeping behind it.</p>
+        <p>So: one entity, one set of books, one bank account. Always. In QuickBooks that means one company file per entity (Desktop) or one subscription per entity (Online); the cost of the extra subscriptions is trivial next to the cost of unwinding a commingled file.</p>
+
+        <h2>Intercompany transactions and the due-to/due-from</h2>
+        <p>The moment entities transact with each other, you need a way to track it. The management company pays a vendor on behalf of a property. The holding company funds an operating company's payroll. An owner moves cash from a strong entity to cover a weak one.</p>
+        <p>Each of these is an intercompany transaction, and each needs to land in matching accounts on both sides: a "due to" on the entity that owes, a "due from" on the entity that's owed. The two always move together.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Management company pays a $4,000 roofing bill for Property LLC</caption>
+          <thead><tr><th>Entity</th><th>Debit</th><th>Credit</th></tr></thead>
+          <tbody>
+            <tr><th>Management Co.</th><td>Due from Property LLC &nbsp;4,000</td><td>Cash &nbsp;4,000</td></tr>
+            <tr><th>Property LLC</th><td>Repairs and maintenance &nbsp;4,000</td><td>Due to Management Co. &nbsp;4,000</td></tr>
+            <tr><th>Check</th><td colspan="2">Management's "due from Property" balance equals Property's "due to Management" balance. If it doesn't, one side was booked and the other wasn't.</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>The discipline that keeps this from becoming a mess: <strong>the intercompany accounts have to reconcile.</strong> What one entity shows as due to the other should exactly match what the other shows as due from it. When those two numbers drift apart, something was recorded on one side and not the other, and finding it six months later is miserable. Reconciling them at every close is how you never have to.</p>
+        <p>Two setup choices make this easier. First, use one due-to/due-from account <em>per counterparty</em>, not one lump "intercompany" account; with eight entities you want to see who owes whom, not a net number that hides a $40,000 receivable and a $38,000 payable. Second, decide whether balances settle in cash on a schedule (monthly sweeps) or accumulate as loans. Either is fine; "we'll figure it out" is not, because unsettled balances that accumulate for years become loans nobody documented.</p>
+
+        <h2>Who pays for what, written down</h2>
+        <p>Related entities constantly do things for each other, and the ones that stay clean have a simple rule written down for each flow. Not because the paperwork is fun, but because "the management company just pays for stuff" is both an accounting mess and a tax problem. The IRS expects transactions between related parties to look like transactions between unrelated ones. A management fee with no agreement and no consistency is the kind of thing that unravels in an exam.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>The common intercompany flows and what each needs</caption>
+          <thead><tr><th>Flow</th><th>Document it with</th><th>Book it as</th></tr></thead>
+          <tbody>
+            <tr><th>Management fee</th><td>A management agreement: basis (% of revenue or flat), timing, what's covered</td><td>Income to the manager, expense to the managed entity, same amount, same period</td></tr>
+            <tr><th>Shared costs (insurance, software, staff)</th><td>An allocation policy: the base (revenue, headcount, square footage) and the percentages</td><td>Paid by one entity, allocated out through due-to/due-from, re-run when the base changes</td></tr>
+            <tr><th>Cash advances</th><td>An intercompany loan agreement: amount, rate, repayment terms (a stated rate matters for tax)</td><td>Loan receivable / payable, with interest accrued on schedule</td></tr>
+            <tr><th>Rent between entities</th><td>A lease at a defensible market rate</td><td>Rent income / rent expense, monthly</td></tr>
+            <tr><th>Owner moving money between entities</th><td>Treated as a distribution from one and a contribution to the other, not an intercompany loan, unless documented as one</td><td>Equity on both sides</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>Decide the arrangement, document it, and book it the same way every period. The consistency is what makes it defensible and what makes the books readable.</p>
+
+        <h2>The chart of accounts should match across entities</h2>
+        <p>One quiet thing that makes multi-entity life far easier: use the same chart of accounts structure across all the entities, at least for the common accounts. When "Repairs and maintenance" is account 6200 in every property, consolidating is mechanical and comparing one property to another is instant. When each entity grew its own chart, every consolidation is a mapping exercise and every comparison is apples to oranges.</p>
+        <p>Build one master chart, numbered, and copy it into each new entity on formation. Entity-specific accounts can be added in reserved ranges. The <a href="/guides/chart-of-accounts-design-quickbooks/">chart of accounts design guide</a> covers the structure; the multi-entity rule is just "one design, every file."</p>
+
+        <h2>Consolidation: seeing the whole thing</h2>
+        <p>Each entity's own statements answer "how is this company doing?" But you also need to answer "how is the whole operation doing?", and that's a consolidation: the entities combined into one picture, with the intercompany transactions eliminated so you're not double-counting.</p>
+        <p>That elimination is the part people miss. If the management company earned $50,000 in fees from the properties, that $50,000 is income on the management company's books and expense on the properties' books. Combined without eliminating, it inflates both revenue and costs by $50,000 and shows activity that never left the family.</p>
+        <div class="tbl-wrap">
+        <table class="ref compact">
+          <caption>Consolidation worksheet, simplified (three entities)</caption>
+          <thead><tr><th>Line</th><th>Mgmt Co.</th><th>Property A</th><th>Property B</th><th>Eliminations</th><th>Consolidated</th></tr></thead>
+          <tbody>
+            <tr><th>Rental income</th><td>—</td><td>240,000</td><td>180,000</td><td></td><td>420,000</td></tr>
+            <tr><th>Management fee income</th><td>50,000</td><td>—</td><td>—</td><td>(50,000)</td><td>0</td></tr>
+            <tr><th>Management fee expense</th><td>—</td><td>(28,000)</td><td>(22,000)</td><td>50,000</td><td>0</td></tr>
+            <tr><th>Operating expenses</th><td>(31,000)</td><td>(96,000)</td><td>(74,000)</td><td></td><td>(201,000)</td></tr>
+            <tr><th>Net income</th><td>19,000</td><td>116,000</td><td>84,000</td><td>0</td><td>219,000</td></tr>
+            <tr><th>Due from / (due to)</th><td>12,500</td><td>(7,000)</td><td>(5,500)</td><td>0 (must net to zero)</td><td>0</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>You don't need enterprise software to do it. For a handful of entities, a spreadsheet that pulls each entity's trial balance into columns, with an eliminations column for the intercompany lines, does the job. For a dozen or more, a consolidation tool or a multi-entity ledger starts to pay for itself. Either way, the "due from / due to" row netting to zero is the check that proves the intercompany accounts are reconciled.</p>
+
+        <h2>The close across entities</h2>
+        <p>With more than a few entities, the close has to run on a calendar or it doesn't run at all. The sequence that works:</p>
+        <ol class="steps">
+          <li><strong>Close each entity's own books</strong> on the standard <a href="/guides/month-end-close-checklist/">month-end checklist</a>: reconcile cash, book accruals, review the P&amp;L.</li>
+          <li><strong>Book the intercompany entries</strong> for the period: fees, allocations, interest on loans. Same amounts on both sides, same date.</li>
+          <li><strong>Reconcile every due-to/due-from pair.</strong> This is the step that catches one-sided entries while they're a week old instead of a year old.</li>
+          <li><strong>Run the consolidation</strong> and confirm eliminations net to zero.</li>
+          <li><strong>Review the consolidated statements</strong> and the entity-level ones side by side. The consolidated view catches portfolio problems; the entity view catches the one property quietly losing money.</li>
+          <li><strong>Lock the period</strong> in every file.</li>
+        </ol>
+
+        <h2>Where to start</h2>
+        <p>The two-minute version: for each entity, confirm it has its own bank account and that nothing is being paid out of the wrong one. That single check catches the commingling that causes most of the mess and most of the legal risk.</p>
+        <p>The full version is a clean multi-entity structure: separate books per entity, reconciling intercompany accounts, documented related-party arrangements, a standardized chart, and a consolidation you can run on demand. Setting that up, or untangling a portfolio that grew without it, is some of the most valuable work I do, because once the structure is clean, every report above it finally tells the truth.</p>
+
+        <blockquote>
+          <p><strong>The test:</strong> pick any two of your entities and pull the balance each shows for the other. If they match to the dollar, the structure is working. If nobody can find the number, it isn't.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>Running more than a few entities?</h3>
+          <p>Standing up the intercompany structure, the shared chart, and a consolidation that runs on a calendar is a defined piece of work, and untangling a portfolio that grew without it is the other half of what I do. Either one starts with a conversation.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="/services/">Talk about an engagement</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Can I run multiple LLCs in one QuickBooks file using classes?</summary>
+            <div class="a"><p>You can, and you shouldn't. Each legal entity needs its own complete books and bank account to preserve the liability separation and to produce entity-level financials a lender, buyer, or court will accept. Classes are for divisions within one entity, not for separate companies.</p></div>
+          </details>
+          <details>
+            <summary>What are due-to and due-from accounts?</summary>
+            <div class="a"><p>Intercompany balance sheet accounts that track money owed between related entities. When one entity pays something on behalf of another, the payer books a due-from (a receivable) and the other entity books a due-to (a payable) for the same amount. The two balances must match at every close.</p></div>
+          </details>
+          <details>
+            <summary>Do related-party transactions need written agreements?</summary>
+            <div class="a"><p>Yes, in practice. The IRS expects transactions between related entities to resemble arm's-length dealings, and a management fee, allocation, lease, or intercompany loan with no agreement and inconsistent treatment is a common exam problem. Document the basis and apply it the same way every period.</p></div>
+          </details>
+          <details>
+            <summary>What is consolidation in multi-entity accounting?</summary>
+            <div class="a"><p>Combining the financial statements of related entities into one set, with intercompany transactions eliminated so revenue, expenses, and balances that occurred within the group are not double-counted. The consolidated view shows only the group's activity with outside parties.</p></div>
+          </details>
+          <details>
+            <summary>How often should intercompany accounts be reconciled?</summary>
+            <div class="a"><p>At every month-end close. A one-sided entry found a week later takes minutes to fix; the same entry found at year-end can take days, and unreconciled balances that accumulate for years turn into undocumented loans.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance for business owners with multiple entities, not accounting, tax, or legal advice. Related-party, entity, and liability matters have consequences specific to your situation; work with your CPA and attorney. Engagements are contracted through Northstar Rose, LLC.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free updates</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Plain-English guides on running the finances of a small business. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/multi-entity-accounting -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for business owners and is not accounting, tax, legal, or investment advice. Consult your own professionals for advice specific to your situation. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks. Consulting engagements are contracted through Northstar Rose, LLC.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

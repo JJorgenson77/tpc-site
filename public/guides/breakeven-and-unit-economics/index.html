@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breakeven and Unit Economics: The Number That Keeps the Lights On — The Practical Controller</title>
+<meta name="description" content="Every business has a revenue line below which it loses money every month. How to calculate breakeven from your own P&amp;L, use it to price decisions, and run unit economics one sale at a time.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/breakeven-and-unit-economics/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/breakeven-and-unit-economics/">
+<meta property="og:title" content="Breakeven and unit economics: the number that keeps the lights on">
+<meta property="og:description" content="Fixed costs divided by contribution margin gives the line you have to clear. How to find it and use it to price every decision.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Breakeven and unit economics.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Breakeven and unit economics: the number that keeps the lights on",
+      "datePublished": "2026-11-16",
+      "dateModified": "2026-11-16",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Fractional CFO and Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/breakeven-and-unit-economics/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Breakeven and unit economics: the number that keeps the lights on",
+          "item": "https://thepracticalcontroller.com/guides/breakeven-and-unit-economics/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I calculate breakeven?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Add up your monthly fixed costs, work out your contribution margin percentage (price minus variable cost, divided by price), and divide fixed costs by that percentage. The result is the monthly revenue you have to clear to avoid losing money."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is contribution margin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a single sale, revenue minus the variable cost of delivering it: materials, direct labor, merchant fees, the costs that only happen because the sale happened. What's left contributes toward covering fixed costs and then toward profit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are unit economics?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Breakeven zoomed into a single sale, job, product, or customer: price minus variable cost equals contribution per unit. It tells you which units actually make money and how many it takes to cover your fixed costs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the most common breakeven mistake?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Loading fixed costs like rent and salaried overhead into the cost of a single sale. That makes every unit look unprofitable at low volume and pushes you to underprice. Fixed costs are covered by total contribution, not charged to each sale."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; For business owners</div>
+    <h1>Breakeven and unit economics: the number that keeps the lights on</h1>
+    <p class="byline">By Jon Jorgenson, fractional CFO and controller &middot; Published November 16, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> Breakeven is fixed costs divided by contribution margin percentage: the revenue you must clear to avoid losing money. Once you know it, you can see your danger zone, price a hire or a new line against it, and understand your operating leverage. Unit economics is the same math one sale at a time, and it's where the uncomfortable truths live.</p>
+        </div>
+
+        <p>Every business has a number that, below it, loses money every month no matter how hard everyone works. It's the breakeven point, and a surprising number of owners have never calculated it. They know revenue was up or down. They don't know the line they have to clear just to not go backward. Running a business without that number is driving without a fuel gauge.</p>
+        <p>It's not hard to find, and once you have it, a lot of decisions that used to be gut calls become arithmetic.</p>
+        <h2>The three numbers you need</h2>
+        <p>Breakeven comes out of three figures from your own P&amp;L:</p>
+        <p><strong>Fixed costs.</strong> What the business spends every month whether you sell anything or not. Rent, salaries that don't flex with volume, insurance, software, loan payments, the base overhead. Add it up. That's the monthly nut.</p>
+        <p><strong>Contribution margin.</strong> For each sale, revenue minus the variable cost of delivering it, the materials, direct labor, merchant fees, the costs that only happen because the sale happened. What's left "contributes" toward covering fixed costs and then toward profit. As a percentage, it's contribution margin divided by price.</p>
+        <p><strong>Breakeven.</strong> Fixed costs divided by contribution margin percentage. That's the revenue you have to hit to cover everything. Below it, you're losing money. Above it, every dollar of contribution is profit.</p>
+        <p>An example. Fixed costs of $40,000 a month. Contribution margin of 40%. Breakeven is $40,000 divided by 0.40, which is $100,000 of revenue a month. Under $100k you lose money, over it you make 40 cents on every additional dollar. Now the owner knows the line, and knows that the 41st-thousand dollar is worth far more than the first, because fixed costs are already covered.</p>
+        <h2>Why the number is powerful</h2>
+        <p>Once you know breakeven, several things get clearer at once.</p>
+        <p><strong>You can see the danger zone.</strong> A business that breaks even at $100k and runs around $110k has a 10% cushion. One bad month erases it. Knowing that changes how much cash you keep on hand and how fast you react to a dip.</p>
+        <p><strong>You can price a decision.</strong> Thinking about a hire that adds $6,000 a month in fixed cost? That raises your breakeven by $15,000 in revenue ($6,000 ÷ 0.40). Now the question is concrete: can this hire generate $15,000 a month in new contribution? That's a far better question than "can we afford them?"</p>
+        <p><strong>You can see operating leverage.</strong> The gap between breakeven and your actual revenue is where profit lives, and it grows faster than revenue once you're past the line. Understanding that is the difference between an owner who panics at a slow month and one who knows exactly how slow is too slow.</p>
+        <h2>Unit economics: the same math, one sale at a time</h2>
+        <p>Breakeven is the business-level view. Unit economics is the same logic zoomed into a single sale, job, customer, or product, and it answers "does this one thing make money, and how much."</p>
+        <p>For each unit: price, minus variable cost, is contribution. For a job shop, the unit is a job. For a product company, a SKU. For a service business, a client or an engagement. When you know the contribution per unit, you know how many units cover your fixed costs, and you know which units are worth chasing and which quietly cost you.</p>
+        <p>This is where owners find the uncomfortable truths. The product that sells the most has the worst unit economics. The big client everyone's proud of contributes less than two small ones because of the cost to serve. The job type you built the business on is the one you should be doing less of. None of that is visible until you run the math one unit at a time.</p>
+        <h2>The mistakes that break the math</h2>
+        <p><strong>Putting fixed costs into the unit.</strong> If you load rent and salaried overhead into the cost of a single sale, every unit looks unprofitable at low volume and you'll underprice to compensate. Fixed costs are covered by total contribution, not charged to each sale. Keep them separate.</p>
+        <p><strong>Forgetting variable costs that aren't obvious.</strong> Merchant fees, shipping, the labor burden, the returns. Leave them out and contribution margin looks higher than it is, which pushes breakeven lower than it really is, which is exactly the error that feels fine until the year-end numbers come in low.</p>
+        <p><strong>Treating a semi-variable cost as fixed.</strong> Some costs step up with volume, a second shift, more delivery capacity. Past a certain point your fixed costs jump, and your breakeven resets higher. Worth knowing where those steps are before you cross them.</p>
+        <h2>Where to start</h2>
+        <p>The two-minute version: add up your monthly fixed costs and estimate your contribution margin percentage, then divide. Even a rough breakeven number tells you whether your typical month clears the line comfortably or by a hair.</p>
+        <p>The full version is a proper breakeven and unit-economics model: fixed costs sorted correctly, contribution margin by product or job type, and the number built so you can test hires, price changes, and new lines against it before you commit. That model is one of the first things I build in an engagement, because almost every "can we afford this" question runs through it.</p>
+
+        <div class="cta-box">
+          <h3>Know the number your business has to clear, and what every decision does to it.</h3>
+          <p>A proper breakeven and unit-economics model, with fixed costs sorted correctly and contribution margin by line, is one of the first things I build in an engagement, because almost every 'can we afford this' question runs through it.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="/services/">Talk about an engagement</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>How do I calculate breakeven?</summary>
+            <div class="a"><p>Add up your monthly fixed costs, work out your contribution margin percentage (price minus variable cost, divided by price), and divide fixed costs by that percentage. The result is the monthly revenue you have to clear to avoid losing money.</p></div>
+          </details>
+          <details>
+            <summary>What is contribution margin?</summary>
+            <div class="a"><p>For a single sale, revenue minus the variable cost of delivering it: materials, direct labor, merchant fees, the costs that only happen because the sale happened. What's left contributes toward covering fixed costs and then toward profit.</p></div>
+          </details>
+          <details>
+            <summary>What are unit economics?</summary>
+            <div class="a"><p>Breakeven zoomed into a single sale, job, product, or customer: price minus variable cost equals contribution per unit. It tells you which units actually make money and how many it takes to cover your fixed costs.</p></div>
+          </details>
+          <details>
+            <summary>What's the most common breakeven mistake?</summary>
+            <div class="a"><p>Loading fixed costs like rent and salaried overhead into the cost of a single sale. That makes every unit look unprofitable at low volume and pushes you to underprice. Fixed costs are covered by total contribution, not charged to each sale.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance for business owners, not accounting, tax, legal, or investment advice. Your situation may differ; confirm specifics with your own professionals. Engagements are contracted through Northstar Rose, LLC.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free updates</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Plain-English guides on running the finances of a small business. One email per guide. Unsubscribe in a click.</p>
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for business owners and is not accounting, tax, legal, or investment advice. Consult your own professionals for advice specific to your situation. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks. Consulting engagements are contracted through Northstar Rose, LLC.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

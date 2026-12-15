@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tip Pooling Done Right: The FLSA Rules, the Math, and the Payroll Entry — The Practical Controller</title>
+<meta name="description" content="How tip pooling works for a restaurant or bar: who can be in the pool under the FLSA, the manager rule, the tip-credit distinction, card fees, how to split by hours or points, and how to book tips in payroll and the general ledger.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/tip-pooling-rules-math-and-payroll-entry/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/tip-pooling-rules-math-and-payroll-entry/">
+<meta property="og:title" content="Tip pooling done right: the FLSA rules, the math, and the payroll entry">
+<meta property="og:description" content="Who can be in the pool, how to split it so it adds up to the penny, and how the liability moves through payroll. Written by a controller who&#x27;s run one.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tip pooling done right: the FLSA rules, the math, and the payroll entry.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Tip pooling done right: the FLSA rules, the math, and the payroll entry",
+      "datePublished": "2026-10-26",
+      "dateModified": "2026-10-26",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/tip-pooling-rules-math-and-payroll-entry/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Tip pooling done right",
+          "item": "https://thepracticalcontroller.com/guides/tip-pooling-rules-math-and-payroll-entry/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can managers or owners take part of a tip pool?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Under the FLSA as amended in 2018, employers, managers, and supervisors may not keep any portion of employee tips, whether or not the employer takes a tip credit. A manager may keep only tips a customer gives them directly for service they personally provided."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can kitchen staff be included in a tip pool?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if the employer pays the full minimum wage and takes no tip credit. Employers that take a tip credit must limit the pool to employees who customarily and regularly receive tips. States with no tip credit, like Nevada, fall under the first rule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an employer deduct credit card fees from tips?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Federally, yes: the employer may reduce card tips by the actual proportional processing cost, as long as the employee still receives at least minimum wage. Several states prohibit the deduction. Document the actual rate and apply it consistently."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are tips recorded in the general ledger?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Card tips are a liability (Tips payable) the day they're collected, not revenue. The liability is cleared when tips are paid out through payroll. Cash tips never hit the bank, but they're still reported wages, and payroll withholds the related taxes from other pay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a mandatory service charge a tip?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A mandatory service charge or automatic gratuity is business revenue. When paid to staff it's regular wages, not tips, with different tax reporting, and it isn't part of the tip pool."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I split a tip pool fairly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use hours worked, or hours weighted by role points (for example, servers 1.0, bussers 0.5). Compute each share, round to the cent, then adjust one line so the payouts total exactly the pool. Write the method down and apply it the same way every shift."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; Controller-grade books</div>
+    <h1>Tip pooling done right: the FLSA rules, the math, and the payroll entry</h1>
+    <p class="byline">By Jon Jorgenson, controller &middot; Published October 26, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> Tips belong to employees. Under the FLSA as amended in 2018, an employer, and any manager or supervisor, can never keep any part of a tip pool, whether or not the employer takes a tip credit. If you pay full minimum wage with no tip credit, the pool can include back-of-house; if you take a tip credit, it's limited to customarily tipped staff. Split the pool by hours or role points, net of card processing cost where your state allows it, round so the payouts equal the pool exactly, and run every dollar through payroll. Card tips are a liability the day they're collected, not revenue.</p>
+        </div>
+
+
+        <p>Tip pools fail in one of two ways. Either the rules are wrong and someone ends up owing back wages with liquidated damages, or the math is wrong and the Tuesday crew is quietly subsidizing the Friday crew. Both are fixable. This covers the federal rules, the math that makes a pool fair and auditable, and how the money moves through your books, which is the part nobody writes about.</p>
+
+        <h2>The rules that apply everywhere</h2>
+        <p>The Fair Labor Standards Act governs tips federally; states can be stricter and often are. The federal floor:</p>
+        <ul>
+          <li><strong>Tips are the employee's property.</strong> The 2018 amendment to the FLSA made it explicit: an employer may not keep tips received by employees for any purpose, including letting managers or supervisors take a share, regardless of whether the employer takes a tip credit.</li>
+          <li><strong>Managers and supervisors are out.</strong> The Department of Labor uses the executive-exemption duties test to decide who's a manager: someone whose primary duty is management, who directs the work of two or more employees, and who has hiring and firing authority or meaningful input. Those people can't participate in a mandatory pool. They can keep tips a customer hands them directly for service they themselves provided, and that's it.</li>
+          <li><strong>Tip credit decides who else is in.</strong> If you take a tip credit (paying a tipped cash wage below the full minimum and counting tips toward the difference), the pool is limited to employees who customarily and regularly receive tips: servers, bartenders, bussers, runners. If you pay the full minimum wage with no tip credit, you can require a pool that includes back-of-house, like cooks and dishwashers. Either way, managers stay out.</li>
+          <li><strong>The pool must be paid out.</strong> No holding it as a reserve, no using it to cover walkouts or breakage. The DOL's position is that the full amount goes to eligible employees, generally no later than the regular payday for the period.</li>
+          <li><strong>Service charges are not tips.</strong> A mandatory 18% on parties of eight is revenue to the business, and when you pay it out to staff, it's wages, not tips. Different tax treatment, different reporting, and not part of the tip pool.</li>
+        </ul>
+        <p>State overlays matter. Several states prohibit tip credits altogether (Nevada is one, which makes the "no tip credit" rules the ones that apply here), and some prohibit deducting card processing fees from tips. Check your state before you set up anything.</p>
+
+        <h2>Card fees: what you can net out</h2>
+        <p>Federally, an employer may reduce card tips by the proportional cost of processing that tip. If the card processor charges 3% and a customer tips $20 on a card, the employer can pay out $19.40. Two guardrails: it has to be the actual processing cost on the tip, not a round number you picked, and the reduction can't drop a tipped employee below minimum wage. Some states prohibit the deduction entirely. If yours allows it, document the rate from the processor statement, apply it consistently, and show it on the pool sheet so it's visible to the staff.</p>
+
+        <h2>The math: hours or points</h2>
+        <p>Two methods cover almost every pool. Pick one, write it down, and apply it the same way every shift.</p>
+        <h3>By hours worked</h3>
+        <p>Each eligible employee's share equals their hours on the shift divided by total eligible hours, times the pool. Simple, defensible, and the right default when roles contribute similarly.</p>
+        <h3>By role points</h3>
+        <p>Each role gets a weight (server 1.0, bartender 1.0, busser 0.5, runner 0.5, say). An employee's share equals their hours times their role points, divided by total weighted hours, times the pool. This is how most full-service restaurants do it, because it recognizes that an hour of serving and an hour of bussing aren't the same contribution to the tip.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Worked example: $1,000 pool, points method</caption>
+          <thead><tr><th>Employee</th><th>Role</th><th>Hours</th><th>Points</th><th>Weighted hours</th><th>Share</th><th>Payout</th></tr></thead>
+          <tbody>
+            <tr><th>A</th><td>Server</td><td>6.0</td><td>1.0</td><td>6.00</td><td>6.00 / 17.50 = 34.29%</td><td>$342.86</td></tr>
+            <tr><th>B</th><td>Server</td><td>5.5</td><td>1.0</td><td>5.50</td><td>31.43%</td><td>$314.29</td></tr>
+            <tr><th>C</th><td>Bartender</td><td>4.0</td><td>1.0</td><td>4.00</td><td>22.86%</td><td>$228.57</td></tr>
+            <tr><th>D</th><td>Busser</td><td>4.0</td><td>0.5</td><td>2.00</td><td>11.43%</td><td>$114.29</td></tr>
+            <tr><th>Total</th><td></td><td>19.5</td><td></td><td>17.50</td><td>100.00%</td><td>$1,000.01</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>Notice the total: $1,000.01. Rounding each share to the cent produces a pool that doesn't add up, and over a year of shifts those pennies become a reconciliation problem and a credibility problem with staff. The fix is to compute every payout, round to the cent, then push the rounding difference to the largest share (or the last line, as long as it's consistent) so the payouts equal the pool exactly. Here, employee A gets $342.85. Build that into whatever sheet you use, because a pool that ties to the penny is a pool you can defend.</p>
+
+        <h2>How the money moves through the books</h2>
+        <p>This is the part that gets botched most often, because tips feel like they belong to the POS and payroll, not the general ledger. They belong to all three.</p>
+        <h3>Cash tips</h3>
+        <p>Cash tips left on the table and taken home that night never touch your bank account. They're still wages for tax purposes: employees who receive $20 or more in tips in a month must report them to you (IRS Form 4070 or your POS's tip declaration), and you withhold income tax and the employee's share of Social Security and Medicare on them from the employee's other wages, and pay the employer share. The ledger entry is only the tax, which comes through payroll like any other withholding.</p>
+        <h3>Card tips</h3>
+        <p>Card tips land in your bank account with the sale. They are not your revenue. The day they're collected:</p>
+        <pre><code>Dr  Cash (bank)                          1,020.00
+    Cr  Sales                                            ...
+    Cr  Sales tax payable                                ...
+    Cr  Tips payable (liability)                    1,020.00</code></pre>
+        <p>If you net processing fees where allowed, the reduction stays in the business as an offset to the processing expense, and Tips payable is credited for the net amount owed to staff. Then, when tips are paid out through payroll:</p>
+        <pre><code>Dr  Tips payable                         1,000.00
+    Cr  Cash (net pay to employees, via payroll)    1,000.00</code></pre>
+        <p>Running card tips through payroll rather than paying them out in cash from the drawer does three things: it gets the withholding right automatically, it puts the tips on the W-2 where they belong, and it leaves an audit trail from POS to pool sheet to paystub. Paying card tips out of the drawer nightly is common and is how tip liabilities end up stranded on the balance sheet for years.</p>
+        <h3>The reconciliation</h3>
+        <p>Tips payable should roll to zero (or to the current period's unpaid pool) at every payroll. If it's growing, tips are being collected and not paid out, which is the exact thing the FLSA prohibits. If it's negative, tips are being paid out that were never recorded as collected, which usually means the POS and the ledger disagree. Either way, it's a monthly reconciliation line, right next to sales tax, in the <a href="/guides/month-end-close-checklist/">close checklist</a>.</p>
+
+        <h2>The FICA tip credit</h2>
+        <p>If you're a food or beverage establishment, the employer share of Social Security and Medicare tax you pay on tips above the federal minimum wage threshold is available as an income tax credit under Section 45B (Form 8846). It's a real number, commonly several thousand dollars a year for a single full-service location, and it's only claimable if the tips are reported through payroll. Another reason to run card tips through the system instead of the drawer.</p>
+
+        <h2>The qualified tip deduction, and the new W-2 boxes</h2>
+        <p>The One Big Beautiful Bill Act created a federal deduction for qualified tips, and the final rules landed in 2026. It is worth understanding even though it is an employee deduction, because it changes what you have to put on a W-2.</p>
+        <p>The shape of it: a deduction of up to $25,000 per return, the same cap at any filing status, phasing out by $100 for every $1,000 of modified AGI above $150,000 single or $300,000 joint. It runs from 2025 through 2028 and is available whether or not the employee itemizes. It reduces federal income tax only. <strong>Tips are still subject to Social Security and Medicare, and the employee still has them withheld.</strong> Nothing about how you run the pool changes.</p>
+        <p>What changes is the W-2. Starting with 2026 earnings, employers report qualified cash tips in <strong>Box 12 using code TP</strong>, and the employee's <strong>Treasury Tipped Occupation Code in the new Box 14b</strong>. For 2025 there was transition relief for employers who left those off. There is no equivalent relief announced for 2026, so this is a real payroll setup task, not a wait-and-see.</p>
+        <p>Two things follow for the books. Your payroll system needs to flag which employees are in a listed tipped occupation and carry the occupation code, and your tip records need to distinguish tips earned doing that occupation's work from everything else.</p>
+        <h3>What qualifies, and what doesn't</h3>
+        <p>Qualifying: cash tips in the ordinary sense, which includes checks, credit cards, gift cards, cash-settled payment apps, and foreign currency. Voluntary tips the customer chose to leave. <strong>And tips received through a tip pool or tip-sharing arrangement, which is the whole subject of this guide.</strong> A pooled share is not disqualified by being pooled.</p>
+        <p>Not qualifying: mandatory service charges and automatic gratuities, which is the same line the FLSA draws and another reason to keep that distinction clean in the POS. Non-cash tips such as event tickets, meals, or digital assets. Tips for work outside a listed occupation, so a manager tipped for sorting out a complaint is not covered, which lines up with keeping managers out of the pool in the first place. And anything that looks like wages recharacterized as tips, which is judged on all the facts and presumed when the employer is the payor or the recipient owns 5% or more of the payor.</p>
+        <p>There is a published list of qualifying occupations and the rules tightened in 2026 over what people expected when the law passed. Confirm your employees' occupations against the current list with your payroll provider before year-end rather than after.</p>
+
+        <blockquote>
+          <p><strong>Three rules that keep you out of trouble:</strong> managers never touch the pool; the pool pays out in full, every period, through payroll; and the pool sheet ties to the penny. Everything else is a policy choice.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>Split the pool so it ties to the penny.</h3>
+          <p>The Tip Pool Calculator splits a pool by hours or role points, nets card fees where you allow it, and rounds so the payouts always equal the pool. One sheet per shift, an audit trail for every dollar.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="https://practicalcontroller.gumroad.com/l/tip-pool-calculator">Get the Tip Pool Calculator ($29)</a>
+            <a class="btn ghost" href="/templates/">Browse the templates</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Can managers or owners take part of a tip pool?</summary>
+            <div class="a"><p>No. Under the FLSA as amended in 2018, employers, managers, and supervisors may not keep any portion of employee tips, whether or not the employer takes a tip credit. A manager may keep only tips a customer gives them directly for service they personally provided.</p></div>
+          </details>
+          <details>
+            <summary>Can kitchen staff be included in a tip pool?</summary>
+            <div class="a"><p>Only if the employer pays the full minimum wage and takes no tip credit. Employers that take a tip credit must limit the pool to employees who customarily and regularly receive tips. States with no tip credit, like Nevada, fall under the first rule.</p></div>
+          </details>
+          <details>
+            <summary>Can an employer deduct credit card fees from tips?</summary>
+            <div class="a"><p>Federally, yes: the employer may reduce card tips by the actual proportional processing cost, as long as the employee still receives at least minimum wage. Several states prohibit the deduction. Document the actual rate and apply it consistently.</p></div>
+          </details>
+          <details>
+            <summary>How are tips recorded in the general ledger?</summary>
+            <div class="a"><p>Card tips are a liability (Tips payable) the day they're collected, not revenue. The liability is cleared when tips are paid out through payroll. Cash tips never hit the bank, but they're still reported wages, and payroll withholds the related taxes from other pay.</p></div>
+          </details>
+          <details>
+            <summary>Is a mandatory service charge a tip?</summary>
+            <div class="a"><p>No. A mandatory service charge or automatic gratuity is business revenue. When paid to staff it's regular wages, not tips, with different tax reporting, and it isn't part of the tip pool.</p></div>
+          </details>
+          <details>
+            <summary>How do I split a tip pool fairly?</summary>
+            <div class="a"><p>Use hours worked, or hours weighted by role points (for example, servers 1.0, bussers 0.5). Compute each share, round to the cent, then adjust one line so the payouts total exactly the pool. Write the method down and apply it the same way every shift.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance on tip pooling and payroll accounting, not legal, tax, or HR advice. Federal rules are summarized from the FLSA and Department of Labor guidance; state and local rules are frequently stricter. Qualified tip deduction figures and W-2 reporting reflect the final rules as of 2026 and the published occupation list changes; confirm the current year&rsquo;s treatment with your payroll provider and tax preparer. Confirm your setup with employment counsel and your payroll provider.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free download</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Practitioner guides on controller-grade books, the close, and cleaner reporting. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/tip-pooling-rules-math-and-payroll-entry -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for planning accounting work and software migrations, and is not accounting, tax, or legal advice. Inventory costing method changes in particular carry tax consequences &mdash; consult your tax preparer. Verify all dates and platform limits against Intuit's current documentation for your specific version. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

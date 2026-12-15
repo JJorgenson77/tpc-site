@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payroll liabilities reconciliation: why the balance never goes to zero, and how to fix it — The Practical Controller</title>
+<meta name="description" content="How to reconcile payroll liability accounts in QuickBooks at year-end: tie wages and taxes across the payroll register, the general ledger, and the 941s, find why the liability balance never clears, and the correcting entries for the usual causes.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/payroll-liabilities-reconciliation/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/payroll-liabilities-reconciliation/">
+<meta property="og:title" content="Payroll liabilities reconciliation: why the balance never goes to zero, and how to fix it">
+<meta property="og:description" content="Payroll liabilities should clear to roughly zero after every deposit. When they don&#x27;t, the balance is telling you something. The three-way tie-out, the usual causes, and the fixes.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Payroll liabilities reconciliation: why the balance never goes to zero, and how to fix it.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Payroll liabilities reconciliation: why the balance never goes to zero, and how to fix it",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Fractional CFO and Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/payroll-liabilities-reconciliation/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Payroll liabilities reconciliation",
+          "item": "https://thepracticalcontroller.com/guides/payroll-liabilities-reconciliation/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why doesn't my payroll liabilities account go to zero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It shouldn't go to zero; it should fall to the current period's unpaid taxes and withholdings. If it's larger than that, the usual causes are tax deposits coded to expense instead of the liability, duplicated payroll entries, or a provider's journal entries that don't match its actual remittances."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I reconcile payroll liabilities at year-end?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tie the payroll register to the general ledger by quarter, tie the general ledger to the four 941s and the 940, tie the 941s to the W-3, and roll the liability account forward from beginning balance through accruals and deposits to the ending balance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I just write off an old payroll liability balance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not without knowing what it is. A plug can hide an unpaid tax or an expense error. Trace it first; if part of it truly can't be identified after review, decide the treatment with your CPA and document it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where should payroll tax penalties be recorded?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "To a penalties expense account, not the payroll liability. Federal tax penalties generally aren't deductible, so keeping them separate also helps the tax return."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do the four 941s have to match the W-3?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Wages, federal withholding, Social Security, and Medicare on the W-3 should equal the sum of the year's four 941s. Mismatches commonly trigger IRS and SSA notices."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; For bookkeepers and controllers</div>
+    <h1>Payroll liabilities reconciliation: why the balance never goes to zero, and how to fix it</h1>
+    <p class="byline">By Jon Jorgenson, fractional CFO and controller &middot; Published December 16, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> Payroll liability accounts hold money you've withheld or owe but haven't paid yet, so after each tax deposit they should fall back to roughly the current period's accrual. A balance that grows, or never clears, means payments were coded to expense instead of the liability, a payroll was recorded twice, or a payroll provider's journal entries don't match what it actually remitted. Reconcile in three directions at year-end: payroll register to general ledger, general ledger to the four 941s and the 940, and the 941s to the W-3. Then clear the leftover with documented entries, not a plug.</p>
+        </div>
+
+
+        <p>Open almost any small-business balance sheet and look at payroll liabilities. There's a decent chance the number is too big, has been too big for years, and nobody can say why. It survives because it doesn't hurt anything day to day. It does hurt the balance sheet, though, and it's usually hiding an expense error on the P&amp;L, too.</p>
+
+        <h2>What should be in the account</h2>
+        <p>Payroll liabilities are amounts withheld from employees or owed by the employer that haven't been remitted yet. At any point, the balance should equal the taxes and withholdings from recent payrolls that aren't due yet.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>What a correct year-end balance looks like</caption>
+          <thead><tr><th>Liability</th><th>Should hold at Dec 31</th><th>Clears when</th></tr></thead>
+          <tbody>
+            <tr><th>Federal income tax withheld, Social Security, Medicare (employee and employer)</th><td>Unpaid amounts from the last deposit period</td><td>Next semiweekly or monthly deposit</td></tr>
+            <tr><th>FUTA</th><td>Q4 amount if over the $500 deposit threshold, otherwise the year's unpaid amount</td><td>January deposit or with the 940</td></tr>
+            <tr><th>State withholding and SUTA</th><td>The last period's unpaid amount</td><td>State deposit or quarterly return</td></tr>
+            <tr><th>401(k) deferrals, garnishments, insurance deductions</th><td>Withheld but not yet sent</td><td>Usually within days</td></tr>
+            <tr><th>Accrued wages (if you accrue them)</th><td>Wages earned in December, paid in January</td><td>Reversed in January</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>If the balance is a multiple of a single period's taxes, something upstream is wrong.</p>
+
+        <h2>The three-way tie-out</h2>
+        <p>At year-end, the same wage and tax numbers live in three places: the payroll provider's register, the general ledger, and the tax returns. They should agree.</p>
+        <ol class="steps">
+          <li><strong>Payroll register to general ledger.</strong> Total gross wages, employer taxes, and each withholding type for the year from the provider's annual summary, against the wage expense, payroll tax expense, and liability activity in the GL. Do it by quarter so a difference points at three months, not twelve.</li>
+          <li><strong>General ledger to the 941s and 940.</strong> Wages, Social Security wages, Medicare wages, and federal withholding per quarter against each filed 941. The four 941s should sum to the year. FUTA wages and tax against the 940.</li>
+          <li><strong>941s to the W-3.</strong> The four quarters' totals should equal the W-3 for wages, withholding, Social Security, and Medicare. A difference here gets an IRS notice, so it's worth finding before February 1.</li>
+        </ol>
+        <p>Then look at the liability itself: beginning balance, plus each payroll's accruals, minus each deposit, should equal the ending balance. Line up the deposits with the provider's tax payment history or EFTPS records.</p>
+
+        <h2>Why the balance won't clear: the usual causes</h2>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Symptom, cause, fix</caption>
+          <thead><tr><th>Symptom</th><th>Usual cause</th><th>Fix</th></tr></thead>
+          <tbody>
+            <tr><th>Liability grows every quarter; payroll tax expense looks high</th><td>Tax deposits downloaded from the bank feed and categorized to payroll tax expense instead of the liability</td><td>Reclass the deposits from expense to the liability</td></tr>
+            <tr><th>Liability grows; wage expense looks right</th><td>Third-party provider's journal entry records the accrual, but the bank withdrawal for taxes is matched to a different account</td><td>Map the tax impound withdrawal to the liability account</td></tr>
+            <tr><th>Gross wages in GL exceed the register</th><td>Net pay recorded twice: once by the provider's entry, once from the bank feed</td><td>Delete or void the duplicate; match bank feed lines to the existing entry</td></tr>
+            <tr><th>Negative liability balance</th><td>Payment recorded to the liability without the matching accrual (often a mid-year provider switch)</td><td>Book the missing payroll entries for the gap period</td></tr>
+            <tr><th>Small, stubborn balance</th><td>Rounding, a penalty or interest notice paid to the liability, or a prior-year leftover</td><td>Trace it; reclass penalties to expense; document prior-year amounts with the CPA</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>In QuickBooks Desktop with Intuit payroll, the most common cause is a liability check written with Write Checks instead of Pay Payroll Liabilities, which hits the account but doesn't clear the scheduled liability in the payroll module. In QuickBooks Online with an outside provider, it's almost always the bank feed: the tax withdrawal gets categorized as an expense because the rule says "IRS" means "taxes."</p>
+
+        <h2>A worked example</h2>
+        <p>A 14-person company shows $38,400 in federal payroll liabilities at December 31. Its December semiweekly deposits should leave about $6,100 unpaid (the last payroll of the year). The difference is $32,300.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Clearing the difference</caption>
+          <thead><tr><th>Found</th><th>Amount</th><th>Entry</th></tr></thead>
+          <tbody>
+            <tr><th>Q2 and Q3 deposits coded to Payroll Tax Expense by a bank rule</th><td>$29,850</td><td>Dr Payroll Liabilities, Cr Payroll Tax Expense</td></tr>
+            <tr><th>Failure-to-deposit penalty paid in August, coded to the liability</th><td>$410</td><td>Dr Penalties (nondeductible), Cr Payroll Liabilities</td></tr>
+            <tr><th>Prior-year balance carried since a provider change, documented with the CPA</th><td>$2,860</td><td>Dr Payroll Liabilities, Cr the account your CPA specifies after review</td></tr>
+            <tr><th>Balance after the three entries ($38,400 − $29,850 + $410 − $2,860)</th><td>$6,100</td><td>Matches the last December payroll, deposited in January. No entry</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>Notice what the first fix does to the P&amp;L: payroll tax expense was overstated by almost $30,000. That's a real profit error, and it's why a payroll liability reconciliation belongs in the close, not just in the "someday" pile. Also notice the penalty goes the other direction: paying it reduced the liability, which made the balance look better than it was.</p>
+
+        <h2>Year-end checklist</h2>
+        <ul class="checklist">
+          <li>Download the provider's annual payroll summary and the four 941s plus the 940</li>
+          <li>Tie register to GL by quarter: gross wages, employer taxes, each withholding</li>
+          <li>Tie GL to the 941s by quarter, then the 941s to the W-3</li>
+          <li>Roll the liability: beginning + accruals − deposits = ending</li>
+          <li>Fix bank rules that send tax withdrawals to expense</li>
+          <li>Book reclasses with a memo pointing to the support</li>
+          <li>Save the tie-out with the year-end file</li>
+        </ul>
+
+        <blockquote>
+          <p><strong>The rule:</strong> a payroll liability balance is a list of specific unpaid amounts. If you can't name them, it isn't a balance yet; it's a question.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>Make the liability tie-out part of every close.</h3>
+          <p>The Month-End Close System compares GL to source for every account that must tie, payroll and sales tax liabilities included, and returns Ties or a variance you can't miss.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="https://practicalcontroller.gumroad.com/l/month-end-close-system">Get the Month-End Close System ($49)</a>
+            <a class="btn ghost" href="/guides/sales-tax-payable-reconciliation/">Sales tax payable guide</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Why doesn't my payroll liabilities account go to zero?</summary>
+            <div class="a"><p>It shouldn't go to zero; it should fall to the current period's unpaid taxes and withholdings. If it's larger than that, the usual causes are tax deposits coded to expense instead of the liability, duplicated payroll entries, or a provider's journal entries that don't match its actual remittances.</p></div>
+          </details>
+          <details>
+            <summary>How do I reconcile payroll liabilities at year-end?</summary>
+            <div class="a"><p>Tie the payroll register to the general ledger by quarter, tie the general ledger to the four 941s and the 940, tie the 941s to the W-3, and roll the liability account forward from beginning balance through accruals and deposits to the ending balance.</p></div>
+          </details>
+          <details>
+            <summary>Can I just write off an old payroll liability balance?</summary>
+            <div class="a"><p>Not without knowing what it is. A plug can hide an unpaid tax or an expense error. Trace it first; if part of it truly can't be identified after review, decide the treatment with your CPA and document it.</p></div>
+          </details>
+          <details>
+            <summary>Where should payroll tax penalties be recorded?</summary>
+            <div class="a"><p>To a penalties expense account, not the payroll liability. Federal tax penalties generally aren't deductible, so keeping them separate also helps the tax return.</p></div>
+          </details>
+          <details>
+            <summary>Do the four 941s have to match the W-3?</summary>
+            <div class="a"><p>Yes. Wages, federal withholding, Social Security, and Medicare on the W-3 should equal the sum of the year's four 941s. Mismatches commonly trigger IRS and SSA notices.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance for bookkeepers and controllers, not tax, accounting, or legal advice. Deposit schedules and thresholds depend on your lookback period and state. Payroll provider workflows vary. The worked example is illustrative. Engagements are contracted through Northstar Rose, LLC.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free updates</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Plain-English guides on running the finances of a small business. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/payroll-liabilities-reconciliation -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by Jon Jorgenson, a working controller.<br>
+        Content here is general guidance for business owners and is not accounting, tax, legal, or investment advice. Consult your own professionals for advice specific to your situation. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks. Consulting engagements are contracted through Northstar Rose, LLC.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>
