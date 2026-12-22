@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Undeposited Funds in QuickBooks: what it&#x27;s for, why it fills up, and how to clear it — The Practical Controller</title>
+<meta name="description" content="What the Undeposited Funds account does in QuickBooks Desktop and Online, why payments pile up there (bank-feed deposits added instead of matched), what it does to revenue and cash, and a step-by-step cleanup, including the old balances nobody can match.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/undeposited-funds-explained/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/undeposited-funds-explained/">
+<meta property="og:title" content="Undeposited Funds in QuickBooks: what it&#x27;s for, why it fills up, and how to clear it">
+<meta property="og:description" content="Undeposited Funds should hold a few days of payments. When it holds months, revenue is usually double-counted. Why it happens, how to clear it, and how to keep it clean.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Undeposited Funds in QuickBooks: what it&#x27;s for, why it fills up, and how to clear it.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Undeposited Funds in QuickBooks: what it's for, why it fills up, and how to clear it",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Fractional CFO and Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/undeposited-funds-explained/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Undeposited Funds",
+          "item": "https://thepracticalcontroller.com/guides/undeposited-funds-explained/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Undeposited Funds in QuickBooks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A holding account for customer payments recorded but not yet deposited. When you record the bank deposit, you select the payments from Undeposited Funds so the QuickBooks deposit matches the bank statement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my Undeposited Funds balance so high?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually because bank-feed deposits were added as new income instead of matched to the payments already in Undeposited Funds. That leaves the payments stranded and counts the revenue twice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I clear old Undeposited Funds?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Match each stuck payment to its actual bank deposit and fix the duplicate deposit so it pulls from Undeposited Funds. Record processor fees on deposits. Review anything you can't match, especially from filed years, with your CPA before deleting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does clearing Undeposited Funds change my bank balance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Done correctly, no. It removes duplicate revenue and fixes the deposits' source, while the deposit amounts on the bank side stay the same. Re-check affected bank reconciliations afterward."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I handle credit card processor fees with Undeposited Funds?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Record the deposit with the gross payments selected from Undeposited Funds and a negative line for the processing fee coded to a fees expense account, so the deposit total matches the net amount the bank received."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; For bookkeepers and owners</div>
+    <h1>Undeposited Funds in QuickBooks: what it's for, why it fills up, and how to clear it</h1>
+    <p class="byline">By Jon Jorgenson, fractional CFO and controller &middot; Published December 23, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> Undeposited Funds is a holding account for customer payments you've recorded but haven't deposited yet. When you make the bank deposit in QuickBooks, you pull the payments out of Undeposited Funds and group them to match the bank. It should only ever hold a few days of payments. When it holds months, the usual cause is the bank feed: the deposit was added as new income instead of matched to the payments sitting in Undeposited Funds, so revenue is counted twice. Clear it by matching each stuck payment to its real deposit and deleting the duplicate income, oldest first, and stop the cause by always matching deposits to payments.</p>
+        </div>
+
+
+        <p>If there's one account that tells you how a QuickBooks file has been kept, it's Undeposited Funds. In a well-kept file it holds yesterday's checks. In a typical small-business file it holds tens of thousands of dollars of payments from last spring, and the P&amp;L shows revenue the business never had.</p>
+
+        <h2>What it's for</h2>
+        <p>Customers pay you one at a time. The bank shows deposits, often several payments combined. Undeposited Funds bridges the two: each payment you receive goes there first, and when you record the bank deposit, you select the payments that make it up. The deposit in QuickBooks then equals the deposit on the statement, which makes the <a href="/guides/bank-reconciliation-what-reconciled-means/">bank reconciliation</a> work.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>The intended flow</caption>
+          <thead><tr><th>Step</th><th>Entry</th><th>Effect</th></tr></thead>
+          <tbody>
+            <tr><th>Invoice the customer</th><td>Dr Accounts Receivable, Cr Revenue</td><td>Revenue recorded once</td></tr>
+            <tr><th>Receive payment</th><td>Dr Undeposited Funds, Cr Accounts Receivable</td><td>Invoice marked paid</td></tr>
+            <tr><th>Record the bank deposit</th><td>Dr Checking, Cr Undeposited Funds</td><td>Payments grouped to match the bank</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>Sales receipts (point-of-sale, paid-at-the-time sales) follow the same path: they land in Undeposited Funds and get pulled into a deposit.</p>
+
+        <h2>Why it fills up</h2>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Causes and what they do to the books</caption>
+          <thead><tr><th>Cause</th><th>What happened</th><th>Effect</th></tr></thead>
+          <tbody>
+            <tr><th>Bank-feed deposit added instead of matched</th><td>The bank line was categorized to Sales or Revenue, creating a new deposit; the payment stayed in Undeposited Funds</td><td>Revenue counted twice; Undeposited Funds and the P&amp;L both overstated</td></tr>
+            <tr><th>Deposit recorded directly to income</th><td>Someone entered a deposit to the revenue account without selecting the payments</td><td>Same double-count</td></tr>
+            <tr><th>Card processor deposits net of fees</th><td>The bank shows $9,710 but the payments total $10,000; nobody records the $290 fee, so the deposit never matches</td><td>Payments stranded; fees missing from expenses</td></tr>
+            <tr><th>Deposits never recorded at all</th><td>Payments received; the bank deposit simply never entered</td><td>Cash understated; Undeposited Funds overstated</td></tr>
+            <tr><th>Payments that were never real</th><td>Payments recorded to close invoices that were actually written off or credited</td><td>Undeposited Funds holding cash that doesn't exist</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>The first cause is by far the most common in QuickBooks Online, because the bank feed makes "Add" and "Match" sit side by side and Add is one click faster.</p>
+
+        <h2>The cleanup, step by step</h2>
+        <ol class="steps">
+          <li><strong>Run the Undeposited Funds detail report</strong> (or open the Make Deposits / bank deposit screen) and export the list of payments sitting there, with dates and amounts.</li>
+          <li><strong>Find each payment's real deposit</strong> on the bank statement. Usually it's there, recorded as a separate deposit to an income account.</li>
+          <li><strong>Fix the pair:</strong> delete or edit the duplicate deposit so it pulls the payment from Undeposited Funds instead of hitting income. Revenue drops by the duplicate; the bank balance doesn't change.</li>
+          <li><strong>Handle processor deposits:</strong> record the deposit with the payments plus a negative line for the fee, so the total matches the bank.</li>
+          <li><strong>Work oldest first, in reconciled periods carefully:</strong> changing a deposit that cleared in a reconciled month can break that reconciliation. Keep the same date and amount on the bank side, and re-check the reconciliation after.</li>
+          <li><strong>Decide what's left with your CPA:</strong> old payments you can't match to any deposit may be duplicates of revenue in a filed year. Clearing them may need a prior-period entry, not a delete.</li>
+        </ol>
+
+        <h2>A worked example</h2>
+        <p>A service company shows $47,300 in Undeposited Funds at year-end. Matching against the bank finds: $41,800 of payments whose deposits were added from the bank feed to Sales (revenue double-counted), $3,650 of card payments stranded because fees were never recorded ($112 of fees), and $1,850 of payments from two years ago that match nothing. After the cleanup, revenue for the year drops by $41,800, fees expense rises by $112, and the $1,850 is reviewed with the CPA as a prior-year item. The cash balance never moved. The P&amp;L did, a lot.</p>
+
+        <h2>Keeping it clean</h2>
+        <ul class="checklist">
+          <li>Always Match bank-feed deposits to existing payments; never Add them to income</li>
+          <li>Record processor fees on the deposit so it totals to the bank</li>
+          <li>Review Undeposited Funds at every month-end close; it should hold only the last few days</li>
+          <li>If you use QuickBooks Payments, let it record deposits automatically, then confirm they matched</li>
+        </ul>
+
+        <blockquote>
+          <p><strong>The rule:</strong> Undeposited Funds is a waiting room, not a parking lot. If anything has been there longer than a week, it's probably been counted twice.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>Converting to Online with a full Undeposited Funds account?</h3>
+          <p>Clear it in Desktop first: a stuck balance converts as-is and is harder to unwind in Online. The Pre-Migration Prep Kit adds a weighted readiness score, a 19-step punch list, and a baseline tie-out for after the move.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="https://practicalcontroller.gumroad.com/l/pre-migration-prep-kit">Get the Pre-Migration Prep Kit ($39)</a>
+            <a class="btn ghost" href="/guides/pre-migration-cleanup-checklist-quickbooks/">Pre-migration cleanup list</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>What is Undeposited Funds in QuickBooks?</summary>
+            <div class="a"><p>A holding account for customer payments recorded but not yet deposited. When you record the bank deposit, you select the payments from Undeposited Funds so the QuickBooks deposit matches the bank statement.</p></div>
+          </details>
+          <details>
+            <summary>Why is my Undeposited Funds balance so high?</summary>
+            <div class="a"><p>Usually because bank-feed deposits were added as new income instead of matched to the payments already in Undeposited Funds. That leaves the payments stranded and counts the revenue twice.</p></div>
+          </details>
+          <details>
+            <summary>How do I clear old Undeposited Funds?</summary>
+            <div class="a"><p>Match each stuck payment to its actual bank deposit and fix the duplicate deposit so it pulls from Undeposited Funds. Record processor fees on deposits. Review anything you can't match, especially from filed years, with your CPA before deleting.</p></div>
+          </details>
+          <details>
+            <summary>Does clearing Undeposited Funds change my bank balance?</summary>
+            <div class="a"><p>Done correctly, no. It removes duplicate revenue and fixes the deposits' source, while the deposit amounts on the bank side stay the same. Re-check affected bank reconciliations afterward.</p></div>
+          </details>
+          <details>
+            <summary>How do I handle credit card processor fees with Undeposited Funds?</summary>
+            <div class="a"><p>Record the deposit with the gross payments selected from Undeposited Funds and a negative line for the processing fee coded to a fees expense account, so the deposit total matches the net amount the bank received.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance for bookkeepers and owners, not accounting or tax advice. Changes to filed periods should be reviewed with your CPA. The worked example is illustrative. Menu and report names reflect QuickBooks as of the publish date. Not affiliated with Intuit. Engagements are contracted through Northstar Rose, LLC.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free updates</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Plain-English guides on running the finances of a small business. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/undeposited-funds-explained -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by a working controller.<br>
+        Content here is general guidance for business owners and is not accounting, tax, legal, or investment advice. Consult your own professionals for advice specific to your situation. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks. Consulting engagements are contracted through Northstar Rose, LLC.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What &quot;reconciled&quot; actually means: bank reconciliation done right — The Practical Controller</title>
+<meta name="description" content="What a real bank reconciliation proves, and what clicking Reconcile in QuickBooks doesn&#x27;t: the ending-balance tie, stale uncleared items, the difference that gets forced, reconciling-item review, and a monthly routine for bank and credit card accounts.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/bank-reconciliation-what-reconciled-means/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/bank-reconciliation-what-reconciled-means/">
+<meta property="og:title" content="What &quot;reconciled&quot; actually means: bank reconciliation done right">
+<meta property="og:description" content="A green checkmark in QuickBooks isn&#x27;t a reconciliation. What a real one proves, the uncleared items that hide errors, the forced differences that create them, and a routine that holds up.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What &quot;reconciled&quot; actually means: bank reconciliation done right.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "What \"reconciled\" actually means: bank reconciliation done right",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Fractional CFO and Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/bank-reconciliation-what-reconciled-means/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Bank reconciliation",
+          "item": "https://thepracticalcontroller.com/guides/bank-reconciliation-what-reconciled-means/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does it mean when a bank account is reconciled?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The book balance equals the bank statement balance after adjusting for specific, recent timing items (deposits in transit and outstanding checks), with no forced adjustments. Every reconciling item should be identifiable and expected to clear soon."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my QuickBooks beginning balance different from the bank statement?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually because a transaction from a previously reconciled month was edited, deleted, or un-cleared. Use the previous reconciliation discrepancy report in Desktop or the reconciliation history and audit log in Online to find it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it OK to let QuickBooks make a reconciliation adjustment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, except for a trivial amount you've documented. An adjustment hides the error rather than fixing it, and the hidden error usually grows. Find the difference instead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I do with old outstanding checks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Contact the payee. Void and reissue lost checks. Checks that are truly abandoned may need to be reported under your state's unclaimed property rules rather than simply voided."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should I reconcile bank and credit card accounts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Monthly, for every account with an outside statement, within the first week or two after month-end. Waiting longer makes differences much harder to find."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; For bookkeepers and owners</div>
+    <h1>What &quot;reconciled&quot; actually means: bank reconciliation done right</h1>
+    <p class="byline">By Jon Jorgenson, fractional CFO and controller &middot; Published December 23, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> A bank reconciliation proves that the cash balance in your books equals the bank's balance, adjusted only for specific, explainable timing items: deposits in transit and checks that haven't cleared. QuickBooks will let you finish a reconciliation that doesn't actually prove that, by forcing a difference or by leaving uncleared items that will never clear. A real reconciliation has a zero difference without adjustment, a short list of uncleared items that are all recent, and a reviewer who looked at that list. Reconcile every bank and card account monthly, save the report, and investigate anything uncleared for more than 60 days.</p>
+        </div>
+
+
+        <p>"Are the books reconciled?" "Yes." It's the most common exchange in small-business accounting and one of the least reliable. Often it means someone opened the reconcile screen, checked boxes until the difference showed zero, and clicked Finish. That produces a report. It doesn't always produce a reconciliation.</p>
+
+        <h2>What a reconciliation proves</h2>
+        <p>A bank reconciliation is a proof with one equation:</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>The reconciliation, month-end</caption>
+          <thead><tr><th>Line</th><th>Example</th></tr></thead>
+          <tbody>
+            <tr><th>Balance per bank statement, Dec 31</th><td>$184,220</td></tr>
+            <tr><th>+ Deposits in transit (recorded in books, not yet on statement)</th><td>$12,400</td></tr>
+            <tr><th>− Outstanding checks and payments (recorded, not yet cleared)</th><td>($18,615)</td></tr>
+            <tr><th>= Adjusted bank balance</th><td>$178,005</td></tr>
+            <tr><th>Balance per books (general ledger), Dec 31</th><td>$178,005</td></tr>
+            <tr><th>Difference</th><td>$0</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>The proof only works if every reconciling item is real: a specific deposit or check, recent, that will clear in the next statement or two. That's the part software can't check for you.</p>
+
+        <h2>Four ways a "reconciled" account is wrong</h2>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>What hides behind a finished reconciliation</caption>
+          <thead><tr><th>Problem</th><th>How it happens</th><th>How to spot it</th></tr></thead>
+          <tbody>
+            <tr><th>Forced difference</th><td>The reconciler accepts an adjustment to make the difference zero. QuickBooks posts it to a reconciliation discrepancy or adjustment account</td><td>Any balance in Reconciliation Discrepancies or an "adjustment" expense line; a reconciliation report showing an adjustment</td></tr>
+            <tr><th>Stale uncleared items</th><td>Duplicate entries or voided checks left uncleared so the math works</td><td>Uncleared items older than 60–90 days</td></tr>
+            <tr><th>Cleared the wrong item</th><td>A $1,200 deposit checked off against a different $1,200 deposit</td><td>Dates far apart; a "new" uncleared item that matches an old cleared one</td></tr>
+            <tr><th>Prior reconciliation changed</th><td>Someone edited or deleted a cleared transaction in a closed month</td><td>Beginning balance on the reconcile screen doesn't match last month's statement ending balance</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>The fourth one is the most dangerous, because every later reconciliation inherits it. In QuickBooks Desktop, the Previous Reconciliation discrepancy report shows changes to cleared transactions; in QuickBooks Online, the reconciliation history and the audit log show the same thing. A <a href="/guides/quickbooks-closing-date-lock-the-year/">closing date</a> prevents most of it.</p>
+
+        <h2>The stale-item review</h2>
+        <p>Print the uncleared items list and sort by date. Anything older than 60 days gets an answer:</p>
+        <ul>
+          <li><strong>Old outstanding check:</strong> call the payee. If it was lost, void and reissue. If it's truly abandoned, your state's unclaimed property rules may require you to report it, not just void it.</li>
+          <li><strong>Old deposit in transit:</strong> it almost never is. It's usually a duplicate of a deposit that cleared under a different entry, often a bank-feed import plus a manual entry. Delete or void the duplicate.</li>
+          <li><strong>Old uncleared bank-feed transaction:</strong> often a transfer recorded on both accounts, once from each feed.</li>
+        </ul>
+        <p>A clean account has a short uncleared list, all from the last couple of weeks.</p>
+
+        <h2>Credit cards, loans, and clearing accounts too</h2>
+        <p>Every account with a statement from someone else should be reconciled monthly: credit cards, lines of credit, merchant processors, and payroll clearing accounts. Loans don't use the reconcile screen the same way, but the balance should tie to the lender's statement every month; see <a href="/guides/loan-payable-reconciliation/">loan reconciliation</a>. Undeposited Funds isn't reconciled to a statement, but it should only hold payments received in the last few days; see <a href="/guides/undeposited-funds-explained/">Undeposited Funds explained</a>.</p>
+
+        <h2>A monthly routine</h2>
+        <ol class="steps">
+          <li><strong>Download statements</strong> for every bank, card, and processor account on the first business day.</li>
+          <li><strong>Finish the month's entry</strong>: bank feed categorized, deposits matched to payments, transfers matched.</li>
+          <li><strong>Reconcile each account</strong> to the statement ending balance. Confirm the beginning balance matches last month's ending balance first.</li>
+          <li><strong>Review uncleared items</strong>; fix anything over 60 days.</li>
+          <li><strong>Never force a difference.</strong> If it won't tie, stop and find it: compare the statement line by line for the amount, half the amount (a transposed debit and credit), or a number divisible by 9 (a transposition).</li>
+          <li><strong>Save the reconciliation report</strong> and statement together, and have someone other than the preparer glance at the uncleared list.</li>
+        </ol>
+
+        <blockquote>
+          <p><strong>The rule:</strong> reconciled means zero difference, no adjustments, and an uncleared list you can explain item by item. Anything less is a report, not a reconciliation.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>Reconciliations that return a verdict.</h3>
+          <p>The Month-End Close System compares the GL to the statement for every account that must tie and returns Ties or a variance, with the uncleared-item review built into the checklist.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="https://practicalcontroller.gumroad.com/l/month-end-close-system">Get the Month-End Close System ($49)</a>
+            <a class="btn ghost" href="/guides/month-end-close-checklist/">Month-end close checklist</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>What does it mean when a bank account is reconciled?</summary>
+            <div class="a"><p>The book balance equals the bank statement balance after adjusting for specific, recent timing items (deposits in transit and outstanding checks), with no forced adjustments. Every reconciling item should be identifiable and expected to clear soon.</p></div>
+          </details>
+          <details>
+            <summary>Why is my QuickBooks beginning balance different from the bank statement?</summary>
+            <div class="a"><p>Usually because a transaction from a previously reconciled month was edited, deleted, or un-cleared. Use the previous reconciliation discrepancy report in Desktop or the reconciliation history and audit log in Online to find it.</p></div>
+          </details>
+          <details>
+            <summary>Is it OK to let QuickBooks make a reconciliation adjustment?</summary>
+            <div class="a"><p>No, except for a trivial amount you've documented. An adjustment hides the error rather than fixing it, and the hidden error usually grows. Find the difference instead.</p></div>
+          </details>
+          <details>
+            <summary>What should I do with old outstanding checks?</summary>
+            <div class="a"><p>Contact the payee. Void and reissue lost checks. Checks that are truly abandoned may need to be reported under your state's unclaimed property rules rather than simply voided.</p></div>
+          </details>
+          <details>
+            <summary>How often should I reconcile bank and credit card accounts?</summary>
+            <div class="a"><p>Monthly, for every account with an outside statement, within the first week or two after month-end. Waiting longer makes differences much harder to find.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance for bookkeepers and owners, not accounting or legal advice. Unclaimed property rules vary by state. Menu and report names reflect QuickBooks as of the publish date. Not affiliated with Intuit. Engagements are contracted through Northstar Rose, LLC.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free updates</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Plain-English guides on running the finances of a small business. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/bank-reconciliation-what-reconciled-means -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by a working controller.<br>
+        Content here is general guidance for business owners and is not accounting, tax, legal, or investment advice. Consult your own professionals for advice specific to your situation. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks. Consulting engagements are contracted through Northstar Rose, LLC.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

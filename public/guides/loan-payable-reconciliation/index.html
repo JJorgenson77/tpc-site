@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loan reconciliation: when the balance in QuickBooks doesn&#x27;t match the lender — The Practical Controller</title>
+<meta name="description" content="How to reconcile loans payable and lines of credit in QuickBooks: split payments into principal, interest, and escrow from the lender&#x27;s statement, roll the balance forward, fix the common causes of drift (whole payments expensed, payments booked to principal only, missing new advances, fees), and keep a current/long-term split.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/loan-payable-reconciliation/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/loan-payable-reconciliation/">
+<meta property="og:title" content="Loan reconciliation: when the balance in QuickBooks doesn&#x27;t match the lender">
+<meta property="og:description" content="The loan balance on most small-business balance sheets is wrong, and the interest expense on the P&amp;L is wrong with it. The roll-forward, the usual causes, a worked fix, and the monthly habit.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Loan reconciliation: when the balance in QuickBooks doesn&#x27;t match the lender.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Loan reconciliation: when the balance in QuickBooks doesn't match the lender",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Fractional CFO and Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/loan-payable-reconciliation/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Loan reconciliation",
+          "item": "https://thepracticalcontroller.com/guides/loan-payable-reconciliation/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I reconcile a loan in QuickBooks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Roll the balance forward with the lender's statement: beginning balance plus new advances minus principal paid should equal the statement's ending balance. Book interest from the statement and correct any difference with an entry supported by the lender's records."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I record a loan payment with principal and interest?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Split the payment: principal reduces the loan liability, interest goes to interest expense, and any escrow goes to an escrow asset. Use the lender's statement or amortization schedule for the amounts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why doesn't my loan balance match the bank?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually because payments were booked entirely to principal or entirely to expense, escrow was mixed into the loan, new draws weren't recorded, or a refinance or payoff wasn't recorded against the old loan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the current portion of long-term debt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The principal due within the next twelve months. It's reported as a current liability, with the rest as long-term. Lenders use the split to evaluate liquidity."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to document a loan from the owner to the business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A written note, an interest rate, and a payment history help support it as debt rather than an equity contribution, which matters to your CPA, lenders, and any future buyer."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; For bookkeepers and controllers</div>
+    <h1>Loan reconciliation: when the balance in QuickBooks doesn't match the lender</h1>
+    <p class="byline">By Jon Jorgenson, fractional CFO and controller &middot; Published December 23, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> Every loan balance in your books should match the lender's statement at month-end. Most don't, because payments were booked as one amount instead of split into principal, interest, and escrow, or because new advances, fees, and payoffs never got recorded. Reconcile by rolling the balance forward with the lender's numbers: beginning balance, plus advances, minus principal paid, equals ending balance. Book interest from the statement, not from a guess. Split the balance into current and long-term portions at year-end, and set up a recurring entry or bank rule that splits each payment correctly going forward.</p>
+        </div>
+
+
+        <p>Loans are the account bookkeepers reconcile least, because they don't show up on the reconcile screen the way a bank account does. So the errors pile up quietly. A balance sheet that still shows a loan paid off two years ago. Interest expense that's double what the lender charged. A line of credit with a balance that's never been compared to a statement. Each one is easy to fix and easy to prevent.</p>
+
+        <h2>The roll-forward</h2>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Equipment loan, one year</caption>
+          <thead><tr><th>Line</th><th>Lender statement</th><th>Books (before fix)</th></tr></thead>
+          <tbody>
+            <tr><th>Beginning balance, Jan 1</th><td>$148,000</td><td>$148,000</td></tr>
+            <tr><th>+ New advances</th><td>$0</td><td>$0</td></tr>
+            <tr><th>− Principal paid (12 payments)</th><td>($34,620)</td><td>($46,560)</td></tr>
+            <tr><th>Ending balance, Dec 31</th><td>$113,380</td><td>$101,440</td></tr>
+            <tr><th>Interest paid for the year</th><td>$11,940</td><td>$0</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>The books applied every $3,880 payment entirely to principal. The loan is understated by $11,940 and interest expense is missing the same amount, which means profit is overstated by $11,940. The fix is one entry (Dr Interest Expense, Cr Loan Payable, $11,940) and a better habit going forward.</p>
+
+        <h2>Common causes of drift</h2>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Symptom, cause, fix</caption>
+          <thead><tr><th>Symptom</th><th>Cause</th><th>Fix</th></tr></thead>
+          <tbody>
+            <tr><th>Books lower than the lender; no interest expense</th><td>Whole payment applied to principal</td><td>Reclass interest from the loan to interest expense</td></tr>
+            <tr><th>Books higher than the lender; interest expense too high</th><td>Whole payment expensed as interest (or as "loan payment" expense)</td><td>Reclass principal from expense to the loan</td></tr>
+            <tr><th>Mortgage balance off by escrow amounts</th><td>Escrow for taxes and insurance booked to the loan</td><td>Set up an escrow asset; clear it when the lender pays taxes and insurance</td></tr>
+            <tr><th>Line of credit balance wrong</th><td>Draws deposited to the bank but recorded as revenue or a transfer to nowhere</td><td>Record draws as increases to the line</td></tr>
+            <tr><th>Loan still on the books after payoff</th><td>Refinance or payoff recorded as an expense or a transfer from the new loan with no entry for the old</td><td>Record the payoff against the old loan; book the new loan at its full amount, fees separately</td></tr>
+            <tr><th>Small persistent difference</th><td>Late fees, origination fees, or a missed payment</td><td>Book fees to expense or amortize loan costs per your CPA</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h2>Booking payments correctly</h2>
+        <p>Each payment splits three ways, using the lender's statement or amortization schedule:</p>
+        <ul>
+          <li><strong>Principal:</strong> reduces Loan Payable</li>
+          <li><strong>Interest:</strong> Interest Expense (on a rental property, mortgage interest on Schedule E)</li>
+          <li><strong>Escrow</strong> (mortgages): Escrow asset until the lender pays the taxes and insurance</li>
+        </ul>
+        <p>Interest changes every payment on an amortizing loan, so a fixed bank rule can't split it exactly. Two good options: enter each payment as a split transaction from the statement, or book the full payment to the loan all year and make one entry at month-end moving the interest from the statement to expense. The second is faster and ties out just as well if it's done every month.</p>
+        <p>For a line of credit, record each draw and repayment against the line, and book interest from the monthly statement. The balance should match the statement every month.</p>
+
+        <h2>Current vs. long-term at year-end</h2>
+        <p>The principal due in the next twelve months is a current liability; the rest is long-term. Lenders look at this split closely, because it drives the current ratio and debt service coverage. Use the amortization schedule to find the next twelve months of principal, and either keep two accounts or make a year-end reclass entry. Your <a href="/guides/how-to-get-loan-ready-small-business/">loan-ready</a> package will thank you.</p>
+
+        <h2>Related-party and owner loans</h2>
+        <p>Money the owner lent the business, or the business lent the owner, needs the same discipline: a written note, an interest rate, a payment history, and a balance that someone can explain. Undocumented "loans" from shareholders are one of the first things a CPA or buyer will question, and they're the source of many messy equity sections; see <a href="/guides/multi-entity-accounting/">multi-entity accounting</a> for the intercompany version.</p>
+
+        <h2>Monthly checklist</h2>
+        <ul class="checklist">
+          <li>Download every loan and line statement</li>
+          <li>Tie the ending principal balance to the books</li>
+          <li>Book interest from the statement</li>
+          <li>Record any new draws, fees, or escrow disbursements</li>
+          <li>At year-end, split current and long-term and file Form 1098s with the CPA package</li>
+        </ul>
+
+        <blockquote>
+          <p><strong>The rule:</strong> the lender's statement is the source of truth for the balance. If the books disagree, the books are wrong, and so is the interest on your P&amp;L.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>Tie loans into the monthly close.</h3>
+          <p>The Month-End Close System puts every loan and line on the list of accounts that must tie to an outside statement, with a Ties or variance result each month.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="https://practicalcontroller.gumroad.com/l/month-end-close-system">Get the Month-End Close System ($49)</a>
+            <a class="btn ghost" href="/guides/bank-reconciliation-what-reconciled-means/">Bank reconciliation guide</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>How do I reconcile a loan in QuickBooks?</summary>
+            <div class="a"><p>Roll the balance forward with the lender's statement: beginning balance plus new advances minus principal paid should equal the statement's ending balance. Book interest from the statement and correct any difference with an entry supported by the lender's records.</p></div>
+          </details>
+          <details>
+            <summary>How do I record a loan payment with principal and interest?</summary>
+            <div class="a"><p>Split the payment: principal reduces the loan liability, interest goes to interest expense, and any escrow goes to an escrow asset. Use the lender's statement or amortization schedule for the amounts.</p></div>
+          </details>
+          <details>
+            <summary>Why doesn't my loan balance match the bank?</summary>
+            <div class="a"><p>Usually because payments were booked entirely to principal or entirely to expense, escrow was mixed into the loan, new draws weren't recorded, or a refinance or payoff wasn't recorded against the old loan.</p></div>
+          </details>
+          <details>
+            <summary>What is the current portion of long-term debt?</summary>
+            <div class="a"><p>The principal due within the next twelve months. It's reported as a current liability, with the rest as long-term. Lenders use the split to evaluate liquidity.</p></div>
+          </details>
+          <details>
+            <summary>Do I need to document a loan from the owner to the business?</summary>
+            <div class="a"><p>Yes. A written note, an interest rate, and a payment history help support it as debt rather than an equity contribution, which matters to your CPA, lenders, and any future buyer.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance for bookkeepers and controllers, not accounting, tax, or legal advice. Loan cost amortization, related-party interest, and debt classification should be confirmed with your CPA. The worked example is illustrative. Engagements are contracted through Northstar Rose, LLC.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free updates</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Plain-English guides on running the finances of a small business. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/loan-payable-reconciliation -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by a working controller.<br>
+        Content here is general guidance for business owners and is not accounting, tax, legal, or investment advice. Consult your own professionals for advice specific to your situation. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks. Consulting engagements are contracted through Northstar Rose, LLC.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

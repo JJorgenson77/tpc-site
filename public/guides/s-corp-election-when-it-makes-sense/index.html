@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The S-corp election: when it actually saves money, and what it costs to run — The Practical Controller</title>
+<meta name="description" content="When an S-corporation election makes sense for an LLC or sole proprietor: how the payroll tax savings work, reasonable salary, a worked comparison at $150,000 of profit, the real costs (payroll, a separate return, state fees), the March 15 deadline, and the signs it&#x27;s too early.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/s-corp-election-when-it-makes-sense/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/s-corp-election-when-it-makes-sense/">
+<meta property="og:title" content="The S-corp election: when it actually saves money, and what it costs to run">
+<meta property="og:description" content="An S-corp saves self-employment tax on profit above a reasonable salary, and costs money and discipline to run. A worked comparison, the break-even, the deadline, and when to wait.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The S-corp election: when it actually saves money, and what it costs to run.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "The S-corp election: when it actually saves money, and what it costs to run",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Fractional CFO and Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/s-corp-election-when-it-makes-sense/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "S-corp election",
+          "item": "https://thepracticalcontroller.com/guides/s-corp-election-when-it-makes-sense/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "When does an S-corp election make sense?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When steady profit is well above a reasonable salary for the owner's work, so the payroll tax saved on distributions exceeds the added costs of payroll, a separate return, and state fees. Many owners find that point somewhere around $80,000 to $100,000 of profit or more, but it varies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the deadline to elect S-corp status for 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a calendar-year business, Form 2553 is due by March 15, 2027 to take effect for 2027. It can also be filed during the prior year. Late-election relief exists in some cases but shouldn't be the plan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a reasonable salary for an S-corp owner?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "What the business would have to pay someone else to perform the owner's duties, supported by evidence such as industry salary data, hours, and responsibilities. Too low a salary risks recharacterization of distributions as wages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does an S-corp reduce income tax?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not much directly. The main savings is payroll tax on distributions above a reasonable salary. The owner's W-2 salary can also reduce the qualified business income deduction, which should be modeled with your CPA."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an LLC be taxed as an S-corp?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. An eligible LLC can elect S-corporation tax treatment by filing Form 2553 (and, where needed, the entity classification election), while remaining an LLC under state law."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; For business owners</div>
+    <h1>The S-corp election: when it actually saves money, and what it costs to run</h1>
+    <p class="byline">By Jon Jorgenson, fractional CFO and controller &middot; Published December 23, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> An S-corp election lets an owner split profit into a reasonable W-2 salary (subject to payroll tax) and distributions (not subject to payroll tax), which can save thousands a year once profit is well above what a reasonable salary for the work would be. It also adds payroll, a separate business return, often state fees, and the risk of an IRS challenge if the salary is too low. A common rule of thumb is that it starts to pay once steady profit is somewhere around $80,000 to $100,000 or more, but the real answer depends on your salary, state, and the QBI deduction. For a calendar-year business, Form 2553 is due by March 15, 2027 to take effect for 2027.</p>
+        </div>
+
+
+        <p>Somewhere around the second profitable year, every LLC owner hears it: "You should be an S-corp." Sometimes that's right. Sometimes it's advice that saves $3,000 in tax and costs $4,000 in payroll fees, tax prep, and state charges, plus a salary the owner didn't want to take. The election is a tool with a break-even point, and it's worth knowing where yours is before March.</p>
+
+        <h2>How the savings work</h2>
+        <p>A sole proprietor or single-member LLC pays self-employment tax (15.3% up to the Social Security wage base, 2.9% Medicare above it) on essentially all profit. An S-corp owner who works in the business must take a <strong>reasonable salary</strong> through payroll, which carries the same payroll taxes. Profit above the salary can come out as distributions, which don't. The savings is the payroll tax on the distributions.</p>
+        <p>The S-corp doesn't change income tax much. It changes payroll tax, and only on the profit above a defensible salary.</p>
+
+        <h2>A worked comparison</h2>
+        <p>A consultant with $150,000 of steady net profit. A reasonable salary for the work, based on what the business would pay someone else to do it, is $70,000.</p>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>Payroll tax, single-member LLC vs. S-corp (illustrative)</caption>
+          <thead><tr><th>Line</th><th>LLC taxed as sole proprietor</th><th>LLC taxed as S-corp</th></tr></thead>
+          <tbody>
+            <tr><th>Profit before owner pay</th><td>$150,000</td><td>$150,000</td></tr>
+            <tr><th>Subject to payroll / self-employment tax</th><td>$138,525 (92.35% of profit)</td><td>$70,000 salary</td></tr>
+            <tr><th>Payroll or SE tax at 15.3%</th><td>~$21,200</td><td>~$10,700</td></tr>
+            <tr><th>Gross payroll tax savings</th><td></td><td>~$10,500</td></tr>
+            <tr><th>Added costs: payroll service, 1120-S return, state fees</th><td></td><td>~($3,000–$4,500)</td></tr>
+            <tr><th>Net savings before QBI effects</th><td></td><td>~$6,000–$7,500</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>Two cautions on that number. First, the salary reduces the qualified business income deduction base, which can give back some of the savings; your CPA should model both together. Second, the savings scale with the gap between profit and salary. At $70,000 of profit and a $55,000 salary, the gross savings is about $1,500, and costs can eat all of it.</p>
+
+        <h2>The real costs</h2>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>What an S-corp adds</caption>
+          <thead><tr><th>Cost</th><th>Typical range</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><th>Payroll service</th><td>$500–$1,500 a year</td><td>Required: the salary must run through real payroll with withholding and filings</td></tr>
+            <tr><th>Separate business return (Form 1120-S) and K-1</th><td>$1,000–$3,000 more than a Schedule C</td><td>Plus the state return where applicable</td></tr>
+            <tr><th>State taxes and fees</th><td>$0 to significant</td><td>Some states tax S-corps at the entity level or charge minimum fees</td></tr>
+            <tr><th>State unemployment and workers' comp on the owner's wages</th><td>Varies</td><td>Depends on state rules for corporate officers</td></tr>
+            <tr><th>Discipline</th><td>Your time</td><td>Owner salary on schedule, distributions proportional to ownership, books that separate the two</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h2>Reasonable salary is the whole game</h2>
+        <p>The IRS can recharacterize distributions as wages if the salary is unreasonably low, which brings back the payroll tax plus penalties. "Reasonable" means what you'd have to pay someone to do what you do in the business, supported by evidence: industry salary data, hours, duties, and what the business can afford. A salary of $20,000 on $200,000 of profit invites the question. Document how you set it, and revisit it as the business grows. The mechanics are in <a href="/guides/how-to-pay-yourself-salary-vs-distributions/">how to pay yourself</a>.</p>
+
+        <h2>Signs it's too early</h2>
+        <ul>
+          <li>Profit is under roughly $60,000 to $80,000, or swings widely year to year</li>
+          <li>Nearly all profit would have to be salary to be reasonable</li>
+          <li>The books aren't monthly-closed; an S-corp punishes messy owner draws</li>
+          <li>You're in a state that taxes S-corps heavily at the entity level</li>
+          <li>You might sell or bring in investors soon, which can complicate the structure</li>
+        </ul>
+
+        <h2>Deadlines and mechanics</h2>
+        <p>An LLC or corporation elects S status on Form 2553. To be effective for a calendar year, it's due no later than two months and fifteen days after the year begins: <strong>March 15, 2027</strong> for 2027. It can also be filed any time in the prior year. All shareholders must consent. Late elections can sometimes be fixed under IRS relief procedures if there's reasonable cause, but plan on the deadline, not the fix.</p>
+        <p>Once elected, set up payroll before the first salary payment, open separate distribution tracking in the books, and plan quarterly withholding so the owner's personal tax is covered; see <a href="/guides/quarterly-estimated-taxes-business-owners/">quarterly estimated taxes</a>.</p>
+
+        <blockquote>
+          <p><strong>The rule:</strong> an S-corp saves payroll tax on the profit above a reasonable salary. If that gap is small, so is the savings, and the costs stay the same.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>Running the numbers on an election?</h3>
+          <p>A side-by-side of your actual profit, a documented reasonable-salary range, and the books set up to keep salary and distributions clean is a short engagement. Your CPA makes the election call; this gives them the numbers.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="/services/">Talk about an engagement</a>
+            <a class="btn ghost" href="/guides/how-to-pay-yourself-salary-vs-distributions/">How to pay yourself</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>When does an S-corp election make sense?</summary>
+            <div class="a"><p>When steady profit is well above a reasonable salary for the owner's work, so the payroll tax saved on distributions exceeds the added costs of payroll, a separate return, and state fees. Many owners find that point somewhere around $80,000 to $100,000 of profit or more, but it varies.</p></div>
+          </details>
+          <details>
+            <summary>What is the deadline to elect S-corp status for 2027?</summary>
+            <div class="a"><p>For a calendar-year business, Form 2553 is due by March 15, 2027 to take effect for 2027. It can also be filed during the prior year. Late-election relief exists in some cases but shouldn't be the plan.</p></div>
+          </details>
+          <details>
+            <summary>What is a reasonable salary for an S-corp owner?</summary>
+            <div class="a"><p>What the business would have to pay someone else to perform the owner's duties, supported by evidence such as industry salary data, hours, and responsibilities. Too low a salary risks recharacterization of distributions as wages.</p></div>
+          </details>
+          <details>
+            <summary>Does an S-corp reduce income tax?</summary>
+            <div class="a"><p>Not much directly. The main savings is payroll tax on distributions above a reasonable salary. The owner's W-2 salary can also reduce the qualified business income deduction, which should be modeled with your CPA.</p></div>
+          </details>
+          <details>
+            <summary>Can an LLC be taxed as an S-corp?</summary>
+            <div class="a"><p>Yes. An eligible LLC can elect S-corporation tax treatment by filing Form 2553 (and, where needed, the entity classification election), while remaining an LLC under state law.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance for business owners, not tax, accounting, or legal advice. Rates and dates are federal and reflect rules published at the time of writing; state treatment of S-corporations varies widely. The worked example is illustrative and simplified. Make the election decision with your CPA. Engagements are contracted through Northstar Rose, LLC.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free updates</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Plain-English guides on running the finances of a small business. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/s-corp-election-when-it-makes-sense -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by a working controller.<br>
+        Content here is general guidance for business owners and is not accounting, tax, legal, or investment advice. Consult your own professionals for advice specific to your situation. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks. Consulting engagements are contracted through Northstar Rose, LLC.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>

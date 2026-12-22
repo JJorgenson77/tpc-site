@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tie out every line: a controller&#x27;s balance sheet review — The Practical Controller</title>
+<meta name="description" content="How to review a small business balance sheet line by line: what each account should tie to (statements, agings, counts, schedules, returns), the accounts that should be zero, the questions to ask about equity, and a one-page tie-out schedule to keep each month.">
+<link rel="canonical" href="https://thepracticalcontroller.com/guides/balance-sheet-review-tie-out-every-line/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f1b2b">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://thepracticalcontroller.com/guides/balance-sheet-review-tie-out-every-line/">
+<meta property="og:title" content="Tie out every line: a controller&#x27;s balance sheet review">
+<meta property="og:description" content="The P&amp;L gets all the attention, but the balance sheet is where errors hide. Every line, what it should tie to, the accounts that should be zero, and a tie-out schedule you can keep monthly.">
+<meta property="og:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tie out every line: a controller&#x27;s balance sheet review.">
+<meta property="og:site_name" content="The Practical Controller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thepracticalcontroller.com/assets/og-guides.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .article{max-width:720px;}
+  .article h2{font-size:26px; letter-spacing:-.01em; margin:44px 0 14px;}
+  .article h3{font-size:19px; letter-spacing:-.005em; margin:30px 0 10px; color:var(--ink);}
+  .article p, .article li{max-width:68ch;}
+  .article ul, .article ol{padding-left:22px;}
+  .article li{margin-bottom:8px;}
+  .article blockquote{margin:18px 0; padding:14px 20px; border-left:3px solid var(--accent); background:var(--accent-soft);}
+  .article blockquote p{margin:6px 0;}
+  .article .short{border:1px solid var(--line); background:var(--panel); padding:18px 22px; border-radius:6px;}
+  .article .rule-line{font-weight:700; color:var(--ink);}
+  .byline{color:var(--muted); font-size:15px; margin-top:14px;}
+  .cta-box{border:1px solid var(--accent-line); background:var(--accent-soft); padding:22px 24px; border-radius:6px; margin:28px 0;}
+  .cta-box h3{font-size:20px; margin-bottom:8px;}
+  .fine{font-size:14px; color:var(--muted);}
+  .tbl-wrap{overflow-x:auto; margin:22px 0;}
+  table.ref{border-collapse:collapse; width:100%; font-size:15px; min-width:520px;}
+  table.ref caption{caption-side:top; text-align:left; font-weight:700; color:var(--ink); font-size:16px; margin-bottom:10px;}
+  table.ref th, table.ref td{text-align:left; vertical-align:top; padding:11px 13px; border-bottom:1px solid var(--line);}
+  table.ref thead th{border-bottom:2px solid var(--line); font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  table.ref tbody th{font-weight:700; color:var(--ink);}
+  .checklist{list-style:none; padding-left:0; margin:14px 0; display:flex; flex-direction:column; gap:11px;}
+  .checklist li{position:relative; padding-left:34px; max-width:68ch;}
+  .checklist li::before{content:""; position:absolute; left:0; top:2px; width:20px; height:20px; border:2px solid var(--accent); border-radius:4px;}
+  .checklist li::after{content:"\2713"; position:absolute; left:4px; top:0; color:var(--accent); font-weight:700; font-size:15px;}
+  .phase{font-family:inherit; font-weight:700; color:var(--ink); font-size:17px; margin:28px 0 8px; display:flex; gap:10px; align-items:baseline;}
+  .phase .pn{color:var(--accent); font-size:14px;}
+  .article pre{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px 16px; overflow-x:auto; font-size:13.5px; line-height:1.5; margin:16px 0;}
+  .article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.93em;}
+  .steps{counter-reset:step; list-style:none; padding-left:0;}
+  .steps li{position:relative; padding-left:44px; margin-bottom:14px; max-width:68ch;}
+  .steps li::before{counter-increment:step; content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center;}
+</style>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Tie out every line: a controller's balance sheet review",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@type": "Person",
+        "name": "Jon Jorgenson",
+        "jobTitle": "Fractional CFO and Controller",
+        "url": "https://thepracticalcontroller.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Practical Controller",
+        "url": "https://thepracticalcontroller.com/"
+      },
+      "mainEntityOfPage": "https://thepracticalcontroller.com/guides/balance-sheet-review-tie-out-every-line/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://thepracticalcontroller.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://thepracticalcontroller.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Balance sheet tie-out",
+          "item": "https://thepracticalcontroller.com/guides/balance-sheet-review-tie-out-every-line/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I review a balance sheet for errors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Go line by line and tie each balance to an outside source: bank and lender statements, A/R and A/P agings, inventory counts, the fixed asset register, payroll and sales tax returns, and schedules for prepaids and accruals. Investigate any line without support."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which accounts should be zero on a balance sheet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Temporary or holding accounts: Opening Balance Equity, Uncategorized Income and Expense, Ask My Accountant, suspense, reconciliation discrepancies, and clearing accounts. Undeposited Funds should hold only recent payments."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why should I review the balance sheet before the P&L?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because balance sheet accounts can be checked against things outside the books, and most P&L errors leave a trace on the balance sheet. When the balance sheet ties, the P&L is very likely right."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why doesn't my equity match last year's tax return?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually because the CPA's year-end adjusting entries were never booked, or because transactions in a filed year were changed afterward. Book the adjustments and set a closing date."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should the balance sheet be reconciled?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every month, as part of the month-end close. Year-end is too late to find errors cheaply, and monthly tie-outs take much less time once they're routine."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo"><a href="/" style="color:inherit;">The Practical <span>Controller</span></a></div>
+      <nav>
+        <a href="/templates/">Templates</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Free tools</a>
+        <a href="/services/">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><div class="hero">
+    <div class="eyebrow"><a href="/guides/" style="color:inherit;">Guides</a> &nbsp;/&nbsp; For owners and controllers</div>
+    <h1>Tie out every line: a controller's balance sheet review</h1>
+    <p class="byline">By Jon Jorgenson, fractional CFO and controller &middot; Published December 23, 2026</p>
+  </div></div>
+
+  <section style="padding-top:20px;">
+    <div class="wrap">
+      <div class="article">
+
+        <div class="short">
+          <p><strong>Short version:</strong> Every balance on the balance sheet should be supported by something outside the general ledger: a bank or lender statement, an aging report, an inventory count, a fixed asset register, a payroll or sales tax return, or a schedule you can explain. Walk the balance sheet top to bottom, write the support next to each line, and flag anything without it. A few accounts should be zero or close to it at month-end: Undeposited Funds, Opening Balance Equity, Uncategorized, Ask My Accountant, and suspense. When the balance sheet ties, the P&L is almost always right too, because every P&L error leaves a balance sheet trace.</p>
+        </div>
+
+
+        <p>Owners read the P&amp;L. Controllers read the balance sheet first. The reason is simple: the P&amp;L is a list of transactions someone coded, and coding errors look perfectly normal on it. The balance sheet is a list of things that exist (cash, receivables, equipment, debts), and every one of them can be checked against something outside the books. If the balance sheet is right, most of the P&amp;L has to be right too.</p>
+
+        <h2>The tie-out, line by line</h2>
+        <div class="tbl-wrap">
+        <table class="ref">
+          <caption>What each balance should tie to</caption>
+          <thead><tr><th>Account</th><th>Ties to</th><th>Guide</th></tr></thead>
+          <tbody>
+            <tr><th>Cash and bank accounts</th><td>Bank statement, through a clean reconciliation</td><td><a href="/guides/bank-reconciliation-what-reconciled-means/">Bank reconciliation</a></td></tr>
+            <tr><th>Undeposited Funds</th><td>Payments received in the last few days only</td><td><a href="/guides/undeposited-funds-explained/">Undeposited Funds</a></td></tr>
+            <tr><th>Accounts receivable</th><td>A/R aging total, with nothing material over 90 days unexplained</td><td><a href="/guides/accounts-receivable-collections-process/">Collections</a></td></tr>
+            <tr><th>Inventory</th><td>Count or perpetual detail, valued at cost</td><td><a href="/guides/year-end-inventory-count/">Inventory count</a></td></tr>
+            <tr><th>Prepaid expenses</th><td>Schedule of what was prepaid and how much remains</td><td><a href="/guides/year-end-cutoff-accruals/">Cutoff and accruals</a></td></tr>
+            <tr><th>Fixed assets and accumulated depreciation</th><td>Fixed asset register</td><td><a href="/guides/fixed-asset-register-small-business/">Fixed asset register</a></td></tr>
+            <tr><th>Credit cards</th><td>Card statement, reconciled</td><td><a href="/guides/bank-reconciliation-what-reconciled-means/">Bank reconciliation</a></td></tr>
+            <tr><th>Accounts payable</th><td>A/P aging total; no stale vendor balances</td><td></td></tr>
+            <tr><th>Accrued liabilities</th><td>Schedule of each accrual and its support</td><td><a href="/guides/year-end-cutoff-accruals/">Cutoff and accruals</a></td></tr>
+            <tr><th>Payroll liabilities</th><td>Unpaid amounts from the last payroll; returns</td><td><a href="/guides/payroll-liabilities-reconciliation/">Payroll liabilities</a></td></tr>
+            <tr><th>Sales tax payable</th><td>Next return due</td><td><a href="/guides/sales-tax-payable-reconciliation/">Sales tax payable</a></td></tr>
+            <tr><th>Loans and lines of credit</th><td>Lender statements</td><td><a href="/guides/loan-payable-reconciliation/">Loan reconciliation</a></td></tr>
+            <tr><th>Customer deposits / deferred revenue</th><td>Schedule of deposits for work not yet done</td><td></td></tr>
+            <tr><th>Equity</th><td>Prior year's return, plus this year's income, contributions, and distributions</td><td>See below</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h2>The accounts that should be zero</h2>
+        <p>Some accounts exist only as temporary holding places. A balance in any of them at month-end is an open question:</p>
+        <ul>
+          <li><strong>Opening Balance Equity:</strong> created by QuickBooks when balances are entered; should be closed out to the right equity account. See <a href="/guides/opening-balance-equity-explained/">Opening Balance Equity explained</a>.</li>
+          <li><strong>Uncategorized Income, Uncategorized Expense, Uncategorized Asset:</strong> bank-feed transactions nobody coded.</li>
+          <li><strong>Ask My Accountant, Suspense:</strong> placeholders that became permanent.</li>
+          <li><strong>Reconciliation Discrepancies:</strong> forced reconciliation differences.</li>
+          <li><strong>Payroll or processor clearing accounts:</strong> should net to zero after each cycle.</li>
+        </ul>
+
+        <h2>Questions to ask about equity</h2>
+        <p>Equity is where everything that didn't fit ends up, so it deserves its own look:</p>
+        <ul>
+          <li>Does beginning equity this year equal ending equity on last year's filed return? If not, something changed in a closed year, or the CPA's adjustments were never booked.</li>
+          <li>Are owner contributions and distributions (or draws) in their own accounts, and do they match the bank?</li>
+          <li>For multiple owners, are distributions proportional to ownership (required for S-corps)?</li>
+          <li>Is there a negative equity balance, and does the owner understand why?</li>
+        </ul>
+
+        <h2>A worked tie-out finding</h2>
+        <p>A 25-person firm's December balance sheet looks clean. The tie-out finds three things in an afternoon: $18,400 in Uncategorized Expense from the bank feed (mostly subscriptions and one equipment purchase that should be capitalized), a $6,200 accrued liability from last year that was never reversed (overstating expenses this year), and a $9,800 difference in equity that traces to CPA adjustments from the prior return that were never booked. Net effect: profit was understated by $13,700 ($7,500 of equipment expensed plus the $6,200 accrual counted twice) and equipment by $7,500, and equity now ties to the return. None of it was visible on the P&amp;L.</p>
+
+        <h2>Make it a monthly schedule</h2>
+        <p>Keep a one-page tie-out schedule: each balance sheet line, its balance, the supporting figure, the difference, and who checked it. Do it at every month-end close, not just at year-end. It takes an hour once the habit exists, and it's the single most reliable way to know the books are right before anyone outside sees them.</p>
+
+        <blockquote>
+          <p><strong>The rule:</strong> every balance needs a source outside the ledger. If a number's only support is "that's what QuickBooks says," it isn't supported.</p>
+        </blockquote>
+
+
+        <div class="cta-box">
+          <h3>A tie-out you can run every month.</h3>
+          <p>The Month-End Close System lists each balance sheet account that must tie, the source it ties to, and returns Ties or a variance, so the review is a habit, not a project.</p>
+          <div class="btns" style="margin-top:12px;">
+            <a class="btn btn-primary" href="https://practicalcontroller.gumroad.com/l/month-end-close-system">Get the Month-End Close System ($49)</a>
+            <a class="btn ghost" href="/services/">Want a controller to review yours?</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>How do I review a balance sheet for errors?</summary>
+            <div class="a"><p>Go line by line and tie each balance to an outside source: bank and lender statements, A/R and A/P agings, inventory counts, the fixed asset register, payroll and sales tax returns, and schedules for prepaids and accruals. Investigate any line without support.</p></div>
+          </details>
+          <details>
+            <summary>Which accounts should be zero on a balance sheet?</summary>
+            <div class="a"><p>Temporary or holding accounts: Opening Balance Equity, Uncategorized Income and Expense, Ask My Accountant, suspense, reconciliation discrepancies, and clearing accounts. Undeposited Funds should hold only recent payments.</p></div>
+          </details>
+          <details>
+            <summary>Why should I review the balance sheet before the P&L?</summary>
+            <div class="a"><p>Because balance sheet accounts can be checked against things outside the books, and most P&L errors leave a trace on the balance sheet. When the balance sheet ties, the P&L is very likely right.</p></div>
+          </details>
+          <details>
+            <summary>Why doesn't my equity match last year's tax return?</summary>
+            <div class="a"><p>Usually because the CPA's year-end adjusting entries were never booked, or because transactions in a filed year were changed afterward. Book the adjustments and set a closing date.</p></div>
+          </details>
+          <details>
+            <summary>How often should the balance sheet be reconciled?</summary>
+            <div class="a"><p>Every month, as part of the month-end close. Year-end is too late to find errors cheaply, and monthly tie-outs take much less time once they're routine.</p></div>
+          </details>
+        </div>
+
+        <p class="fine">General guidance for owners and controllers, not accounting, tax, or legal advice. The worked example is illustrative. Engagements are contracted through Northstar Rose, LLC.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="capture">
+    <div class="wrap">
+      <div class="eyebrow">Free updates</div>
+      <h2>Get the next guide when it publishes</h2>
+      <p>Plain-English guides on running the finances of a small business. One email per guide. Unsubscribe in a click.</p>
+      <!-- beehiiv subscribe form: "New subscribe form" (email + required Role field).
+           Edit styling/fields in beehiiv, not here. Source page: guides/balance-sheet-review-tie-out-every-line -->
+      <div class="signup" style="margin-top:24px; max-width:520px;">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="53ef24d5-15a2-4dee-ae8d-3df45405f1a2"></script>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div style="flex:1 1 280px;">
+          <div class="logo" style="margin-bottom:8px;">The Practical <span>Controller</span></div>
+          <div>Controller-grade fixes for messy books and converted files.</div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">Tools</div>
+          <div><a href="/templates/">Templates</a></div>
+          <div><a href="/tools/">Free diagnostic</a></div>
+        </div>
+        <div>
+          <div style="font-weight:700; color:var(--ink); margin-bottom:8px;">More</div>
+          <div><a href="/guides/">Guides</a></div>
+          <div><a href="/#faq">QuickBooks Desktop FAQ</a></div>
+          <div><a href="/services/">Fractional controller</a></div>
+          <div><a href="/about/">About</a></div>
+        </div>
+      </div>
+      <div class="disclaim">
+        &copy; 2026 The Practical Controller. Written by a working controller.<br>
+        Content here is general guidance for business owners and is not accounting, tax, legal, or investment advice. Consult your own professionals for advice specific to your situation. Not affiliated with or endorsed by Intuit Inc. QuickBooks&reg; is a registered trademark of Intuit Inc., used here descriptively only. Product names on this site are our own and do not incorporate Intuit marks. Consulting engagements are contracted through Northstar Rose, LLC.
+      </div>
+    </div>
+  </footer>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>
